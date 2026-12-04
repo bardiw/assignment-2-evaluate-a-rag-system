@@ -1,1 +1,5 @@
 .githooks/* text eol=lf
+
+# Preserve hashes of frozen evaluation artifacts.
+data/** -text
+results/** -text
