@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "literature-explorer-evaluation"
+version = "1.0.0"
+description = "Reproducible black-box and Ragas evaluation of LiteratureExplorer"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx==0.28.1", "python-dotenv==1.2.4",
+    "ragas==0.4.4", "openai==2.54.0", "diskcache==5.6.3", "langchain-openai==1.8.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "pypdf==6.21.4"]
+
+[project.scripts]
+literature-eval = "literature_eval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

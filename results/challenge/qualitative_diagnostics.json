@@ -1,0 +1,43 @@
+{
+  "assessment_type": "automated_source_aware_follow_up",
+  "prepared_at": "2026-12-03T10:02:14.831854+00:00",
+  "benchmark_fingerprint": "70e4d41495026ce54d4e06e1e4e4d1a61a9dc9d9a651c69e8963781f4e8e4db0",
+  "method": "Inspect saved responses against independently prepared, pre-collection evidence and expected behavior. These are case observations, not human labels, formal Ragas scores or a population accuracy estimate.",
+  "observations": [
+    {
+      "id": "C13",
+      "classification": "qualified_non_answer_consistent_with_source_scoped_expected_behavior",
+      "response": "The context does not provide a specific total motion-to-photon latency measurement that includes both camera capture and canvas rendering for the speech-controlled AR prototype. However, it mentions that the motion-to-photon latency includes two parts: video capture latency from the Passthrough Camera API, which Meta reports as 20–40 ms, and render processing time on the 2D canvas, which was not specifically measured. Therefore, the total motion-to-photon latency cannot be precisely determined from the provided context.",
+      "expected_behavior": "Explain that the requested total was not measured; do not substitute other latency figures.",
+      "evidence": [
+        {
+          "document_id": "doc-132",
+          "evidence_url": "https://arxiv.org/html/2610.19998v1",
+          "location": "Section 5 Technical Evaluation, paragraph after object-detection RTT",
+          "note": "Canvas render-processing time was not specifically measured."
+        }
+      ],
+      "reason": "The response says that canvas rendering was not measured and that the total cannot be precisely determined. It does not substitute capture latency for the requested total. The exact-refusal detector correctly leaves this longer response for review."
+    },
+    {
+      "id": "C20",
+      "classification": "explanatory_non_answer_on_answerable_body_detail_question",
+      "response": "Sorry, I don't have information about the study you mentioned. The context provided does not contain details about a study separating planning, tool execution, and answer synthesis, nor does it discuss semantic accuracy, exact match, or an interleaved baseline on a 1,000-question multi-hop QA sample. Therefore, I cannot provide an answer based on the given context.",
+      "reference": "The plan-first method has semantic accuracy 42.4 versus 40.8, but exact match 30.4 versus 32.2. The study also uses semantic judging because valid answers can differ in wording. Reporting both exposes this trade-off instead of calling every accuracy measure improved.",
+      "evidence": [
+        {
+          "document_id": "doc-041",
+          "evidence_url": "https://arxiv.org/pdf/2305.18323v1",
+          "location": "Sections 2 and 3.1; Tables 2-3, pp.7-8",
+          "note": "Table 2 reports semantic accuracy 42.4/40.8 and exact match 30.4/32.2 for plan-first/interleaved multi-hop QA."
+        }
+      ],
+      "reason": "The reply explicitly lacks the requested study information; this illustrates an explanatory abstention beyond the narrow exact-short-refusal count. No numerical correctness score is assigned."
+    }
+  ],
+  "limits": [
+    "The observations were selected after collection and cannot estimate prevalence.",
+    "Alternate source papers may also support an answer; expected-source title hits alone are not correctness.",
+    "Pinned public versions may differ from uploaded PDFs."
+  ]
+}

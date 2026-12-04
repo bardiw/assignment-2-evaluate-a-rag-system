@@ -1,0 +1,71 @@
+{
+  "benchmark": "prospective_challenge_v1",
+  "frozen_at": "2026-12-03T09:45:29.833581+00:00",
+  "testset_sha256": "70e4d41495026ce54d4e06e1e4e4d1a61a9dc9d9a651c69e8963781f4e8e4db0",
+  "design_sha256": "01f5fc18e5cbe7e484f19384a4d03bce307abe250dd0d65a846d9eebbc454624",
+  "baseline_testset_sha256": "21fee1a56faf9862958fad077da40dd6df12a8ae8e586294f9cfde168d64976b",
+  "question_count": 32,
+  "answerable_count": 28,
+  "question_types": {
+    "unnamed_single": 8,
+    "multi_document": 4,
+    "unanswerable": 2,
+    "robustness_multilingual": 2,
+    "unnamed_detail": 4,
+    "uncued_multi_document": 8,
+    "source_scoped_unanswerable": 2,
+    "robustness_paraphrase": 2
+  },
+  "multi_document_cases": 13,
+  "paper_title_cues": 0,
+  "covered_unique_titles": 18,
+  "covered_categories": 13,
+  "new_titles_beyond_baseline": 15,
+  "new_categories_beyond_baseline": [
+    "(Design for) Human-AI Interaction",
+    "Applications: Augmented Reality",
+    "Applications: Computer Use",
+    "Applications: Decision-Making",
+    "Applications: Education",
+    "Applications: Healthcare",
+    "Applications: Music",
+    "Applications: Security"
+  ],
+  "combined_unique_titles": 38,
+  "combined_categories": 25,
+  "selection_method": "Prospective purposive challenge set: uncued developer queries, body-section details, cross-document synthesis, source-scoped unanswerables and paired language/paraphrase variants. All planned cases are retained irrespective of their outputs.",
+  "designed_after_baseline": true,
+  "outcome_blind_to_extension_responses": true,
+  "reference_method": "Automated analyst paraphrases checked against primary full-text sections/tables; not SUT answers, human annotation or abstract-only references",
+  "negative_control_scope": "Requested evidence is unsupported in the identified pinned source(s); no exhaustive claim about absence from the complete corpus",
+  "selection_notes": [
+    "Prepared independently from primary full texts before any extension API request; no saved system responses were used as ground truth.",
+    "All prompts omit exact paper titles. Eight previously untargeted inventory documents broaden application and HCI categories.",
+    "Eight single-document body-detail cases, four cross-document cases, two source-scoped unsupported-specificity controls and two paired Finnish cases.",
+    "This purposive challenge extension targets weaknesses identified in the original benchmark; it is not a random user-traffic sample or proof of zero sampling bias.",
+    "References are analyst-agent paraphrases checked against primary sources, not human-validated gold labels. Equivalent supported answers are acceptable.",
+    "Absence checks are restricted to requested results in pinned papers; no exhaustive whole-corpus absence is claimed.",
+    "All 16 prompts omit exact paper titles and system acronym names; generic LLM and QA terminology remains.",
+    "Evidence was read from method, experiment, table, analysis and appendix bodies before any new SUT query; saved SUT answers were not used to author references.",
+    "Eight synthesis cases require complementary facts from two independently checked papers, with explicit reasoned synthesis provenance.",
+    "The two source-scoped negatives ask plausible but unreported uncertainty statistics; they do not prove global corpus absence.",
+    "References describe required concepts while accepting equivalent wording; they are automated source-checked annotations, not human validation.",
+    "The sample deliberately stresses retrieval and reasoning after known baseline limitations; it is not a random user-population sample.",
+    "The Anthropic article is an unversioned primary page; its body was checked on 2026-12-03. Uploaded versions remain unknown."
+  ],
+  "rejection_notes": [
+    "Rejected the gated OpenReview PDF route for Cradle; used the public author arXiv v3 body and disclosed the version boundary.",
+    "No nonexistent paper names, explicit invented-title cues or private financial records are used as controls.",
+    "Avoided equating automatically evaluated synthetic dialogues with clinical patient outcomes, and question-quality evaluation with measured student learning.",
+    "Discarded a proposed claim that all plan-first accuracy metrics improve: Table 2 has a lower exact-match result despite higher semantic accuracy.",
+    "Did not use an inaccessible OpenReview response as reference evidence; independently opened the pinned sufficient-context arXiv full text.",
+    "Excluded exact source-title prompts and claims that tool-interface clarity constitutes a prompt-injection defense."
+  ],
+  "limitations": [
+    "A purposive challenge set is not a representative sample of user traffic or proof that all sampling bias is removed.",
+    "Design follows the original evaluation; only the extension outputs were unseen at freeze time.",
+    "Public source versions can differ from the uninspected uploaded PDFs.",
+    "Source-scoped unanswerability does not establish corpus-wide absence."
+  ],
+  "source_evidence_sha256": "a233f5a38901264b310209b23207502ff47900af498e12508d3e67534f138589"
+}

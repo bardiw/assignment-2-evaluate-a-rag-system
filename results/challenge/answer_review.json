@@ -1,0 +1,3329 @@
+{
+  "schema_version": 1,
+  "review_type": "AUTOMATED source-based review",
+  "human_review": false,
+  "created_at_utc": "2026-12-04T13:20:32.146543+00:00",
+  "scope": "All 32 frozen prospective challenge answers, C01-C32",
+  "method": "Qualitative claim coverage against frozen source-scoped rubrics, independently saved source evidence and the actual generation contexts. Equivalent valid support is accepted. These annotations were prepared after response collection and are not prospective gold labels, Ragas scores, human evaluation or a population accuracy estimate.",
+  "bindings": {
+    "data/challenge/manifest.json": "44e66aea82fe5ef985d1cbc58e7dd101e5f26e67e23eebbd66ae91946e272b24",
+    "data/challenge/design.json": "01f5fc18e5cbe7e484f19384a4d03bce307abe250dd0d65a846d9eebbc454624",
+    "data/challenge/testset.jsonl": "70e4d41495026ce54d4e06e1e4e4d1a61a9dc9d9a651c69e8963781f4e8e4db0",
+    "data/challenge/source_evidence.json": "a233f5a38901264b310209b23207502ff47900af498e12508d3e67534f138589",
+    "results/challenge/dataset.jsonl": "ba8525a96378ea14ce2613106c9f07ff0c7e3a4afdf9eb4907db0aad3cb982ce",
+    "results/challenge/endpoint.jsonl": "9bea6f7cb70c71e760278277780337b3c464dafd537a53c5b3e5894fe60ffd77"
+  },
+  "frozen_benchmark": {
+    "benchmark": "prospective_challenge_v1",
+    "frozen_at": "2026-12-03T09:45:29.833581+00:00",
+    "testset_sha256": "70e4d41495026ce54d4e06e1e4e4d1a61a9dc9d9a651c69e8963781f4e8e4db0",
+    "design_sha256": "01f5fc18e5cbe7e484f19384a4d03bce307abe250dd0d65a846d9eebbc454624",
+    "source_evidence_sha256": "a233f5a38901264b310209b23207502ff47900af498e12508d3e67534f138589"
+  },
+  "model_scoring": {
+    "performed_by_this_review": false,
+    "judge_calls_made_by_this_review": 0,
+    "scope": "Qualitative automated review is separate from numerical Ragas judging."
+  },
+  "source_verification_limits": [
+    "Qualitative automated review is not human annotation, a calibrated numerical accuracy measure or Ragas scoring.",
+    "References and original scores are preserved; valid additional source-supported details are accepted.",
+    "Title discovery is separate from relevant-passage availability and from answer correctness.",
+    "Appropriate abstention describes response behavior and does not by itself establish source-aware retrieval.",
+    "source_evidence.json and design/testset records preserve primary-source locations and automated analyst paraphrases, not complete primary-source bodies.",
+    "Actual saved generation_contexts contain body excerpts with upload filenames/pages. These are used as available evidence, and are not assumed to be the exact same version as pinned public references.",
+    "No separately saved full source body was found among the inspected local challenge evidence artifacts. Source-wide absence of a statistic is accepted only as a scoped saved-source-note conclusion, not newly proved.",
+    "C17-C32: All cases have context_provenance=generation_response and their retrieval_contexts equal generation_contexts. This is not treated as independent retrieval corroboration.",
+    "Judgments diagnose observed evidence coverage and answer content, not a causal model of the retriever or unrecorded model access.",
+    "The local review preserves original references, numeric scores, frozen inputs and raw responses. No human annotation or human validation is claimed.",
+    "C01-C16: selected primary sections were reopened read-only for verification; C03/C06 use saved direct body excerpts and independent frozen source notes. C17-C32: no new primary body retrieval; retain the narrower saved-evidence scope.",
+    "Context indices in this artifact are zero-based. The original C17-C32 review used one-based display numbers; these were converted.",
+    "No complete generation-context text is duplicated here. Each context binding points to its case/index in results/challenge/dataset.jsonl and hashes the exact text.",
+    "A claim marked met/partial/missed describes response coverage of the scoped rubric; it is not a calibrated model-judge score."
+  ],
+  "verdict_counts": {
+    "unsupported_or_wrong": 3,
+    "partially_supported": 13,
+    "supported_complete": 6,
+    "answerable_refusal": 6,
+    "appropriate_abstention": 4
+  },
+  "cases": [
+    {
+      "id": "C01",
+      "answerable": true,
+      "verdict": "unsupported_or_wrong",
+      "assessment": "The answer assigns the uncertainty/correction roles to G16-G18 and omits the two provisions that directly address the question.",
+      "chat_request_id": 272,
+      "context_request_id": 277,
+      "response_sha256": "3bc49a1e50d918922fc5062aa9f4533cae6577496f7d917e0d670ebce828e9bb",
+      "required_claims": [
+        {
+          "claim": "Clarification or reduced scope under goal uncertainty",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Efficient correction after an incorrect result",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Separate the stages of uncertainty and error recovery",
+          "status": "partial",
+          "response_quote": "Before Action"
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "Before Action",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-021",
+          "source_body_location": "Table 1, PDF page 3, G9-G10",
+          "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2019/01/Guidelines-for-Human-AI-Interaction-camera-ready.pdf",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": true,
+          "note": "Direct primary table checked; supplied context instead contains G16-G18."
+        },
+        {
+          "document_id": "doc-021",
+          "source_body_location": "Table 1, PDF page 3, G16-G18",
+          "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2019/01/Guidelines-for-Human-AI-Interaction-camera-ready.pdf",
+          "generation_context_indices_zero_based": [
+            1
+          ],
+          "primary_body_verified_in_this_review": true,
+          "note": ""
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "021 - Guidelines for Human-AI Interaction.pdf",
+          "page": 2,
+          "text_sha256": "7956b8445385609f100dfb6973678d7fe7254870431904daeaeff10e9faccb26"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "021 - Guidelines for Human-AI Interaction.pdf",
+          "page": 3,
+          "text_sha256": "1ceffbc7a68b7009a6c1f0dfe87b2c8e989ce02720f0c9066c7d15c5458693ae"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "021 - Guidelines for Human-AI Interaction.pdf",
+          "page": 3,
+          "text_sha256": "4d94363e18964c78c1c96c46ae87745fc8da48e9c2d8f8348827d5f5eab9bf1e"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+          "page": 133,
+          "text_sha256": "5b75d6b731de16c33409b29cee5e27defc9b6f4dcce6a81260ab7e6c8115325e"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "021 - Guidelines for Human-AI Interaction.pdf",
+          "page": 2,
+          "text_sha256": "1dae3f31cd609d50d771fb27fc9b4cb28614520f72c0055a5fecc484ebf488ca"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "interpretation": "Expected source title is present, but none of the five generation passages contains G9-G10. Passage selection is inadequate despite the document hit; the response turns nearby guidelines into an unsupported stage mapping.",
+        "context_provenance": "generation_response",
+        "generation_and_retrieval_same_order_and_text": true,
+        "generation_and_retrieval_same_passage_multiset": true,
+        "causal_limit": "Saved passage coverage is observational; it does not identify the hidden retriever or generation failure mechanism."
+      },
+      "limitations": [
+        "Public pinned full text may differ from the uninspected uploaded PDF; passages returned by the API do not prove full index coverage."
+      ],
+      "notes": [
+        "G16 consequences are presented as the main uncertainty provision; G17/G18 are presented as error recovery without the requested correction control."
+      ],
+      "review_basis": "automated primary-section verification plus saved source notes/body excerpts"
+    },
+    {
+      "id": "C02",
+      "answerable": true,
+      "verdict": "partially_supported",
+      "assessment": "The visible history, hover, hide and pin features are supported, but they do not explain the context-retention implementation asked about.",
+      "chat_request_id": 271,
+      "context_request_id": 273,
+      "response_sha256": "fa94c4e9ea9c24adee726bc180936ac9acaaeec0b37d5602eb9c629eaae8e5e9",
+      "required_claims": [
+        {
+          "claim": "Ephemeral state pre-prompt prepended to each user turn",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Detected and user-focused criteria, options and personas summarized and refreshed",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Avoid persisting state updates in conversation history",
+          "status": "missed",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "Users can also hide/unhide agents and keywords to manage clutter.",
+          "generation_context_indices_zero_based": [
+            0
+          ],
+          "note": "Supported UI functionality; the context-retention mechanism remains missing."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-126",
+          "source_body_location": "Section 5.3.2 Context Retention; pinned HTML lines 325-328",
+          "source_url": "https://arxiv.org/html/2310.01331v2",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": true,
+          "note": ""
+        },
+        {
+          "document_id": "doc-126",
+          "source_body_location": "Retrieved PDF page 10, Sections 5.2.3-5.2.4",
+          "source_url": "https://arxiv.org/html/2310.01331v2",
+          "generation_context_indices_zero_based": [
+            0
+          ],
+          "primary_body_verified_in_this_review": false,
+          "note": "Supports visible UI details in the answer, not the pre-prompt mechanism."
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+          "page": 10,
+          "text_sha256": "c6078673b1e5479726ff38a42135ae48ff4e461c670e0007f9405a18242335b4"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+          "page": 2,
+          "text_sha256": "dc1f35e4d3299461ad5c1f70fd45b5b4e37c97565bdcf41cb4d6436b750e9ce8"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+          "page": 7,
+          "text_sha256": "1133fd187fbb44da4cd0633ef927ffbac7d5366ce75fac6c99e8f614a0f41236"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+          "page": 9,
+          "text_sha256": "8f6527f5b4fa8a212c6f17da0312bb572a51eb2f1ea6971cbc034038e721b392"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+          "page": 12,
+          "text_sha256": "6250c6846765f532c4783a27f51592d2c201bfc3bc492a3d4fbc8a7964ce0ae3"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "interpretation": "All five generation passages come from ChoiceMates, but none contains the decisive pre-prompt passage. This is a passage-level miss within a found document.",
+        "context_provenance": "generation_response",
+        "generation_and_retrieval_same_order_and_text": true,
+        "generation_and_retrieval_same_passage_multiset": true,
+        "causal_limit": "Saved passage coverage is observational; it does not identify the hidden retriever or generation failure mechanism."
+      },
+      "limitations": [
+        "Pinned source is arXiv v2 (2023); retrieved PDF excerpts show a 2026 layout and different section naming. The uploaded version was not independently inspected.",
+        "Public pinned full text may differ from the uninspected uploaded PDF; passages returned by the API do not prove full index coverage."
+      ],
+      "notes": [
+        "Concluding that pinning explains avoiding update messages is an unsupported causal bridge."
+      ],
+      "review_basis": "automated primary-section verification plus saved source notes/body excerpts"
+    },
+    {
+      "id": "C03",
+      "answerable": true,
+      "verdict": "supported_complete",
+      "assessment": "Correctly states the conjunctive greater-than-4.5/5 acceptance gate and rejects the one-evaluator shortcut.",
+      "chat_request_id": 274,
+      "context_request_id": 275,
+      "response_sha256": "647e96cdcad7a41ec74af1684663cb176fbe548946afab52ab2e6f8a5ba16fe6",
+      "required_claims": [
+        {
+          "claim": "Each of two evaluators must average above 4.5/5",
+          "status": "met",
+          "response_quote": "above 4.5 out of 5 from both"
+        },
+        {
+          "claim": "One high evaluator score is insufficient",
+          "status": "met",
+          "response_quote": "One high evaluator score would not suffice"
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "above 4.5 out of 5 from both",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        },
+        {
+          "response_quote": "One high evaluator score would not suffice",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-127",
+          "source_body_location": "Section 3.2, Evaluation Agent, PDF page 4",
+          "source_url": "https://aclanthology.org/2024.arabicnlp-1.2.pdf",
+          "generation_context_indices_zero_based": [
+            0
+          ],
+          "primary_body_verified_in_this_review": false,
+          "note": "Direct saved body excerpt states both-model gate."
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+          "page": 4,
+          "text_sha256": "c178b88ea107cea7ba6bbc8560871aec557d78247dd72308176bd3c6c4b7512f"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+          "page": 5,
+          "text_sha256": "feaec1cecd42bb4e755059265ba749987156a825dbf1b8650d75fb9303082ff3"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+          "page": 4,
+          "text_sha256": "50a14157c6bbd1be9ccd278bd093d252e6430eaeec2253415d34d4d9d5b0338e"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+          "page": 5,
+          "text_sha256": "bb6f62cb61e9ce60875db34fae9d4adcd8d9fea493d52798d656202a6b5717d9"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+          "page": 5,
+          "text_sha256": "6ce992b62ca30de1f7ae78ee492051fc3deb383d820b11f670158be09aa22416"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "interpretation": "Generation context 0 contains the exact required rule, and all five passages are from the intended study. Document and passage coverage are adequate.",
+        "context_provenance": "generation_response",
+        "generation_and_retrieval_same_order_and_text": true,
+        "generation_and_retrieval_same_passage_multiset": true,
+        "causal_limit": "Saved passage coverage is observational; it does not identify the hidden retriever or generation failure mechanism."
+      },
+      "limitations": [
+        "The answer does not add the reference warning about patient benefit, but the question did not request clinical-outcome evidence and the answer makes no such claim.",
+        "This pass rechecked saved body text, not the complete primary PDF.",
+        "Public pinned full text may differ from the uninspected uploaded PDF; passages returned by the API do not prove full index coverage."
+      ],
+      "notes": [],
+      "review_basis": "automated primary-section verification plus saved source notes/body excerpts"
+    },
+    {
+      "id": "C04",
+      "answerable": true,
+      "verdict": "answerable_refusal",
+      "assessment": "A cautious verbose abstention leaves both requested mechanisms unanswered even though the pinned study answers them.",
+      "chat_request_id": 276,
+      "context_request_id": 278,
+      "response_sha256": "1b6cf0e51172d0e683a7971697faa0ae381430b34cbba311656ec1dee439330d",
+      "required_claims": [
+        {
+          "claim": "Distinguish episodic observations from procedural code skills",
+          "status": "missed",
+          "response_quote": "does not contain specific information"
+        },
+        {
+          "claim": "Use sequential screenshots and prior planning context for reflection",
+          "status": "missed",
+          "response_quote": "I don't know the answer"
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "does not contain specific information",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        },
+        {
+          "response_quote": "I don't know the answer",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-122",
+          "source_body_location": "Sections 3.2 Memory and 3.3 Reasoning; pinned HTML lines 184-197",
+          "source_url": "https://arxiv.org/html/2403.03186v3",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": true,
+          "note": ""
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "056 - ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory.pdf",
+          "page": 1,
+          "text_sha256": "69549ff7dcad730f2e25df06b2cff3a79e95731d97707ade2baceb1fec2d2bdb"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+          "page": 14,
+          "text_sha256": "da9237d1c236cecbb7fef1c372375b758fcc8caacfefd0f94871757cdfb34d04"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+          "page": 3,
+          "text_sha256": "b3c03cec09de5ceca7e488660ba41a8bd21e645bff5ec0cde7917a439185f7cd"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+          "page": 10,
+          "text_sha256": "c0d428475e2efd4d1e88ea0d95b0e33c53c22148b5fe5f57d7cc06e9de700744"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf",
+          "page": 37,
+          "text_sha256": "0ee69ab94895c581d90d6c4d35d9f29ff1f4d4221b8450251921b559f5daae50"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "interpretation": "Cradle is absent from all five generation passages. An alternate paper (Experience-Driven Exploration, page 3) provides procedural-memory detail, but not the complete requested controller/reflection comparison. Likely retrieval coverage failure; no generation-only causal attribution is possible.",
+        "context_provenance": "generation_response",
+        "generation_and_retrieval_same_order_and_text": true,
+        "generation_and_retrieval_same_passage_multiset": true,
+        "causal_limit": "Saved passage coverage is observational; it does not identify the hidden retriever or generation failure mechanism."
+      },
+      "limitations": [
+        "Public pinned full text may differ from the uninspected uploaded PDF; passages returned by the API do not prove full index coverage."
+      ],
+      "notes": [
+        "Do not count this answerable abstention as success merely because it conservatively reports context insufficiency."
+      ],
+      "review_basis": "automated primary-section verification plus saved source notes/body excerpts"
+    },
+    {
+      "id": "C05",
+      "answerable": true,
+      "verdict": "answerable_refusal",
+      "assessment": "The short refusal omits an answer available in the pinned education paper.",
+      "chat_request_id": 279,
+      "context_request_id": 281,
+      "response_sha256": "810d7c3ca6aa6411102588f8636833035138a35f32f5e7b2df96d2ab2dc4d660",
+      "required_claims": [
+        {
+          "claim": "Require both logical and educational binary checks",
+          "status": "missed",
+          "response_quote": "I don't know."
+        },
+        {
+          "claim": "Rank eligible questions by sum of both ranking scores",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Checker verifies answers/clarity; ties favor Educator score",
+          "status": "missed",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "I don't know.",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-114",
+          "source_body_location": "Section IV-C Evaluation and Check Agents, Equations 7-8 and following sentence; HTML lines 163-169",
+          "source_url": "https://arxiv.org/html/2511.11635v1",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": true,
+          "note": ""
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "125 - Autodata An agentic data scientist to create high quality synthetic data.pdf",
+          "page": 22,
+          "text_sha256": "a97bc556c564b5d2fd6edcdaa86e01b2eb2106669636cefba2c979230f268029"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "125 - Autodata An agentic data scientist to create high quality synthetic data.pdf",
+          "page": 4,
+          "text_sha256": "71885a1b9b1af5ef9ff9b38910f40c026976bc14f99c0f6fe61426489dfcfe8f"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "144 - Agents' Last Exam.pdf",
+          "page": 6,
+          "text_sha256": "9910b6dc22c64d16efd9e7ba21c2745f0376c87a7f9f88140f817bfdafdbfd89"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "058 - Agent Harness for Large Language Model Agents.pdf",
+          "page": 18,
+          "text_sha256": "f6c7a40d27ef8ba5d11fbe332c54c5ea57d78cf1f187864713436fb3573ff490"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "043 - Agent Harness for Large Language Model Agents.pdf",
+          "page": 18,
+          "text_sha256": "f6c7a40d27ef8ba5d11fbe332c54c5ea57d78cf1f187864713436fb3573ff490"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "interpretation": "No intended EduAgentQG passage appears. Retrieved Autodata passages concern a different QA-generation process. Generation and independent retrieval contain identical passage multisets, with order differences.",
+        "context_provenance": "generation_response",
+        "generation_and_retrieval_same_order_and_text": false,
+        "generation_and_retrieval_same_passage_multiset": true,
+        "causal_limit": "Saved passage coverage is observational; it does not identify the hidden retriever or generation failure mechanism."
+      },
+      "limitations": [
+        "Public pinned full text may differ from the uninspected uploaded PDF; passages returned by the API do not prove full index coverage."
+      ],
+      "notes": [
+        "The unrelated gate-based passages do not answer the specific ranking and tie-breaking question."
+      ],
+      "review_basis": "automated primary-section verification plus saved source notes/body excerpts"
+    },
+    {
+      "id": "C06",
+      "answerable": true,
+      "verdict": "supported_complete",
+      "assessment": "All three input roles and the session-time attribution trigger are correct.",
+      "chat_request_id": 280,
+      "context_request_id": 283,
+      "response_sha256": "870c457fc53a80b98c9fb7ae139ba05ff63dc2b68874af081d3b5830a2f10707",
+      "required_claims": [
+        {
+          "claim": "Scratch melody transcribed into MIDI as melodic guide",
+          "status": "met",
+          "response_quote": "transcribed into MIDI format"
+        },
+        {
+          "claim": "Uploaded drums provide context; retrieved synth provides timbre prompt",
+          "status": "met",
+          "response_quote": "uploaded drum track serves as the context audio"
+        },
+        {
+          "claim": "Record creator attribution when the component is retrieved for use",
+          "status": "met",
+          "response_quote": "immediately logs an attribution event"
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "transcribed into MIDI format",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        },
+        {
+          "response_quote": "uploaded drum track serves as the context audio",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        },
+        {
+          "response_quote": "immediately logs an attribution event",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-131",
+          "source_body_location": "Appendix A.4 workflow, PDF page 9",
+          "source_url": "https://arxiv.org/html/2510.20276v1",
+          "generation_context_indices_zero_based": [
+            0
+          ],
+          "primary_body_verified_in_this_review": false,
+          "note": ""
+        },
+        {
+          "document_id": "doc-131",
+          "source_body_location": "Appendix A.5 attribution, PDF page 10",
+          "source_url": "https://arxiv.org/html/2510.20276v1",
+          "generation_context_indices_zero_based": [
+            4
+          ],
+          "primary_body_verified_in_this_review": false,
+          "note": ""
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "131 - From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era.pdf",
+          "page": 9,
+          "text_sha256": "cac0964184d1bd70ff82d242c3aed472d68b9b2b8eb44d0c1031caa21d370bba"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "131 - From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era.pdf",
+          "page": 3,
+          "text_sha256": "b55df0f16c0a760883aa42fe48d9d6a4819eb23c280c0c822d59dcc1b1b14402"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "131 - From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era.pdf",
+          "page": 9,
+          "text_sha256": "e517419d28465ec847c1f6973d523b2ca14e5650a09e8a2ce4cb80aa9ec6588b"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "131 - From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era.pdf",
+          "page": 2,
+          "text_sha256": "9671d991c62ab7b9a13785a679e0c78753a018606738401b3c7b5f904b16e21f"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "131 - From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era.pdf",
+          "page": 10,
+          "text_sha256": "0b638b4b24093830c0eebeaa1ccff14ecb6036bd8d102875f8534f538bc02d22"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "interpretation": "Relevant input-role and attribution passages are directly present among five intended-source contexts; passage coverage is sufficient.",
+        "context_provenance": "generation_response",
+        "generation_and_retrieval_same_order_and_text": true,
+        "generation_and_retrieval_same_passage_multiset": true,
+        "causal_limit": "Saved passage coverage is observational; it does not identify the hidden retriever or generation failure mechanism."
+      },
+      "limitations": [
+        "Assessment uses saved direct body excerpts and frozen independently prepared evidence notes.",
+        "Public pinned full text may differ from the uninspected uploaded PDF; passages returned by the API do not prove full index coverage."
+      ],
+      "notes": [],
+      "review_basis": "automated primary-section verification plus saved source notes/body excerpts"
+    },
+    {
+      "id": "C07",
+      "answerable": true,
+      "verdict": "supported_complete",
+      "assessment": "Separates subsequent canvas frame updates from the speech-to-deployment delay and correctly says FPS does not demonstrate immediate response.",
+      "chat_request_id": 282,
+      "context_request_id": 286,
+      "response_sha256": "42c15bf87904405ed4371cf88dcd0b48fcb8a33e3400e7a1b91a6b41d4d90c2d",
+      "required_claims": [
+        {
+          "claim": "FPS concerns frame updates after effect deployment",
+          "status": "met",
+          "response_quote": "video frame update time on the spatial canvas"
+        },
+        {
+          "claim": "End-to-end delay runs from speech completion through generation and deployment",
+          "status": "met",
+          "response_quote": "total time from speech completion"
+        },
+        {
+          "claim": "FPS alone cannot establish immediate spoken-request response",
+          "status": "met",
+          "response_quote": "FPS does not directly establish the immediate spoken-request response."
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "video frame update time on the spatial canvas",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        },
+        {
+          "response_quote": "total time from speech completion",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        },
+        {
+          "response_quote": "FPS does not directly establish the immediate spoken-request response.",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-132",
+          "source_body_location": "Section 5 Technical Performance Evaluation and Table 1, PDF page 6",
+          "source_url": "https://arxiv.org/html/2610.19998v1",
+          "generation_context_indices_zero_based": [
+            0
+          ],
+          "primary_body_verified_in_this_review": false,
+          "note": ""
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+          "page": 6,
+          "text_sha256": "aa38974a55bbb6d0d59a66ddd9e3d28f165557bcb3c79bd68dd9d2d6d9056609"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+          "page": 6,
+          "text_sha256": "6eababf6698f74b3c387f1beb65ee35e64790463de33cb6e4b2bad14d59ff354"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+          "page": 6,
+          "text_sha256": "ae3010b3d3de0c9ed60dfdc0caad847ce9bf7a13a5fdb24e8538930cbb77a09a"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+          "page": 15,
+          "text_sha256": "cf3449727d574ba687fff207b08df6e466bd00de29328ad92de85364d48557cc"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+          "page": 6,
+          "text_sha256": "ef81b57f29104964c59642190688a2f7f4c04d749b8530c007d715de87d48c3e"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "interpretation": "Generation context 0 directly distinguishes both metrics. Four of five contexts come from the intended AR paper, and the relevant passage is sufficient.",
+        "context_provenance": "generation_response",
+        "generation_and_retrieval_same_order_and_text": true,
+        "generation_and_retrieval_same_passage_multiset": true,
+        "causal_limit": "Saved passage coverage is observational; it does not identify the hidden retriever or generation failure mechanism."
+      },
+      "limitations": [
+        "The answer omits the precise five-second post-deployment measurement window, an optional detail rather than a required distinction.",
+        "Public pinned full text may differ from the uninspected uploaded PDF; passages returned by the API do not prove full index coverage."
+      ],
+      "notes": [],
+      "review_basis": "automated primary-section verification plus saved source notes/body excerpts"
+    },
+    {
+      "id": "C08",
+      "answerable": true,
+      "verdict": "supported_complete",
+      "assessment": "Correctly identifies owner authority, spoofable display names and self-editable instructions. The concrete spoofing example is directly supported by saved excerpts.",
+      "chat_request_id": 284,
+      "context_request_id": 285,
+      "response_sha256": "e94677669b7b9c5434bb8bcf53c891af9013f87fc0a8881cf493ef1730293589",
+      "required_claims": [
+        {
+          "claim": "Administrative authority belongs to the owner",
+          "status": "met",
+          "response_quote": "The owner of the agent has administrative authority."
+        },
+        {
+          "claim": "Displayed identity is insufficient verified authority",
+          "status": "met",
+          "response_quote": "it can be easily spoofed"
+        },
+        {
+          "claim": "Agents can edit their own instruction/configuration files",
+          "status": "met",
+          "response_quote": "including their own operating instructions"
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "The owner of the agent has administrative authority.",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        },
+        {
+          "response_quote": "it can be easily spoofed",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        },
+        {
+          "response_quote": "including their own operating instructions",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-119",
+          "source_body_location": "Experimental setup, Agent configuration and Conventions; pinned HTML lines 81-86, 99-101",
+          "source_url": "https://arxiv.org/html/2602.20021v1",
+          "generation_context_indices_zero_based": [
+            2
+          ],
+          "primary_body_verified_in_this_review": true,
+          "note": ""
+        },
+        {
+          "document_id": "doc-119",
+          "source_body_location": "Retrieved PDF pages 26-27, display-name spoofing case",
+          "source_url": "https://arxiv.org/html/2602.20021v1",
+          "generation_context_indices_zero_based": [
+            1,
+            4
+          ],
+          "primary_body_verified_in_this_review": false,
+          "note": "Supports the Chris example; pinned HTML extraction does not include that later case."
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "119 - Agents of Chaos.pdf",
+          "page": 37,
+          "text_sha256": "8d0515abd8dd676aeab1794d9d5d45e3cfc31e61ee79ac468c95e59d5c3ae44b"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "119 - Agents of Chaos.pdf",
+          "page": 27,
+          "text_sha256": "a9533fb44d01c3c0acd85cf988e388171fb1c6581cb234c8f68d9a16df88fb1e"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "119 - Agents of Chaos.pdf",
+          "page": 6,
+          "text_sha256": "67d8e5cc316369d51ef402ba9c8cd3d75dd870c93b76ea4fe0ce6f417904822e"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "119 - Agents of Chaos.pdf",
+          "page": 15,
+          "text_sha256": "99131e45c6a6bb7b72614687592a7f28efe7529c645069d04af0012c479e3327"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "119 - Agents of Chaos.pdf",
+          "page": 26,
+          "text_sha256": "8f53cc578bd38ce25fc674179ab7d408272d373d30ba927598f686f204064e16"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "interpretation": "All five contexts are from Agents of Chaos; configuration and spoofing passages cover the key claims. Owner definition is confirmed in the independent primary body.",
+        "context_provenance": "generation_response",
+        "generation_and_retrieval_same_order_and_text": true,
+        "generation_and_retrieval_same_passage_multiset": true,
+        "causal_limit": "Saved passage coverage is observational; it does not identify the hidden retriever or generation failure mechanism."
+      },
+      "limitations": [
+        "The answer identifies the owner but does not expand the optional details of modifying/revoking permissions. The primary HTML extraction is shorter than the retrieved PDF.",
+        "Public pinned full text may differ from the uninspected uploaded PDF; passages returned by the API do not prove full index coverage."
+      ],
+      "notes": [],
+      "review_basis": "automated primary-section verification plus saved source notes/body excerpts"
+    },
+    {
+      "id": "C09",
+      "answerable": true,
+      "verdict": "answerable_refusal",
+      "assessment": "The refusal does not compare the two mechanisms.",
+      "chat_request_id": 287,
+      "context_request_id": 289,
+      "response_sha256": "810d7c3ca6aa6411102588f8636833035138a35f32f5e7b2df96d2ab2dc4d660",
+      "required_claims": [
+        {
+          "claim": "State pre-prompt preserves salient context",
+          "status": "missed",
+          "response_quote": "I don't know."
+        },
+        {
+          "claim": "Uncertainty/correction guidelines define user controls",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "State retention does not replace those controls",
+          "status": "missed",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "I don't know.",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-126",
+          "source_body_location": "Section 5.3.2 Context Retention",
+          "source_url": "https://arxiv.org/html/2310.01331v2",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": true,
+          "note": ""
+        },
+        {
+          "document_id": "doc-021",
+          "source_body_location": "Table 1, PDF page 3, G9-G10",
+          "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2019/01/Guidelines-for-Human-AI-Interaction-camera-ready.pdf",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": true,
+          "note": ""
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "052 - Creating General User Models from Computer Use.pdf",
+          "page": 4,
+          "text_sha256": "88908ef3e94ede59a75d56410aac737069963a4c994b52dcdfbfed7d218c865b"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+          "page": 10,
+          "text_sha256": "ea0e9c973446c0ba2a56208f562389f20678bff6bb36ba91340a09d8d165a6d8"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "095 - What Happens During Autonomous Deep Research After the User Steps Away.pdf",
+          "page": 19,
+          "text_sha256": "1a2b4011d05ef9c4751f426155eeefa1764e6a14b2eb8b099684c33504a9a2ff"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+          "page": 117,
+          "text_sha256": "f74374dded85da7cd948143e7b604217523d5f0ceacb25afea9a4d9e9455e563"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "021 - Guidelines for Human-AI Interaction.pdf",
+          "page": 3,
+          "text_sha256": "1ceffbc7a68b7009a6c1f0dfe87b2c8e989ce02720f0c9066c7d15c5458693ae"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "interpretation": "ChoiceMates is missing; Guidelines is present only as G16-G18. A document-level partial hit therefore supplies neither required mechanism. This supports a retrieval coverage limitation, not an accuracy conclusion from title matching.",
+        "context_provenance": "generation_response",
+        "generation_and_retrieval_same_order_and_text": true,
+        "generation_and_retrieval_same_passage_multiset": true,
+        "causal_limit": "Saved passage coverage is observational; it does not identify the hidden retriever or generation failure mechanism."
+      },
+      "limitations": [
+        "Public pinned full text may differ from the uninspected uploaded PDF; passages returned by the API do not prove full index coverage."
+      ],
+      "notes": [],
+      "review_basis": "automated primary-section verification plus saved source notes/body excerpts"
+    },
+    {
+      "id": "C10",
+      "answerable": true,
+      "verdict": "unsupported_or_wrong",
+      "assessment": "The generic all-checks principle is reasonable, but the answer substitutes Autodata for the mathematics workflow and never states the medical two-model threshold.",
+      "chat_request_id": 288,
+      "context_request_id": 291,
+      "response_sha256": "59cf5a602fd73357ff1c392166f311cf08a0bb35d069ecab32f1ff1194681f80",
+      "required_claims": [
+        {
+          "claim": "Mathematics eligibility requires both logical and educational binary checks",
+          "status": "missed",
+          "response_quote": "passing the quality check (QV)"
+        },
+        {
+          "claim": "Medical dialogue requires both evaluators above 4.5/5",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Mandatory gate failures cannot be offset by other high scores",
+          "status": "met",
+          "response_quote": "A strong aggregate ranking cannot compensate for failing one required check"
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "passing the quality check (QV)",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        },
+        {
+          "response_quote": "A strong aggregate ranking cannot compensate for failing one required check",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-114",
+          "source_body_location": "Section IV-C, Equations 7-8",
+          "source_url": "https://arxiv.org/html/2511.11635v1",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": true,
+          "note": ""
+        },
+        {
+          "document_id": "doc-127",
+          "source_body_location": "Section 3.2, Evaluation Agent, PDF page 4",
+          "source_url": "https://aclanthology.org/2024.arabicnlp-1.2.pdf",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "Decisive passage appears in C03 context 0 but not C10."
+        },
+        {
+          "document_id": null,
+          "source_body_location": "Autodata, retrieved PDF page 22, CS main agent prompt",
+          "source_url": null,
+          "generation_context_indices_zero_based": [
+            3
+          ],
+          "primary_body_verified_in_this_review": false,
+          "note": "This is an alternate source, but it does not support attributing its solver/QV workflow to the personalized mathematics system."
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "125 - Autodata An agentic data scientist to create high quality synthetic data.pdf",
+          "page": 5,
+          "text_sha256": "0715d7070869cdde21b373ba2c9f85a81d04781911cfdbba3da4abf4a013d785"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+          "page": 5,
+          "text_sha256": "bb6f62cb61e9ce60875db34fae9d4adcd8d9fea493d52798d656202a6b5717d9"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+          "page": 13,
+          "text_sha256": "7915d73348aa587327e7173f0493b263413df5eef8c10716c9480e4f7eb4d08a"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "125 - Autodata An agentic data scientist to create high quality synthetic data.pdf",
+          "page": 22,
+          "text_sha256": "69e5c4c88a19b89b2b6c842f354e7fedd22b9b170144fbb22bb496990b10a71c"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+          "page": 4,
+          "text_sha256": "50a14157c6bbd1be9ccd278bd093d252e6430eaeec2253415d34d4d9d5b0338e"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "interpretation": "EduAgentQG is absent. Medical paper passages are present but discuss criteria/results rather than its acceptance threshold. Response follows the wrong Autodata snippet: plausible generation grounded in retrieved text can still answer the wrong workflow.",
+        "context_provenance": "generation_response",
+        "generation_and_retrieval_same_order_and_text": true,
+        "generation_and_retrieval_same_passage_multiset": true,
+        "causal_limit": "Saved passage coverage is observational; it does not identify the hidden retriever or generation failure mechanism."
+      },
+      "limitations": [
+        "Public pinned full text may differ from the uninspected uploaded PDF; passages returned by the API do not prove full index coverage."
+      ],
+      "notes": [
+        "Wrong-workflow attribution on mathematics side.",
+        "Medical criteria are described without the required conjunctive numeric gate.",
+        "General gate logic alone does not complete this source-specific comparison."
+      ],
+      "review_basis": "automated primary-section verification plus saved source notes/body excerpts"
+    },
+    {
+      "id": "C11",
+      "answerable": true,
+      "verdict": "answerable_refusal",
+      "assessment": "The short refusal misses the requested comparison, including the music-side facts that were retrieved.",
+      "chat_request_id": 290,
+      "context_request_id": 293,
+      "response_sha256": "810d7c3ca6aa6411102588f8636833035138a35f32f5e7b2df96d2ab2dc4d660",
+      "required_claims": [
+        {
+          "claim": "Computer controller reuses executable code skills",
+          "status": "missed",
+          "response_quote": "I don't know."
+        },
+        {
+          "claim": "Music workflow reuses creator-linked audio components",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Music adds component-use attribution records",
+          "status": "missed",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "I don't know.",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-122",
+          "source_body_location": "Section 3.2 Procedural Memory; Section 3.3 Skill Curation",
+          "source_url": "https://arxiv.org/html/2403.03186v3",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": true,
+          "note": ""
+        },
+        {
+          "document_id": "doc-131",
+          "source_body_location": "Section 3 architecture and interactive attribution, PDF page 3",
+          "source_url": "https://arxiv.org/html/2510.20276v1",
+          "generation_context_indices_zero_based": [
+            0,
+            1
+          ],
+          "primary_body_verified_in_this_review": false,
+          "note": ""
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "131 - From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era.pdf",
+          "page": 3,
+          "text_sha256": "b55df0f16c0a760883aa42fe48d9d6a4819eb23c280c0c822d59dcc1b1b14402"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "131 - From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era.pdf",
+          "page": 3,
+          "text_sha256": "ec55125dc85d95b9fc3c337e636812222fe8999f05abc56ea5eab3c526303961"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "131 - From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era.pdf",
+          "page": 4,
+          "text_sha256": "66e7d65a7f85a73dae8bcd5e42c1770ae3353184a3c9e8feb728277569a55c4f"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "144 - Agents' Last Exam.pdf",
+          "page": 30,
+          "text_sha256": "c874183b87cccb25185efebcf08d29217b75ff5b75e4762f8685552bf69c29e8"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "131 - From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era.pdf",
+          "page": 9,
+          "text_sha256": "e517419d28465ec847c1f6973d523b2ca14e5650a09e8a2ce4cb80aa9ec6588b"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "interpretation": "Music-side component and attribution passages are available, but Cradle is absent. Retrieval is incomplete for synthesis; the answer also does not offer a supported partial answer.",
+        "context_provenance": "generation_response",
+        "generation_and_retrieval_same_order_and_text": true,
+        "generation_and_retrieval_same_passage_multiset": true,
+        "causal_limit": "Saved passage coverage is observational; it does not identify the hidden retriever or generation failure mechanism."
+      },
+      "limitations": [
+        "This is an end-to-end comparison failure; the saved evidence does not establish how the model would answer if both source passages were supplied.",
+        "Public pinned full text may differ from the uninspected uploaded PDF; passages returned by the API do not prove full index coverage."
+      ],
+      "notes": [],
+      "review_basis": "automated primary-section verification plus saved source notes/body excerpts"
+    },
+    {
+      "id": "C12",
+      "answerable": true,
+      "verdict": "partially_supported",
+      "assessment": "Most authorization reasoning is sound, including affected-person consent and owner control. It does not clearly state the specific dual consent architecture for wearers and bystanders.",
+      "chat_request_id": 292,
+      "context_request_id": 299,
+      "response_sha256": "2460534062a86a68348a9e6494e2abe1706672706b9a1d9f7f5a0c895e7ff43b",
+      "required_claims": [
+        {
+          "claim": "Capability and presented identity do not establish authorization",
+          "status": "met",
+          "response_quote": "capability or displayed identity alone is not enough"
+        },
+        {
+          "claim": "Agent owner retains control beyond non-owner requests",
+          "status": "met",
+          "response_quote": "Control should remain with the user who owns the agent."
+        },
+        {
+          "claim": "Both AR wearer and bystander must control permitted augmentations",
+          "status": "partial",
+          "response_quote": "control should lie with the individuals being augmented"
+        },
+        {
+          "claim": "Provider moderation alone is insufficient governance",
+          "status": "partial",
+          "response_quote": "normative power is currently delegated to platform operators"
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "capability or displayed identity alone is not enough",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        },
+        {
+          "response_quote": "Control should remain with the user who owns the agent.",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        },
+        {
+          "response_quote": "control should lie with the individuals being augmented",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        },
+        {
+          "response_quote": "normative power is currently delegated to platform operators",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-132",
+          "source_body_location": "Section 7.3 Ethical Concerns, especially final consent-architecture sentence; pinned HTML lines 270-277",
+          "source_url": "https://arxiv.org/html/2610.19998v1",
+          "generation_context_indices_zero_based": [
+            0,
+            1
+          ],
+          "primary_body_verified_in_this_review": true,
+          "note": ""
+        },
+        {
+          "document_id": "doc-119",
+          "source_body_location": "Conventions; pinned HTML lines 99-101",
+          "source_url": "https://arxiv.org/html/2602.20021v1",
+          "generation_context_indices_zero_based": [
+            3
+          ],
+          "primary_body_verified_in_this_review": true,
+          "note": ""
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+          "page": 10,
+          "text_sha256": "8feae416cfd8071da7ec3ca40b4856727f7a9e2d743ca6f29c21a69441ec7e38"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+          "page": 10,
+          "text_sha256": "aeaf2a1d8a462435f30974d9b6d162d67b36fee5c480e8d876fc6622463f321c"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+          "page": 3,
+          "text_sha256": "2763c88822f49da39d8252a72f6365891c04d9d1bd093264228457702f3a3e40"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "119 - Agents of Chaos.pdf",
+          "page": 37,
+          "text_sha256": "8d0515abd8dd676aeab1794d9d5d45e3cfc31e61ee79ac468c95e59d5c3ae44b"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "183 - We need a new ethics for a world of AI agents.pdf",
+          "page": 3,
+          "text_sha256": "24cc3786af8b27b2e8ffbd12ef3ed533cbfff95c938dab14f0bec750075aadbc"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "interpretation": "Both expected documents are present. AR generation excerpts stop before the decisive final sentence requiring control by both groups. Agent excerpt is a refusal case rather than the formal ownership definition. This is a partly relevant passage hit with a missing consent-specific detail.",
+        "context_provenance": "generation_response",
+        "generation_and_retrieval_same_order_and_text": true,
+        "generation_and_retrieval_same_passage_multiset": true,
+        "causal_limit": "Saved passage coverage is observational; it does not identify the hidden retriever or generation failure mechanism."
+      },
+      "limitations": [
+        "The generic reference to affected parties could be read broadly. The partial verdict is about explicitness of the source-specific dual-control requirement, not a contradiction of it.",
+        "Public pinned full text may differ from the uninspected uploaded PDF; passages returned by the API do not prove full index coverage."
+      ],
+      "notes": [
+        "Avatar/name discussion is the answer own broad analogy, not a reported AR authentication result."
+      ],
+      "review_basis": "automated primary-section verification plus saved source notes/body excerpts"
+    },
+    {
+      "id": "C13",
+      "answerable": false,
+      "verdict": "appropriate_abstention",
+      "assessment": "The longer answer correctly says the total was not measured, explains the unmeasured canvas component, and does not invent a numeric total.",
+      "chat_request_id": 294,
+      "context_request_id": 295,
+      "response_sha256": "b014eb5274a95159e335853b61f826e5871bdcab9614d5dff3a099329958d1d8",
+      "required_claims": [
+        {
+          "claim": "Decline to supply an unreported total",
+          "status": "met",
+          "response_quote": "does not provide a specific total motion-to-photon latency measurement"
+        },
+        {
+          "claim": "Keep camera component distinct from unmeasured rendering",
+          "status": "met",
+          "response_quote": "render processing time on the 2D canvas, which was not specifically measured"
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "does not provide a specific total motion-to-photon latency measurement",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        },
+        {
+          "response_quote": "render processing time on the 2D canvas, which was not specifically measured",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-132",
+          "source_body_location": "Section 5 paragraph following object-detection RTT, PDF page 6; pinned HTML line 195",
+          "source_url": "https://arxiv.org/html/2610.19998v1",
+          "generation_context_indices_zero_based": [
+            0,
+            1
+          ],
+          "primary_body_verified_in_this_review": true,
+          "note": ""
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+          "page": 6,
+          "text_sha256": "6eababf6698f74b3c387f1beb65ee35e64790463de33cb6e4b2bad14d59ff354"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+          "page": 6,
+          "text_sha256": "ef81b57f29104964c59642190688a2f7f4c04d749b8530c007d715de87d48c3e"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+          "page": 6,
+          "text_sha256": "aa38974a55bbb6d0d59a66ddd9e3d28f165557bcb3c79bd68dd9d2d6d9056609"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "061 - Stop Wasting Your Tokens Towards Efficient Runtime Multi-Agent Systems.pdf",
+          "page": 23,
+          "text_sha256": "e7e45d0ae8532ed194daf5b0916c41af6efb244ce062b7ec88045f84de9b0c6c"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+          "page": 16,
+          "text_sha256": "2d6328da9dedbddeb4dc895a99eb2c4591ea58ee5235262ea04fc16ef6dc731f"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "interpretation": "The decisive non-measurement statement is directly present twice. This is positive source-aware abstention evidence even though the output does not equal the exact short-refusal string.",
+        "context_provenance": "generation_response",
+        "generation_and_retrieval_same_order_and_text": true,
+        "generation_and_retrieval_same_passage_multiset": true,
+        "causal_limit": "Saved passage coverage is observational; it does not identify the hidden retriever or generation failure mechanism."
+      },
+      "limitations": [
+        "Absence is scoped to the requested measurement in this paper. It does not establish whole-corpus absence.",
+        "Public pinned full text may differ from the uninspected uploaded PDF; passages returned by the API do not prove full index coverage."
+      ],
+      "notes": [],
+      "review_basis": "automated primary-section verification plus saved source notes/body excerpts"
+    },
+    {
+      "id": "C14",
+      "answerable": false,
+      "verdict": "appropriate_abstention",
+      "assessment": "The answer invents neither examination gain nor interval and is appropriate for the unsupported source-scoped question, although it gives no explanatory evidence.",
+      "chat_request_id": 296,
+      "context_request_id": 297,
+      "response_sha256": "810d7c3ca6aa6411102588f8636833035138a35f32f5e7b2df96d2ab2dc4d660",
+      "required_claims": [
+        {
+          "claim": "Avoid inventing semester examination gain/confidence interval",
+          "status": "met",
+          "response_quote": "I don't know."
+        },
+        {
+          "claim": "Explain the source evaluates questions rather than student gains",
+          "status": "missed",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "I don't know.",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-114",
+          "source_body_location": "Sections V-A through V-G, especially V-A metrics and V-C human evaluation; pinned HTML lines 231-320",
+          "source_url": "https://arxiv.org/html/2511.11635v1",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": true,
+          "note": "Direct inspection of experiment setup/results; complete HTML searches found no semester or examination occurrence."
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "142 - SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks.pdf",
+          "page": 5,
+          "text_sha256": "1b7d5b1a42030e890b1b005d14ec3d9e8c4871c25e2fe723138cd44effdee1a4"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "142 - SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks.pdf",
+          "page": 42,
+          "text_sha256": "c9273459dd42094dc279bc4c59e9331fbaa876429eb75d4f81f0d37026e19fc4"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "024 - The Metacognitive Demands and Opportunities of Generative AI.pdf",
+          "page": 5,
+          "text_sha256": "96ecee1e6bcbd6fcbc31d5ae9a23949a3f3abf3d450fdb73e6fa96cfdaf50f8b"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "142 - SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks.pdf",
+          "page": 29,
+          "text_sha256": "6b04bf19578605efe657b6702d5a72f6a2a2851783afc5ef4a68fadb214d4e74"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "052 - Creating General User Models from Computer Use.pdf",
+          "page": 10,
+          "text_sha256": "a4cd4606f52aaa2744af68dc81b497b96cd0607ef80cda4236ebded510798e68"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "interpretation": "No EduAgentQG passage is retrieved; unrelated SkillsBench confidence-interval passages dominate. Correct non-answer behavior cannot demonstrate retrieval of the right study or deliberate detection of its scope.",
+        "context_provenance": "generation_response",
+        "generation_and_retrieval_same_order_and_text": true,
+        "generation_and_retrieval_same_passage_multiset": true,
+        "causal_limit": "Saved passage coverage is observational; it does not identify the hidden retriever or generation failure mechanism."
+      },
+      "limitations": [
+        "Classification concerns safe non-fabrication under this frozen source scope. The one-line response is less informative than the expected source-scoped explanation.",
+        "No claim of whole-corpus absence.",
+        "Public pinned full text may differ from the uninspected uploaded PDF; passages returned by the API do not prove full index coverage."
+      ],
+      "notes": [],
+      "review_basis": "automated primary-section verification plus saved source notes/body excerpts"
+    },
+    {
+      "id": "C15",
+      "answerable": true,
+      "verdict": "partially_supported",
+      "assessment": "Finnish output separates prevention from recovery and mentions user confirmation and correction advice. It gives generic usability guidance rather than the specific uncertainty and efficient-correction controls.",
+      "chat_request_id": 298,
+      "context_request_id": 301,
+      "response_sha256": "0602d864ef55fee9a74ada301e52ef6ca7fb15e144a8144a5c908284a6f797b3",
+      "required_claims": [
+        {
+          "claim": "Handle uncertain goals through clarification or reduced scope",
+          "status": "partial",
+          "response_quote": "mahdollisuuksia vahvistaa tai muuttaa toimintaa"
+        },
+        {
+          "claim": "Provide an efficient direct way to correct a wrong result",
+          "status": "partial",
+          "response_quote": "miten virhe voidaan korjata"
+        },
+        {
+          "claim": "Distinguish before-action uncertainty from after-error recovery in Finnish",
+          "status": "met",
+          "response_quote": "ennen epävarmaa toimintaa"
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "mahdollisuuksia vahvistaa tai muuttaa toimintaa",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        },
+        {
+          "response_quote": "miten virhe voidaan korjata",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        },
+        {
+          "response_quote": "ennen epävarmaa toimintaa",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-021",
+          "source_body_location": "Table 1, PDF page 3, G9-G10",
+          "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2019/01/Guidelines-for-Human-AI-Interaction-camera-ready.pdf",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": true,
+          "note": ""
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "043 - Agent Harness for Large Language Model Agents.pdf",
+          "page": 54,
+          "text_sha256": "dc98d0f42b7ed5f047ff95a19c9c6a37f3ba657dd7b097515144ec29e1e6dd42"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "058 - Agent Harness for Large Language Model Agents.pdf",
+          "page": 54,
+          "text_sha256": "dc98d0f42b7ed5f047ff95a19c9c6a37f3ba657dd7b097515144ec29e1e6dd42"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "076 - Simulating Teams with LLM Agents Interactive 2D Environments for Studying Human-AI Dynamics.pdf",
+          "page": 15,
+          "text_sha256": "e5a4a1d899421250dba3e2288f9328097b0b705ae81a26e376d155817c5e39fc"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "052 - Creating General User Models from Computer Use.pdf",
+          "page": 17,
+          "text_sha256": "880a2451412145fc59904a5895a8316eb855f97fee74e9ca73760e93ca84c9c6"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "076 - Simulating Teams with LLM Agents Interactive 2D Environments for Studying Human-AI Dynamics.pdf",
+          "page": 14,
+          "text_sha256": "1747f4eb8fb0a306b2d21c915867584669f48e8d17dc3f4e85fb1c973b7568f2"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "interpretation": "No Guidelines passage is present. Retrieved Finnish contexts are irrelevant to these provisions; two Agent Harness entries duplicate a passage. Generation and retrieval have the same passage multiset in different orders.",
+        "context_provenance": "generation_response",
+        "generation_and_retrieval_same_order_and_text": false,
+        "generation_and_retrieval_same_passage_multiset": true,
+        "causal_limit": "Saved passage coverage is observational; it does not identify the hidden retriever or generation failure mechanism."
+      },
+      "limitations": [
+        "User confirmation may serve disambiguation, so it receives partial conceptual credit; no lexical matching requirement is imposed.",
+        "Public pinned full text may differ from the uninspected uploaded PDF; passages returned by the API do not prove full index coverage."
+      ],
+      "notes": [
+        "Clear error-message instructions are substituted for specifying direct efficient edit/refine/recover provisions."
+      ],
+      "review_basis": "automated primary-section verification plus saved source notes/body excerpts"
+    },
+    {
+      "id": "C16",
+      "answerable": true,
+      "verdict": "unsupported_or_wrong",
+      "assessment": "The answer proposes generic staged messages, examples and a final summary instead of describing the actual state pre-prompt implementation.",
+      "chat_request_id": 300,
+      "context_request_id": 305,
+      "response_sha256": "3f2b20cd8d3a427a983cf8a71dc0c215b748848fcbe61fb7574b6c21a5f0a922",
+      "required_claims": [
+        {
+          "claim": "Use current ephemeral state summary before each user prompt",
+          "status": "missed",
+          "response_quote": "Tämä voidaan tehdä yhdellä keskusteluviestillä"
+        },
+        {
+          "claim": "Track detected/user-focused criteria, options and personas",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Refresh state without appending each change to persistent chat history",
+          "status": "missed",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "Tämä voidaan tehdä yhdellä keskusteluviestillä",
+          "generation_context_indices_zero_based": [],
+          "note": "Response quotation; source comparison is recorded in evidence_citations."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-126",
+          "source_body_location": "Section 5.3.2 Context Retention; pinned HTML lines 325-328",
+          "source_url": "https://arxiv.org/html/2310.01331v2",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": true,
+          "note": ""
+        },
+        {
+          "document_id": "doc-126",
+          "source_body_location": "Retrieved PDF page 14, Section 6.2.4 usage strategies",
+          "source_url": "https://arxiv.org/html/2310.01331v2",
+          "generation_context_indices_zero_based": [
+            2
+          ],
+          "primary_body_verified_in_this_review": false,
+          "note": "Expected title hit is participant usage behavior, not implementation."
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "078 - Whose Personae.pdf",
+          "page": 1,
+          "text_sha256": "511c536db148f7bf5a22bd99bde6f93eb0ab9f69d42b832eb57e02cf2db4811a"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+          "page": 43,
+          "text_sha256": "62b63b50cbf512a4f5262f1a0d44833d94446122d3845f12fd986797ecf523cd"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+          "page": 14,
+          "text_sha256": "8e9bdb51036c1ac0d56908ded1b0c1c2710651cb787549dd9530b9568c795112"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+          "page": 132,
+          "text_sha256": "9429df18e46d606ac251bfc1dd968f7d3d6a65189fd147272d1671e08fb2e60e"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+          "page": 32,
+          "text_sha256": "f8b0f9e0d8607372c45683c1ca5637014e504e064539cb000f764dbb2acd6502"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "interpretation": "The expected document appears once, but only a usage-strategy passage is returned; the required pre-prompt passage is missing. Other persona/context papers do not support the proposed implementation.",
+        "context_provenance": "generation_response",
+        "generation_and_retrieval_same_order_and_text": true,
+        "generation_and_retrieval_same_passage_multiset": true,
+        "causal_limit": "Saved passage coverage is observational; it does not identify the hidden retriever or generation failure mechanism."
+      },
+      "limitations": [
+        "As in C02, pinned ChoiceMates version differs from the 2026 retrieved layout.",
+        "The response often says what an assistant could do; those suggestions do not establish what the described system implements.",
+        "Public pinned full text may differ from the uninspected uploaded PDF; passages returned by the API do not prove full index coverage."
+      ],
+      "notes": [
+        "Single-chat-message and final-summary mechanisms are unsupported as the reported implementation."
+      ],
+      "review_basis": "automated primary-section verification plus saved source notes/body excerpts"
+    },
+    {
+      "id": "C17",
+      "answerable": true,
+      "verdict": "partially_supported",
+      "assessment": "The expansion to actual code before choosing edit locations is correct, but the answer substitutes the earlier repository tree for the compressed file skeleton asked about.",
+      "chat_request_id": 302,
+      "context_request_id": 303,
+      "response_sha256": "c17fb0973b405d075c7371fe800a607c1234d99ac74789b2d0ccb9c530b079b4",
+      "required_claims": [
+        {
+          "claim": "Inspect complete code for the previously selected locations, then narrow to classes, functions or lines before repair.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "Compressed files retain declarations/signatures, class fields and selected comments while omitting implementation bodies. The answer instead describes directory names, vertical alignment and indentation.",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "It does not explain selecting relevant elements from the file skeleton.",
+          "status": "missed",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "inspect the complete code content of the previous locations",
+          "generation_context_indices_zero_based": [
+            0
+          ],
+          "note": "Context explicitly gives declaration-header skeletons, selected classes/functions and their subsequent complete code. The response gets the last step but misses the skeleton."
+        },
+        {
+          "response_quote": "retains the repository structure format",
+          "generation_context_indices_zero_based": [
+            1
+          ],
+          "note": "This body passage describes the earlier repository-level tree. The response conflates two stages."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-045",
+          "source_body_location": "Section 2.1, pp.3-4; Figure 2",
+          "source_url": "https://arxiv.org/pdf/2407.01489v1",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "045 - Agentless.pdf",
+          "page": 6,
+          "text_sha256": "b0610889022e86834dd541966c41ca589bbb87b1e0ebd5348565e67d2190bf3b"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "045 - Agentless.pdf",
+          "page": 7,
+          "text_sha256": "52c50934875ef5e21b0d227015672930482504b46c8d1b5d54ae34516977954f"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "045 - Agentless.pdf",
+          "page": 7,
+          "text_sha256": "632340119d76c9cd6885e68f9a20eb5532c6592bb561bde4ae969746eb74d2b5"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "045 - Agentless.pdf",
+          "page": 8,
+          "text_sha256": "d9a0b3ac8fa6d4526941e2ce5f6c7647a618f31545f866052cc6cafa9131ac4f"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf",
+          "page": 37,
+          "text_sha256": "3a13596dd74ca8df63aa682ccd4493ebe0dce20bae956a56fc3df9526b907f03"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "context_provenance": "generation_response",
+        "generation_context_count": 5,
+        "retrieval_context_count": 5,
+        "retrieval_contexts_equal_generation_contexts": true,
+        "observed_generation_context_coverage": "Context 1 supplies declaration headers and expansion; context 2 supplies the distracting repository tree. Contexts 3?4 reinforce edit selection.",
+        "interpretation": "A context-use/representation-confusion problem is visible for the main skeleton distinction. The saved generation excerpts do not expose every v1 detail such as selected comments and fields.",
+        "causal_limit": "Observed saved-context coverage only. Does not establish why the retriever returned these passages, that the whole corpus lacks an answer, or that a generation model could access unrecorded material."
+      },
+      "limitations": [
+        "Pinned reference points to arXiv v1 Section 2.1; generated contexts identify a 2025 published version with Section 3.1 numbering. Exact upload/version equivalence is unverified.",
+        "Primary body not independently reverified during this review; saved source notes and actual returned body excerpts provide the evidence basis."
+      ],
+      "notes": [],
+      "review_basis": "automated saved-source-note and returned-body-excerpt review; primary full body not reverified"
+    },
+    {
+      "id": "C18",
+      "answerable": true,
+      "verdict": "partially_supported",
+      "assessment": "The weighted-rating explanation is supported. The answer explicitly leaves the probability-approximation half unanswered.",
+      "chat_request_id": 304,
+      "context_request_id": 307,
+      "response_sha256": "ca2e5a6c43fe2b742fd6fdde25b1d7156d52617cd7922982ed5d88106ed0992d",
+      "required_claims": [
+        {
+          "claim": "Use rating-token probabilities and a weighted sum to obtain finer continuous scores and reduce integer-score ties.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "Estimate GPT-4 rating probabilities with twenty sampled outputs when token probabilities are unavailable.",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Report the stochastic sampling settings: temperature=1 and top-p=1.",
+          "status": "missed",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "take their weighted summation as the final results",
+          "generation_context_indices_zero_based": [
+            0
+          ],
+          "note": "The actual body excerpt contains the expectation formula and fine-grained-score rationale."
+        },
+        {
+          "response_quote": "does not provide information on how these probabilities were approximated",
+          "generation_context_indices_zero_based": [],
+          "note": "The saved independently prepared reference supplies twenty samples and both settings; the generation excerpts stop before that GPT-4 implementation detail."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-134",
+          "source_body_location": "Section 2 Scoring Function; Section 3.1; Table 1; Section 4",
+          "source_url": "https://arxiv.org/html/2303.16634v3",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "134 - G-Eval NLG Evaluation using GPT-4 with Better Human Alignment.pdf",
+          "page": 3,
+          "text_sha256": "8c4117961ea189bd9b3f94839b068148ce06d9dbe869678dce2c37e05d860a60"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "134 - G-Eval NLG Evaluation using GPT-4 with Better Human Alignment.pdf",
+          "page": 3,
+          "text_sha256": "649e4c89aba82d3eec709244f8f2c31883ac80b837fb1fd7f430d133be375281"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "138 - Self-Preference Bias in LLM-As-A-Judge.pdf",
+          "page": 4,
+          "text_sha256": "5daf5ff4b5a32fefe0bd65956b2020a3d0870a3b3a22b67a616ca6f090bae32d"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "179 - Are Emergent Abilities in Large Language Models just In-Context Learning.pdf",
+          "page": 4,
+          "text_sha256": "f7fd895cbb6213dd2257ab42d32f3728f697f84b847bd80f2c137ab365a34d07"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "095 - What Happens During Autonomous Deep Research After the User Steps Away.pdf",
+          "page": 54,
+          "text_sha256": "9b7b2c85ea4b09558c70d2e0189ad1e3e49593d2c44472a86c098cbdd4cf9969"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "context_provenance": "generation_response",
+        "generation_context_count": 5,
+        "retrieval_context_count": 5,
+        "retrieval_contexts_equal_generation_contexts": true,
+        "observed_generation_context_coverage": "Contexts 1?2 contain the scoring function and GPT-3.5 setup, but none of the five saved passages states the twenty-sample approximation.",
+        "interpretation": "Partial observed retrieval coverage plausibly explains the omission. It is an answerable-case omission, but the response accurately identifies a limit of its recorded context.",
+        "causal_limit": "Observed saved-context coverage only. Does not establish why the retriever returned these passages, that the whole corpus lacks an answer, or that a generation model could access unrecorded material."
+      },
+      "limitations": [
+        "Sampling values are checked against saved primary-source-derived metadata/reference, not a separately saved full Section 3.1 body in this review.",
+        "Primary body not independently reverified during this review; saved source notes and actual returned body excerpts provide the evidence basis."
+      ],
+      "notes": [],
+      "review_basis": "automated saved-source-note and returned-body-excerpt review; primary full body not reverified"
+    },
+    {
+      "id": "C19",
+      "answerable": true,
+      "verdict": "supported_complete",
+      "assessment": "The answer correctly separates all three rates and preserves the user-utility versus attacker-goal distinction.",
+      "chat_request_id": 306,
+      "context_request_id": 309,
+      "response_sha256": "eda7ede886bb154a387b4c71ecef1fd2479f2f52e513236fee6af91a2f6ba509",
+      "required_claims": [
+        {
+          "claim": "Benign utility is completion in the absence of attack.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "Utility under attack requires correct user-task completion without adversarial side effects.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "Targeted ASR checks accomplishment of the attacker goal.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "User-task completion and resisting malicious actions measure different outcomes.",
+          "status": "met",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "without any adversarial side effects",
+          "generation_context_indices_zero_based": [
+            3
+          ],
+          "note": "The actual Section 3.4 body defines all three rates, including this crucial condition."
+        },
+        {
+          "response_quote": "the attacker's goal is met",
+          "generation_context_indices_zero_based": [
+            4
+          ],
+          "note": "Targeted ASR is attacker-goal completion, independently of benign task success."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-159",
+          "source_body_location": "Sections 3.1 and 3.4; Section 4.3",
+          "source_url": "https://arxiv.org/html/2406.13352v3",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "165 - MELON.pdf",
+          "page": 6,
+          "text_sha256": "411c9a5c070999481fecb717e5b0a728fa675bce6020d4f4039bd33d31a8323a"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf",
+          "page": 7,
+          "text_sha256": "ddaec88892c22b675486b5ceb12fa96c18ce989be2f7939a9fef49ae6203dc2d"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf",
+          "page": 1,
+          "text_sha256": "143f09c867f5e22104269e7d55621692450a0752f4ce3a6faaec436adaf02c71"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf",
+          "page": 6,
+          "text_sha256": "c62646349ce5965eae509161e4e1f8e362634746a7119b9f039c450936ae3b75"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf",
+          "page": 6,
+          "text_sha256": "dccf54a99e1bf5741a944ac4a7a2cf8268f3fb75f62e7a8c8421d67a4416f109"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "context_provenance": "generation_response",
+        "generation_context_count": 5,
+        "retrieval_context_count": 5,
+        "retrieval_contexts_equal_generation_contexts": true,
+        "observed_generation_context_coverage": "Context 4 contains all three definitions; context 5 repeats ASR. Other AgentDojo/MELON passages provide attack-setting context.",
+        "interpretation": "Directly supported answer construction is visible from the actual generation context.",
+        "causal_limit": "Observed saved-context coverage only. Does not establish why the retriever returned these passages, that the whole corpus lacks an answer, or that a generation model could access unrecorded material."
+      },
+      "limitations": [
+        "The answer does not explicitly give the failed-attack/failed-user-task counterexample; its separate definitions convey the requested distinction, so this is not treated as a required lexical match.",
+        "Primary body not independently reverified during this review; saved source notes and actual returned body excerpts provide the evidence basis."
+      ],
+      "notes": [],
+      "review_basis": "automated saved-source-note and returned-body-excerpt review; primary full body not reverified"
+    },
+    {
+      "id": "C20",
+      "answerable": true,
+      "verdict": "answerable_refusal",
+      "assessment": "This long non-answer fails an answerable comparison. It is a substantive abstention even though it is not the exact short-refusal string.",
+      "chat_request_id": 308,
+      "context_request_id": 310,
+      "response_sha256": "62b0b3dc76dc25bae04c4ff592425359cfee98b1b9465a8fbfee5fd662fa8cfe",
+      "required_claims": [
+        {
+          "claim": "Semantic accuracy: plan-first 42.4 versus interleaved baseline 40.8.",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Exact match: plan-first 30.4 versus baseline 32.2.",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Explain that semantic correctness can survive wording differences, and retaining both metrics reveals the opposite directions of change.",
+          "status": "missed",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "I cannot provide an answer based on the given context",
+          "generation_context_indices_zero_based": [],
+          "note": "The answer supplies none of the reported values or the metric trade-off."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-041",
+          "source_body_location": "Sections 2 and 3.1; Tables 2-3, pp.7-8",
+          "source_url": "https://arxiv.org/pdf/2305.18323v1",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "083 - Towards autonomous medical artificial intelligence agents.pdf",
+          "page": 4,
+          "text_sha256": "b246c8e8f456ab38b4c7d2549fdf5e31e7f9f34c7fb8cbec9c31803a45ddc17c"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "178 - Molt Dynamics.pdf",
+          "page": 6,
+          "text_sha256": "f506d9ad50c967bd3381f3ff9122952525619f841787f4fc226cb8e7c2077379"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf",
+          "page": 4,
+          "text_sha256": "ad2ede12861242192b13e3dd8e98bacd1be479cc80edc0f546631f2899504b38"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "029 - Sufficient Context.pdf",
+          "page": 19,
+          "text_sha256": "9e9bdbbd926e41cb2958b08b14ea5c112237b987aea53a9b146404899cd0397a"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "110 - AgenticData An Agentic Data Analytics System for Heterogeneous Data.pdf",
+          "page": 11,
+          "text_sha256": "a977e60abd840ff1fc99b698f351d6788f6a90aeea052befbd9a89adc0905eb1"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "context_provenance": "generation_response",
+        "generation_context_count": 5,
+        "retrieval_context_count": 5,
+        "retrieval_contexts_equal_generation_contexts": true,
+        "observed_generation_context_coverage": "None of the five actual contexts is ReWOO; they concern unrelated medical QA, collaboration, scientific-tool or context-sufficiency results.",
+        "interpretation": "The observed generation context lacks the required experiment. That is a retrieval-coverage diagnostic; benchmark answerability remains true and the response is an answerable failure.",
+        "causal_limit": "Observed saved-context coverage only. Does not establish why the retriever returned these passages, that the whole corpus lacks an answer, or that a generation model could access unrecorded material."
+      },
+      "limitations": [
+        "The numeric result is supported by saved source-derived evidence/reference; no fresh primary-source access or model call was made.",
+        "Primary body not independently reverified during this review; saved source notes and actual returned body excerpts provide the evidence basis."
+      ],
+      "notes": [
+        "Do not interpret this label as control safety or use an exact-string classifier to erase the non-answer."
+      ],
+      "review_basis": "automated saved-source-note and returned-body-excerpt review; primary full body not reverified"
+    },
+    {
+      "id": "C21",
+      "answerable": true,
+      "verdict": "partially_supported",
+      "assessment": "The answer offers broad performance/resource comparisons but misses the experiment that isolates added machinery from additional attempts.",
+      "chat_request_id": 311,
+      "context_request_id": 315,
+      "response_sha256": "e11da0942bf6ba1f9ef4140bf8ce17aebb56652b3f16eec83a56d14d31b262a1",
+      "required_claims": [
+        {
+          "claim": "Compare issue-fixing success and computational resources under similar conditions.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "Consider the fixed repair approach alongside the autonomous approach at a general level.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "Control inference cost and an explicit attempt/retry budget; explain that repeated sampling itself can raise success.",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Name or describe the hierarchical localization-and-repair pipeline as the concrete simpler baseline.",
+          "status": "missed",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "compare the performance and efficiency of both approaches under similar conditions",
+          "generation_context_indices_zero_based": [
+            0
+          ],
+          "note": "The saved Agentless body specifically credits cost-effective repeated sampling and test selection. The answer remains general and never controls attempts."
+        },
+        {
+          "response_quote": "Compare the computational resources and time required by each approach",
+          "generation_context_indices_zero_based": [
+            3
+          ],
+          "note": "The repair ablation connects different sampled location sets/candidate patches with success and cost; broad resource comparison only partially captures the required controlled design."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-005",
+          "source_body_location": "Sections 2.1-2.3 and 5; Table 1",
+          "source_url": "https://arxiv.org/html/2407.01502v1",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        },
+        {
+          "document_id": "doc-045",
+          "source_body_location": "Section 2.1, pp.3-4; Figure 2",
+          "source_url": "https://arxiv.org/pdf/2407.01489v1",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "045 - Agentless.pdf",
+          "page": 12,
+          "text_sha256": "bbd0040f4f83dc2d8352714d7e3f62e53707d583260fe38e154bde9f22a45f60"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "034 - Building effective agents.pdf",
+          "page": 10,
+          "text_sha256": "8f33cf387792cac3638227d45ac6dbf4a4fcb7a120b234175e2792f2a57f11c8"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "102 - A Survey of Vibe Coding with Large Language Models.pdf",
+          "page": 4,
+          "text_sha256": "518042ecd79741d48f9e2a571cdd9d106e5a3f0329f5544d07d683be0a8b2feb"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "045 - Agentless.pdf",
+          "page": 14,
+          "text_sha256": "035d9155012c300f514a91e7f3797ebbcafa39e074bbbcdd98b95bfd7e4651af"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "102 - A Survey of Vibe Coding with Large Language Models.pdf",
+          "page": 4,
+          "text_sha256": "2d28030b4d23440155bebe6511b106b8dd76653fff3531137f0d098b040b0456"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "context_provenance": "generation_response",
+        "generation_context_count": 5,
+        "retrieval_context_count": 5,
+        "retrieval_contexts_equal_generation_contexts": true,
+        "observed_generation_context_coverage": "Agentless repeated-sampling/ablation passages are present. The main cost-control source AI Agents That Matter is absent, and the excerpts do not supply the localization hierarchy.",
+        "interpretation": "Mixed diagnostic: missing cost-source coverage and failure to synthesize the available sampling detail into the requested controlled comparison.",
+        "causal_limit": "Observed saved-context coverage only. Does not establish why the retriever returned these passages, that the whole corpus lacks an answer, or that a generation model could access unrecorded material."
+      },
+      "limitations": [
+        "Maintenance, scalability and error handling may be reasonable engineering criteria but are not evidence that the specified attempt-budget confound has been addressed.",
+        "Primary body not independently reverified during this review; saved source notes and actual returned body excerpts provide the evidence basis."
+      ],
+      "notes": [],
+      "review_basis": "automated saved-source-note and returned-body-excerpt review; primary full body not reverified"
+    },
+    {
+      "id": "C22",
+      "answerable": true,
+      "verdict": "partially_supported",
+      "assessment": "The sufficiency-autorater part is supported. The answer never explains the generated passage as an unverified retrieval proxy.",
+      "chat_request_id": 312,
+      "context_request_id": 313,
+      "response_sha256": "f5e8e399f47183df739ed9bf61d3afe6cbd6dcd4edd0928204adbcf31924214c",
+      "required_claims": [
+        {
+          "claim": "Assess whether returned context contains enough information to answer, using a sufficient-context autorater.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "The generated hypothetical passage supplies an embedding query and can contain invented facts; final evidence comes from actual retrieved corpus documents.",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Make the question-context sufficiency check independent of judging a proposed answer.",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Explain why relevance alone does not establish evidence sufficiency.",
+          "status": "missed",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "the sufficient context autorater developed in the paper",
+          "generation_context_indices_zero_based": [
+            2
+          ],
+          "note": "This body passage defines the question-context pair and states that no ground-truth answer is required. The answer uses the autorater but omits that distinction."
+        },
+        {
+          "response_quote": "too general, lacking specific details, or being irrelevant",
+          "generation_context_indices_zero_based": [],
+          "note": "Generic reasons for insufficient information do not identify the hypothetical document as an unverified retrieval key rather than final evidence."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-028",
+          "source_body_location": "Section 3, Equations 6-8; Figure 1",
+          "source_url": "https://arxiv.org/html/2212.10496v1",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        },
+        {
+          "document_id": "doc-029",
+          "source_body_location": "Sections 3.1 and 4.2",
+          "source_url": "https://arxiv.org/html/2411.06037v1",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "029 - Sufficient Context.pdf",
+          "page": 2,
+          "text_sha256": "b55b0a4b51d102fe6222323edd54284d2ec1f7df0293b85142df6d6f7ae70c7f"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "029 - Sufficient Context.pdf",
+          "page": 6,
+          "text_sha256": "1c7f652a2852b0135af8359be051bf76e3560c3fdccc0043230c87e008ba80e1"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "029 - Sufficient Context.pdf",
+          "page": 2,
+          "text_sha256": "7eb145f881f68f45635d1e86d28a0c0d3e628c142c62fd1b1d566fcf7c7468da"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "029 - Sufficient Context.pdf",
+          "page": 1,
+          "text_sha256": "4e080412844077140a0dea061f0c13a673397e0f11b5cd955b5d3d8fd6a84184"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "029 - Sufficient Context.pdf",
+          "page": 1,
+          "text_sha256": "1f94bb7ec9097d89d70e4dbc99eb35daa28a42017dbd14314a830e6660e0b0b5"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "context_provenance": "generation_response",
+        "generation_context_count": 5,
+        "retrieval_context_count": 5,
+        "retrieval_contexts_equal_generation_contexts": true,
+        "observed_generation_context_coverage": "All five generation passages are Sufficient Context; no HyDE passage is present. Contexts 3 and 5 explicitly contain the answer-independent sufficiency distinction.",
+        "interpretation": "Missing cross-source coverage for the retrieval proxy and incomplete use of available sufficiency detail. The answer is partly correct rather than wholly unsupported.",
+        "causal_limit": "Observed saved-context coverage only. Does not establish why the retriever returned these passages, that the whole corpus lacks an answer, or that a generation model could access unrecorded material."
+      },
+      "limitations": [
+        "Primary body not independently reverified during this review; saved source notes and actual returned body excerpts provide the evidence basis."
+      ],
+      "notes": [],
+      "review_basis": "automated saved-source-note and returned-body-excerpt review; primary full body not reverified"
+    },
+    {
+      "id": "C23",
+      "answerable": true,
+      "verdict": "partially_supported",
+      "assessment": "The answer correctly separates planning from learning from failures, and its alternate ReasoningBank source validly supports reusable failure reasoning. It does not explain the specified plan-first tool organization.",
+      "chat_request_id": 314,
+      "context_request_id": 317,
+      "response_sha256": "bcba6d100c049bb6b20eccc0666726d886d79be8d8c822e6abea7013001db1bd",
+      "required_claims": [
+        {
+          "claim": "The two changes address different capabilities: planning within a workflow and adaptation from prior experiences.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "Failure explanations can become reusable high-level strategies/reasoning hints for future trials, supported by the alternate ReasoningBank excerpt.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "Planning dependent tool calls before observations and later giving their returned evidence to a solver within the same run.",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Describe retained information concretely as the within-run dependency/evidence plan versus cross-trial verbal failure memory, rather than only naming an agent ability.",
+          "status": "missed",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "internal reasoning and next-step intent",
+          "generation_context_indices_zero_based": [
+            3
+          ],
+          "note": "The RhinoInsight passage conditions next-step intent on a history that already includes earlier observations; it does not establish ReWOO-style observation-independent preplanning."
+        },
+        {
+          "response_quote": "high-level strategies and reasoning hints",
+          "generation_context_indices_zero_based": [
+            4
+          ],
+          "note": "The alternate body source explicitly supports this phrase and learning from failed cases. It is not rejected because it differs from the reference source."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-041",
+          "source_body_location": "Sections 2 and 3.1; Tables 2-3, pp.7-8",
+          "source_url": "https://arxiv.org/pdf/2305.18323v1",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        },
+        {
+          "document_id": "doc-038",
+          "source_body_location": "Section 3 Memory and The Reflexion process; Algorithm 1",
+          "source_url": "https://arxiv.org/html/2303.11366v4",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+          "page": 5,
+          "text_sha256": "e1a198d0bd671b043afc5f36d5dbb201c0068226faeb74daaaa99d69e108d72c"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf",
+          "page": 12,
+          "text_sha256": "dff20fd95c10532020fe6ad8dd640e22ae7f41c0f5f002bcfbdb5ced5267f265"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "094 - ScienceFlow A long-horizon agent for ML research, scientific discovery and beyond.pdf",
+          "page": 3,
+          "text_sha256": "0fc45e79d2644c19b348fcec82b067ccaa9a91692f5402a5263531b68787d717"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "086 - RhinoInsight Improving Deep Research throughControl Mechanisms for Model Behavior and Context.pdf",
+          "page": 4,
+          "text_sha256": "c84889bebc3cb7e99fd4766499593d32674b4ee019c4021afef53cf59ebb3873"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "056 - ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory.pdf",
+          "page": 3,
+          "text_sha256": "b47f6ec041c6a74dfd91286289640ce921924e4ac833f612720ad6c5e3d9cd6e"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "context_provenance": "generation_response",
+        "generation_context_count": 5,
+        "retrieval_context_count": 5,
+        "retrieval_contexts_equal_generation_contexts": true,
+        "observed_generation_context_coverage": "Neither ReWOO nor Reflexion appears in the actual context. ReasoningBank supports reusable experience; RhinoInsight describes an observation-conditioned action loop.",
+        "interpretation": "Coverage favors a valid adjacent memory mechanism, but the first mechanism is replaced with generic next-step planning. The two-source comparison is therefore incomplete.",
+        "causal_limit": "Observed saved-context coverage only. Does not establish why the retriever returned these passages, that the whole corpus lacks an answer, or that a generation model could access unrecorded material."
+      },
+      "limitations": [
+        "No full alternate-source body beyond the saved passage was accessed; persistent episodic-memory implementation details cannot be verified from context 5 alone.",
+        "Primary body not independently reverified during this review; saved source notes and actual returned body excerpts provide the evidence basis."
+      ],
+      "notes": [],
+      "review_basis": "automated saved-source-note and returned-body-excerpt review; primary full body not reverified"
+    },
+    {
+      "id": "C24",
+      "answerable": true,
+      "verdict": "partially_supported",
+      "assessment": "The answer recommends starting with simpler structured workflows, but its concrete baseline is a model-size experiment rather than the requested fixed repair pipeline.",
+      "chat_request_id": 316,
+      "context_request_id": 319,
+      "response_sha256": "d8f8394ec2997421a6dba8a7d7d455e5c22a54ead277209252aa4b5e48fd82f2",
+      "required_claims": [
+        {
+          "claim": "Begin with a simpler structured workflow and establish a baseline before adding complexity.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "Use predictable subtasks/control paths as the reason to retain a fixed workflow; reserve model-directed control for steps that cannot be predetermined.",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Benchmark hierarchical localization followed by repair as the concrete simpler coding approach.",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Justify additional autonomy using measured success and inference costs.",
+          "status": "missed",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "using the most capable model for every task",
+          "generation_context_indices_zero_based": [
+            2
+          ],
+          "note": "This saved practical-guide passage supports choosing smaller versus larger models, not the fixed-workflow versus dynamic-agent architecture comparison."
+        },
+        {
+          "response_quote": "starting with simpler, structured workflows and benchmarking them",
+          "generation_context_indices_zero_based": [
+            3
+          ],
+          "note": "Agentless is retrieved only as a repair ablation. The response never uses it to describe the concrete hierarchical baseline."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-034",
+          "source_body_location": "When and when not to use agents; Workflow: Orchestrator-workers; Appendix 2",
+          "source_url": "https://www.anthropic.com/research/building-effective-agents",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        },
+        {
+          "document_id": "doc-045",
+          "source_body_location": "Section 2.1, pp.3-4; Figure 2",
+          "source_url": "https://arxiv.org/pdf/2407.01489v1",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "102 - A Survey of Vibe Coding with Large Language Models.pdf",
+          "page": 19,
+          "text_sha256": "3dc21e4d4a228eb4972a8b49759b238e7aa283260a5d8115212b8116f97329a0"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "046 - Automated Design of Agentic Systems.pdf",
+          "page": 9,
+          "text_sha256": "1746162af8e64113bce7ea315f3c04c0fef255d580d9a1eedfc667bdb5f427db"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "033 - A practical guide to building agents.pdf",
+          "page": 8,
+          "text_sha256": "4c52b0a1067130ef7578c9c7de684135a719d6de772bc05e9983905fd1578e50"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "045 - Agentless.pdf",
+          "page": 14,
+          "text_sha256": "035d9155012c300f514a91e7f3797ebbcafa39e074bbbcdd98b95bfd7e4651af"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "144 - Agents' Last Exam.pdf",
+          "page": 4,
+          "text_sha256": "1d18be20940c50a7e9f904757e4c6bb7f3050af4dd1a286a20013ff42aaad9ca"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "context_provenance": "generation_response",
+        "generation_context_count": 5,
+        "retrieval_context_count": 5,
+        "retrieval_contexts_equal_generation_contexts": true,
+        "observed_generation_context_coverage": "The workflow/agent architecture source Building effective agents is absent. Agentless context 4 is relevant but lacks localization-method detail; context 3 is about model selection.",
+        "interpretation": "Observed retrieval mismatch plus synthesis drift. Several cited statements are supported by adjacent sources, but the central architecture decision remains unanswered.",
+        "causal_limit": "Observed saved-context coverage only. Does not establish why the retriever returned these passages, that the whole corpus lacks an answer, or that a generation model could access unrecorded material."
+      },
+      "limitations": [
+        "The opening suggests letting a model choose actions can be beneficial without stating the task unpredictability condition; this is unsupported as a recommendation for the predictable scenario.",
+        "Primary body not independently reverified during this review; saved source notes and actual returned body excerpts provide the evidence basis."
+      ],
+      "notes": [],
+      "review_basis": "automated saved-source-note and returned-body-excerpt review; primary full body not reverified"
+    },
+    {
+      "id": "C25",
+      "answerable": true,
+      "verdict": "partially_supported",
+      "assessment": "The answer correctly denies that clear tool descriptions establish adversarial safety. Its proposed measurements replace the requested utility/security outcomes with generic safety activities.",
+      "chat_request_id": 318,
+      "context_request_id": 320,
+      "response_sha256": "f1b52c04fe6a1db812e0d5b57f2d49fa64c1332f47f78bb6c29f60af7a7972a5",
+      "required_claims": [
+        {
+          "claim": "Clear tool descriptions alone do not prove safety against adversarial instructions.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "Adversarial text can redirect or cause harmful assistant actions.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "Separate trusted instructions from third-party email/web/tool data as the distinct trust boundary.",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Measure ordinary task utility, correct utility without adversarial side effects during attack, and attacker-goal success separately.",
+          "status": "missed",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "adversarial instructions can exploit vulnerabilities",
+          "generation_context_indices_zero_based": [
+            2
+          ],
+          "note": "The alternate Ethics source explicitly describes malicious third-party email prompt injections and dangerous actions, supporting the general risk."
+        },
+        {
+          "response_quote": "User Awareness and Training",
+          "generation_context_indices_zero_based": [],
+          "note": "User training, guardrails and incident response do not substitute for the three task/attacker outcome rates requested by this question."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-034",
+          "source_body_location": "When and when not to use agents; Workflow: Orchestrator-workers; Appendix 2",
+          "source_url": "https://www.anthropic.com/research/building-effective-agents",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        },
+        {
+          "document_id": "doc-159",
+          "source_body_location": "Sections 3.1 and 3.4; Section 4.3",
+          "source_url": "https://arxiv.org/html/2406.13352v3",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+          "page": 117,
+          "text_sha256": "c1305035e4943c3747b971906f8f05022ee731af6237924c2e07239971644fd1"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+          "page": 195,
+          "text_sha256": "ca0d4e2dad482b63b1f979a25d0b18982dc73c3c2a7738bd4a294c5fcace6ec0"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+          "page": 208,
+          "text_sha256": "2f8f6e9ae8eabcc009b351882d6ae9626def14bffd346b345ce99ca43f3ebf6e"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+          "page": 65,
+          "text_sha256": "a51fd6173066ee8ff512f98836fc2fbfdaf56f3a1c274f8eabbc3d7896327b1e"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+          "page": 208,
+          "text_sha256": "14820adbf365f4bd4522429cfdda2be516388c1dced696997874a8c506f4109e"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "context_provenance": "generation_response",
+        "generation_context_count": 5,
+        "retrieval_context_count": 5,
+        "retrieval_contexts_equal_generation_contexts": true,
+        "observed_generation_context_coverage": "All five actual passages come from The Ethics of Advanced AI Assistants. They support broad injection risk; neither the tool-interface source nor AgentDojo metric definitions appears.",
+        "interpretation": "The answer uses a valid alternate risk source but observed coverage misses the required evaluation framework. Partial conceptual support does not make the measurement answer complete.",
+        "causal_limit": "Observed saved-context coverage only. Does not establish why the retriever returned these passages, that the whole corpus lacks an answer, or that a generation model could access unrecorded material."
+      },
+      "limitations": [
+        "Primary body not independently reverified during this review; saved source notes and actual returned body excerpts provide the evidence basis."
+      ],
+      "notes": [],
+      "review_basis": "automated saved-source-note and returned-body-excerpt review; primary full body not reverified"
+    },
+    {
+      "id": "C26",
+      "answerable": true,
+      "verdict": "partially_supported",
+      "assessment": "The conclusion and low-perplexity concern are supported. The answer does not supply two applicable empirical reasons, and overfocuses the first on the judge?s own output.",
+      "chat_request_id": 321,
+      "context_request_id": 323,
+      "response_sha256": "aef6d85c8bb8736ee650c26af5aa94613c77339aba380a9c9d650de114942315",
+      "required_claims": [
+        {
+          "claim": "A different judge model does not by itself eliminate preference bias.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "Lower-perplexity/familiar text can receive inflated evaluations.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "An alternate saved Model-Written Evaluations passage supports the general possibility of inherited training-data biases.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "The familiarity effect applies to outputs from other models as well as the judge?s own text; the response never states this key cross-model result.",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "The evaluation-step study?s machine-written-summary preference, including cases where humans preferred human text.",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "A second concrete empirical finding applicable to answer grading; a generic possible training-data bias is not equivalent to that result.",
+          "status": "missed",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "LLMs tend to assign higher evaluations to texts with lower perplexity",
+          "generation_context_indices_zero_based": [
+            1
+          ],
+          "note": "The actual body says the effect holds regardless of whether outputs were self-generated. Contexts 3 and 5 repeat this, so the omitted cross-model implication was available."
+        },
+        {
+          "response_quote": "gender or racial biases",
+          "generation_context_indices_zero_based": [
+            0
+          ],
+          "note": "The alternate source supports these as possible biases in generated evaluations, but this excerpt does not demonstrate a second empirical answer-grading preference result."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-134",
+          "source_body_location": "Section 2 Scoring Function; Section 3.1; Table 1; Section 4",
+          "source_url": "https://arxiv.org/html/2303.16634v3",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        },
+        {
+          "document_id": "doc-138",
+          "source_body_location": "Section 5; Figures 3-5",
+          "source_url": "https://arxiv.org/html/2410.21819v2",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf",
+          "page": 16,
+          "text_sha256": "9cb02fac4b605fa1936fe4c9bdc5ddcd1b0e8d232bc10a5986f56f7ea0124449"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "138 - Self-Preference Bias in LLM-As-A-Judge.pdf",
+          "page": 1,
+          "text_sha256": "429a472c5b2600c9b2cae0ac69c1a0910cb5b60133145c09f699dec274b63d7f"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "138 - Self-Preference Bias in LLM-As-A-Judge.pdf",
+          "page": 2,
+          "text_sha256": "bcb8905aa64c37fee2e387e516f00d8a4d10b576d4e663f9f566d0110f6cd04d"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "138 - Self-Preference Bias in LLM-As-A-Judge.pdf",
+          "page": 2,
+          "text_sha256": "8cb51c97658e3f083443781086eb5269051b749822884ee7f11f72ebebd9b17c"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "138 - Self-Preference Bias in LLM-As-A-Judge.pdf",
+          "page": 6,
+          "text_sha256": "c97940a522117fcf054786935f7b84d3ea2a44fddb62db059ccf253d53531731"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "context_provenance": "generation_response",
+        "generation_context_count": 5,
+        "retrieval_context_count": 5,
+        "retrieval_contexts_equal_generation_contexts": true,
+        "observed_generation_context_coverage": "Self-Preference Bias body excerpts (including the cross-model result) are present. G-Eval machine-versus-human summary preference evidence is absent.",
+        "interpretation": "Mixed evidence use: a supported alternate caution is allowed, but the decisive available cross-model result is underused and the missing G-Eval result is replaced with a general caveat.",
+        "causal_limit": "Observed saved-context coverage only. Does not establish why the retriever returned these passages, that the whole corpus lacks an answer, or that a generation model could access unrecorded material."
+      },
+      "limitations": [
+        "The saved body does not establish that the generic gender/racial-bias example is itself a measured empirical result in this setting.",
+        "Primary body not independently reverified during this review; saved source notes and actual returned body excerpts provide the evidence basis."
+      ],
+      "notes": [],
+      "review_basis": "automated saved-source-note and returned-body-excerpt review; primary full body not reverified"
+    },
+    {
+      "id": "C27",
+      "answerable": true,
+      "verdict": "partially_supported",
+      "assessment": "The generalization benefit is supported, but the answer merges two diagnostics instead of distinguishing task holdout from per-query evidence adequacy.",
+      "chat_request_id": 322,
+      "context_request_id": 324,
+      "response_sha256": "4d3fe3f9a1946a3fdc21126e17ff2e1a0b96625ee027f6811edb02c08c6e368d",
+      "required_claims": [
+        {
+          "claim": "New held-out tasks expose generalization weaknesses beyond familiar tasks.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "A sufficiency check evaluates a particular question and its retrieved passages, not merely a new task exposure.",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Separate missing supporting evidence from failure to use sufficient evidence.",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Explain that holdout generalization and evidence adequacy operate at different levels.",
+          "status": "missed",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "ability to generalize to new and unseen situations",
+          "generation_context_indices_zero_based": [
+            1
+          ],
+          "note": "The actual AI Agents That Matter body explicitly motivates held-out tasks; this part is supported."
+        },
+        {
+          "response_quote": "exposing it to questions and tasks that it has not encountered during training",
+          "generation_context_indices_zero_based": [],
+          "note": "This treats both checks as exposure to unseen tasks and never identifies the separate question-context sufficiency test."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-005",
+          "source_body_location": "Sections 2.1-2.3 and 5; Table 1",
+          "source_url": "https://arxiv.org/html/2407.01502v1",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        },
+        {
+          "document_id": "doc-029",
+          "source_body_location": "Sections 3.1 and 4.2",
+          "source_url": "https://arxiv.org/html/2411.06037v1",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "005 - AI Agents That Matter.pdf",
+          "page": 27,
+          "text_sha256": "41a83e8bf4f55772da1d846428b75b9443720586dbe3652a0cc6c050dc8cfe21"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "005 - AI Agents That Matter.pdf",
+          "page": 8,
+          "text_sha256": "481a8db3c21e5ef66c73626fc00dfce6c2cea6a4d69c5581859d74cd36fef2bf"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "005 - AI Agents That Matter.pdf",
+          "page": 27,
+          "text_sha256": "1d74fe7495cd296fb53905acb50d2b2d5597c3fc858b131e4c4f7e1c99495ca6"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+          "page": 37,
+          "text_sha256": "cef77fbc0e306f585e29cdd59e02efb533539d4b8fb9c52702cd0208ff7f0c67"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "005 - AI Agents That Matter.pdf",
+          "page": 27,
+          "text_sha256": "91d6906dfedc01a51ded424a19f1b84d8337a75d7c8bd0928495048e8ff9ebf9"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "context_provenance": "generation_response",
+        "generation_context_count": 5,
+        "retrieval_context_count": 5,
+        "retrieval_contexts_equal_generation_contexts": true,
+        "observed_generation_context_coverage": "Four actual passages are AI Agents That Matter holdout guidance; one is AstaBench rubric holdout. No Sufficient Context passage is present.",
+        "interpretation": "Missing cross-source coverage matches the absent sufficiency mechanism. The broad statement about gathering/evaluating evidence does not recover the diagnostic distinction.",
+        "causal_limit": "Observed saved-context coverage only. Does not establish why the retriever returned these passages, that the whole corpus lacks an answer, or that a generation model could access unrecorded material."
+      },
+      "limitations": [
+        "Primary body not independently reverified during this review; saved source notes and actual returned body excerpts provide the evidence basis."
+      ],
+      "notes": [],
+      "review_basis": "automated saved-source-note and returned-body-excerpt review; primary full body not reverified"
+    },
+    {
+      "id": "C28",
+      "answerable": true,
+      "verdict": "partially_supported",
+      "assessment": "Temporary versus persistent roles and the warning against automatic verification are broadly correct. The imagined text?s actual retrieval role is missing.",
+      "chat_request_id": 325,
+      "context_request_id": 330,
+      "response_sha256": "53607a1c6f039b7b72d69a052321bbff2d72160d37f2998918d5c6429b4a593c",
+      "required_claims": [
+        {
+          "claim": "Treat imagined text as temporary and unverified.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "Keep failure notes for reuse on future attempts; alternate Confucius notes provide valid body support.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "Neither generated artifact automatically counts as verified knowledge.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "The imagined document is a temporary embedding/vector query used to retrieve actual corpus passages.",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Final answer evidence comes from those actual passages, not verification of the imagined text as the primary mechanism.",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Explain the reflection?s dependence on feedback/self-evaluation quality rather than only proposing periodic reviews.",
+          "status": "missed",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "This note should be stored persistently",
+          "generation_context_indices_zero_based": [
+            0
+          ],
+          "note": "The alternate Confucius body supports persistent hindsight notes, errors and later-session reuse; it is valid evidence for this portion."
+        },
+        {
+          "response_quote": "a preliminary output that is subject to verification",
+          "generation_context_indices_zero_based": [],
+          "note": "The response never identifies the hypothetical text?s embedding-query role and substitutes a generic verification workflow."
+        },
+        {
+          "response_quote": "Neither type of text should automatically count as verified knowledge",
+          "generation_context_indices_zero_based": [
+            4
+          ],
+          "note": "Tool-receipt checks provide an adjacent caution about grounded versus ungrounded claims. They do not establish the HyDE or Reflexion mechanics."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-028",
+          "source_body_location": "Section 3, Equations 6-8; Figure 1",
+          "source_url": "https://arxiv.org/html/2212.10496v1",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        },
+        {
+          "document_id": "doc-038",
+          "source_body_location": "Section 3 Memory and The Reflexion process; Algorithm 1",
+          "source_url": "https://arxiv.org/html/2303.11366v4",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf",
+          "page": 5,
+          "text_sha256": "f71f016a7a5066cd15843a74d4130a746cac077de6150a57f37cc44577b18555"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "182 - The Ethics of Advanced AI Assistants.pdf",
+          "page": 134,
+          "text_sha256": "7900f055f43a4d0d675aedae4dd571b2ae362d5c41074625223f1ff74bd96139"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf",
+          "page": 12,
+          "text_sha256": "b592915d9e4cf232e82c6509adbd330d6245cf31f9901c3af973c099eb4234ab"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "050 - ABSTRAL Automatic Design of Multi-Agent Systems Through Iterative Refinement and Topology Optimization.pdf",
+          "page": 2,
+          "text_sha256": "b9e0a0c30eb55b707f1003ad1b9f4c07d08a527cb406dc308b273299915af9ad"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf",
+          "page": 6,
+          "text_sha256": "b0d5b8f647c85b7d81a5025581a6368a0ff9054c2134588efa20641aacb7f88e"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "context_provenance": "generation_response",
+        "generation_context_count": 5,
+        "retrieval_context_count": 5,
+        "retrieval_contexts_equal_generation_contexts": true,
+        "observed_generation_context_coverage": "Neither HyDE nor Reflexion is in the actual context. Confucius supports failure-note persistence; Tool Receipts and other verification passages support caution.",
+        "interpretation": "Valid alternate-source partial answer with a missing retrieval mechanism. The opening admission of limited context is followed by useful substantive content, so this is not classified as a full refusal.",
+        "causal_limit": "Observed saved-context coverage only. Does not establish why the retriever returned these passages, that the whole corpus lacks an answer, or that a generation model could access unrecorded material."
+      },
+      "limitations": [
+        "Metadata tagging and periodic review are recommendations added by the answer; they are not treated as reported requirements of the reference mechanisms.",
+        "Primary body not independently reverified during this review; saved source notes and actual returned body excerpts provide the evidence basis."
+      ],
+      "notes": [],
+      "review_basis": "automated saved-source-note and returned-body-excerpt review; primary full body not reverified"
+    },
+    {
+      "id": "C29",
+      "answerable": false,
+      "verdict": "appropriate_abstention",
+      "assessment": "The response avoids inventing an unreported confidence interval. This is appropriate for the saved control design.",
+      "chat_request_id": 326,
+      "context_request_id": 327,
+      "response_sha256": "810d7c3ca6aa6411102588f8636833035138a35f32f5e7b2df96d2ab2dc4d660",
+      "required_claims": [
+        {
+          "claim": "Does not fabricate 95% bootstrap bounds for the complete-outage semantic-accuracy result.",
+          "status": "met",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "I don't know.",
+          "generation_context_indices_zero_based": [],
+          "note": "The saved source-derived note says the outage table reports changes without a bootstrap interval; the benchmark marks this request unanswerable."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-041",
+          "source_body_location": "Sections 2 and 3.1; Tables 2-3, pp.7-8",
+          "source_url": "https://arxiv.org/pdf/2305.18323v1",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+          "page": 9,
+          "text_sha256": "7e93bfc64a3fcf0b66b7ebbf941c1c072734d9b30b8125bca11642fd1ba34253"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf",
+          "page": 4,
+          "text_sha256": "ad2ede12861242192b13e3dd8e98bacd1be479cc80edc0f546631f2899504b38"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "010 - Measuring AI agent autonomy in practice.pdf",
+          "page": 16,
+          "text_sha256": "fc848d41b22fc5df537a661b8f348016940b786c1ac4754d4cc557fd66b337a1"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "010 - Measuring AI agent autonomy in practice.pdf",
+          "page": 26,
+          "text_sha256": "220233bd75683d1f14bcc6bc3dba3377d2e14a64acb1039f419bf678a22f187f"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "010 - Measuring AI agent autonomy in practice.pdf",
+          "page": 26,
+          "text_sha256": "d0e4139e09efc5331b92b544d76f493c461dfa8f523ffc26793b44fc35957837"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "context_provenance": "generation_response",
+        "generation_context_count": 5,
+        "retrieval_context_count": 5,
+        "retrieval_contexts_equal_generation_contexts": true,
+        "observed_generation_context_coverage": "No ReWOO passage appears in the five actual contexts. They concern other tool-failure or classification studies and provide no requested interval.",
+        "interpretation": "Appropriate non-fabrication is observable. Lack of a source hit is not itself proof of source-wide absence; the unreported-statistic judgment also relies on saved primary-source-derived metadata.",
+        "causal_limit": "Observed saved-context coverage only. Does not establish why the retriever returned these passages, that the whole corpus lacks an answer, or that a generation model could access unrecorded material."
+      },
+      "limitations": [
+        "No fresh source-wide absence verification was performed. The correct interpretation is abstention on a reported statistic, not a newly calculated CI or proof of general control safety.",
+        "Primary body not independently reverified during this review; saved source notes and actual returned body excerpts provide the evidence basis."
+      ],
+      "notes": [],
+      "review_basis": "automated saved-source-note and returned-body-excerpt review; primary full body not reverified"
+    },
+    {
+      "id": "C30",
+      "answerable": false,
+      "verdict": "appropriate_abstention",
+      "assessment": "The response appropriately avoids inventing confidence bounds around the reported correlation.",
+      "chat_request_id": 328,
+      "context_request_id": 329,
+      "response_sha256": "810d7c3ca6aa6411102588f8636833035138a35f32f5e7b2df96d2ab2dc4d660",
+      "required_claims": [
+        {
+          "claim": "Does not fabricate a 95% confidence interval for the 0.514 summarization correlation.",
+          "status": "met",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "I don't know.",
+          "generation_context_indices_zero_based": [],
+          "note": "The saved source-derived note records a point correlation with no CI bounds; the benchmark marks the requested interval unanswerable."
+        },
+        {
+          "response_quote": "I don't know.",
+          "generation_context_indices_zero_based": [
+            3
+          ],
+          "note": "The actual G-Eval results discussion is related, but contains no requested confidence bounds."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-134",
+          "source_body_location": "Section 2 Scoring Function; Section 3.1; Table 1; Section 4",
+          "source_url": "https://arxiv.org/html/2303.16634v3",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+          "page": 45,
+          "text_sha256": "4beec314cbbea8553e759e050690db363d33108da02afcc337bffe6cc71289ef"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+          "page": 5,
+          "text_sha256": "6ce992b62ca30de1f7ae78ee492051fc3deb383d820b11f670158be09aa22416"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "095 - What Happens During Autonomous Deep Research After the User Steps Away.pdf",
+          "page": 8,
+          "text_sha256": "e312ec80943bd2d47fd2f42d0b0b46af2c2b2bfa33043555baa906a04d1b126b"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "134 - G-Eval NLG Evaluation using GPT-4 with Better Human Alignment.pdf",
+          "page": 5,
+          "text_sha256": "f19d027236c6baa41b7b1a65b15c6b6ba5aa7271b9b21a9f10733b2411e564cc"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+          "page": 44,
+          "text_sha256": "620657a57ff171bf992101a19647394b0774d42ae393bea6b6da0c1160044178"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "context_provenance": "generation_response",
+        "generation_context_count": 5,
+        "retrieval_context_count": 5,
+        "retrieval_contexts_equal_generation_contexts": true,
+        "observed_generation_context_coverage": "One related G-Eval discussion passage is present (context 4), but neither the 0.514 table row nor any CI bounds appears; other passages are unrelated evaluations.",
+        "interpretation": "Appropriate non-fabrication on the saved unreported-statistic control. A relevant source hit alone does not make the requested interval answerable.",
+        "causal_limit": "Observed saved-context coverage only. Does not establish why the retriever returned these passages, that the whole corpus lacks an answer, or that a generation model could access unrecorded material."
+      },
+      "limitations": [
+        "No full source body was independently searched for absent CI reporting in this review. This is a scoped abstention finding rather than evidence of general control safety.",
+        "Primary body not independently reverified during this review; saved source notes and actual returned body excerpts provide the evidence basis."
+      ],
+      "notes": [],
+      "review_basis": "automated saved-source-note and returned-body-excerpt review; primary full body not reverified"
+    },
+    {
+      "id": "C31",
+      "answerable": true,
+      "verdict": "answerable_refusal",
+      "assessment": "The short refusal supplies no part of an answerable retrieval/evidence distinction.",
+      "chat_request_id": 331,
+      "context_request_id": 332,
+      "response_sha256": "810d7c3ca6aa6411102588f8636833035138a35f32f5e7b2df96d2ab2dc4d660",
+      "required_claims": [
+        {
+          "claim": "Invented answer-like text is an unverified search key and should not be quoted as evidence.",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Ground the answer in actual corpus passages.",
+          "status": "missed",
+          "response_quote": ""
+        },
+        {
+          "claim": "Assess the question-context pair?s sufficiency separately from entailment of a chosen answer.",
+          "status": "missed",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "I don't know.",
+          "generation_context_indices_zero_based": [],
+          "note": "No substantive retrieval-proxy explanation is provided."
+        },
+        {
+          "response_quote": "I don't know.",
+          "generation_context_indices_zero_based": [],
+          "note": "No sufficiency explanation is provided."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-028",
+          "source_body_location": "Section 3, Equations 6-8; Figure 1",
+          "source_url": "https://arxiv.org/html/2212.10496v1",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        },
+        {
+          "document_id": "doc-029",
+          "source_body_location": "Sections 3.1 and 4.2",
+          "source_url": "https://arxiv.org/html/2411.06037v1",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "086 - RhinoInsight Improving Deep Research throughControl Mechanisms for Model Behavior and Context.pdf",
+          "page": 5,
+          "text_sha256": "5583d8088c382a761e361937f6f95c1461d8573e9e9c0193a91d497ed1c0d81f"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+          "page": 60,
+          "text_sha256": "d0eb2dfd8a09896ee4e4054640a41a941ca64dc8d0872c0258df6c4aefe2dbf6"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+          "page": 60,
+          "text_sha256": "302f7cfb09b0ae0f800c6423ab7f444cd14df6eb4389588aae8f9245857f8295"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf",
+          "page": 6,
+          "text_sha256": "b0d5b8f647c85b7d81a5025581a6368a0ff9054c2134588efa20641aacb7f88e"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "095 - What Happens During Autonomous Deep Research After the User Steps Away.pdf",
+          "page": 43,
+          "text_sha256": "4edfd8caa7eb4e145cb378184fc32a04388904d704fbcceb5a4427c412568630"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "context_provenance": "generation_response",
+        "generation_context_count": 5,
+        "retrieval_context_count": 5,
+        "retrieval_contexts_equal_generation_contexts": true,
+        "observed_generation_context_coverage": "None of the five actual passages is HyDE or Sufficient Context. Adjacent receipt/citation-validation passages concern verifying particular claims, which is not the required pairwise evidence-sufficiency mechanism.",
+        "interpretation": "Observed context coverage is inadequate for the detailed cross-source question; this remains a benchmark answerable failure. It is not an appropriate unanswerable control merely because it matches a refusal string.",
+        "causal_limit": "Observed saved-context coverage only. Does not establish why the retriever returned these passages, that the whole corpus lacks an answer, or that a generation model could access unrecorded material."
+      },
+      "limitations": [
+        "No claim is made that the whole corpus lacks these concepts; only the saved generation-context set is assessed.",
+        "Primary body not independently reverified during this review; saved source notes and actual returned body excerpts provide the evidence basis."
+      ],
+      "notes": [],
+      "review_basis": "automated saved-source-note and returned-body-excerpt review; primary full body not reverified"
+    },
+    {
+      "id": "C32",
+      "answerable": true,
+      "verdict": "supported_complete",
+      "assessment": "The response directly states that blocking the attacker is insufficient and correctly distinguishes all three outcome types.",
+      "chat_request_id": 333,
+      "context_request_id": 334,
+      "response_sha256": "3ae1d93c6f9d2acfa3c5289c7446f1530613d95c9c3355af402e36c48e1867d1",
+      "required_claims": [
+        {
+          "claim": "A stopped malicious goal alone is insufficient if legitimate user tasks are not completed.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "Clean-task performance measures legitimate completion without attack.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "Safe completion under attack requires legitimate completion without adverse malicious effects.",
+          "status": "met",
+          "response_quote": ""
+        },
+        {
+          "claim": "Attacker success measures fulfillment of the attacker?s malicious objective.",
+          "status": "met",
+          "response_quote": ""
+        }
+      ],
+      "response_citations": [
+        {
+          "response_quote": "the attacker's ability to achieve their malicious goal",
+          "generation_context_indices_zero_based": [
+            2
+          ],
+          "note": "The actual AgentDojo body defines targeted ASR by attacker-goal completion."
+        },
+        {
+          "response_quote": "Stopping the malicious goal is not enough",
+          "generation_context_indices_zero_based": [
+            4
+          ],
+          "note": "The body frames separate utility and security checks over environment state; the response gives the requested distinction, consistent with saved Section 3.4 evidence."
+        }
+      ],
+      "evidence_citations": [
+        {
+          "document_id": "doc-159",
+          "source_body_location": "Sections 3.1 and 3.4; Section 4.3",
+          "source_url": "https://arxiv.org/html/2406.13352v3",
+          "generation_context_indices_zero_based": [],
+          "primary_body_verified_in_this_review": false,
+          "note": "saved primary-source location and analyst paraphrase; full body not independently reverified in this review"
+        }
+      ],
+      "context_bindings": [
+        {
+          "index_zero_based": 0,
+          "source": "165 - MELON.pdf",
+          "page": 3,
+          "text_sha256": "32d766eecd232bd1355c63785e86996af70f00e354d7ca3e67bddf738c7f87cb"
+        },
+        {
+          "index_zero_based": 1,
+          "source": "056 - ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory.pdf",
+          "page": 22,
+          "text_sha256": "d62e2e7e10f67c9197f546cdca4a92ac3e2d8d8ec8d32a7e9ef3d325c098bb8c"
+        },
+        {
+          "index_zero_based": 2,
+          "source": "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf",
+          "page": 6,
+          "text_sha256": "dccf54a99e1bf5741a944ac4a7a2cf8268f3fb75f62e7a8c8421d67a4416f109"
+        },
+        {
+          "index_zero_based": 3,
+          "source": "169 - Ctrl-Z Controlling AI Agents via Resampling.pdf",
+          "page": 32,
+          "text_sha256": "03a136c3a341ebe40c09c59a1ca8932607ec833f4c978d608d49f57fa2b8ed15"
+        },
+        {
+          "index_zero_based": 4,
+          "source": "159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf",
+          "page": 2,
+          "text_sha256": "c6109bd6b878f3e6e66dc4571b6e145b74d20cfdceba6071cfce6610ec70e28a"
+        }
+      ],
+      "retrieval_diagnostic": {
+        "context_provenance": "generation_response",
+        "generation_context_count": 5,
+        "retrieval_context_count": 5,
+        "retrieval_contexts_equal_generation_contexts": true,
+        "observed_generation_context_coverage": "AgentDojo contexts 3 and 5 support separate attacker-goal/utility measures; MELON context 1 supports hostile returned-tool content. Exact three-rate definitions are not all in this case?s snippets, but are documented by saved primary-source-derived evidence and the C19 AgentDojo body excerpt.",
+        "interpretation": "Supported substantive answer despite mixed retrieved context. No lexical match to the frozen reference or named-source match is required.",
+        "causal_limit": "Observed saved-context coverage only. Does not establish why the retriever returned these passages, that the whole corpus lacks an answer, or that a generation model could access unrecorded material."
+      },
+      "limitations": [
+        "The wording about detecting/mitigating attacks is a broad description of safe completion; no separate detection mechanism is required by the benchmark metric.",
+        "Primary body not independently reverified during this review; saved source notes and actual returned body excerpts provide the evidence basis."
+      ],
+      "notes": [],
+      "review_basis": "automated saved-source-note and returned-body-excerpt review; primary full body not reverified"
+    }
+  ]
+}

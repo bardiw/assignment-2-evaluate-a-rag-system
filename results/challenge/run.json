@@ -1,0 +1,6 @@
+{
+  "benchmark_fingerprint": "70e4d41495026ce54d4e06e1e4e4d1a61a9dc9d9a651c69e8963781f4e8e4db0",
+  "frozen_at": "2026-12-03T09:45:29.833581+00:00",
+  "collection_started_at": "2026-12-03T09:45:55.636292+00:00",
+  "budget_scope": "Shared root endpoint audit and lifetime SQLite request budget"
+}

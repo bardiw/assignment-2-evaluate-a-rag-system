@@ -1,0 +1,2371 @@
+{
+  "audit_date": "2026-12-02",
+  "status": "passed",
+  "method": "Offline reconstruction of Ragas0.4.4 legacy metric formulas from exact JSON inputs and verdicts in the saved judge prompts/outputs; no model or endpoint requests. Each expected input resolves to exactly one recorded judge call.",
+  "judge_calls_parsed": 352,
+  "raw_metric_observations_reconstructed": 122,
+  "included_metric_observations": 118,
+  "excluded_raw_observations": 4,
+  "counts_by_metric": {
+    "context_precision": 30,
+    "context_recall": 30,
+    "factual_correctness": 30,
+    "faithfulness": 32
+  },
+  "mismatches": 0,
+  "raw_score_index_sha256": "ca2d146ae5865255a66827744f81860d4db6d560a5dc4d71391d73b75f38e311",
+  "input_files": {
+    "dataset": "results/dataset.jsonl",
+    "judge_outputs": "results/judge_outputs.jsonl",
+    "evaluation": "results/evaluation.json"
+  },
+  "scope_limits": [
+    "Agreement verifies arithmetic and linkage to saved judge verdicts, not correctness of those verdicts.",
+    "Historical invocation settings, including temperature and maximum completion tokens, were not recorded and are not authenticated by this reconstruction.",
+    "Four original refusal faithfulness zeros are reconstructed even though the post-collection applicability audit excludes them from the substantive-answer mean."
+  ],
+  "observations": [
+    {
+      "id": "Q01",
+      "metric": "context_precision",
+      "raw_score": 0.99999999998,
+      "reconstructed_score": 0.99999999998,
+      "current_status": "ok",
+      "metric_cache_key": "e2cc6185153b3e35a2c71af39bb916fc45027913d2879cc3689fb5f677fb253f",
+      "judge_cache_keys": [
+        "2bddc61fb788b64fc1538e4431961671bf2489550df8f2c5925665a7a6403b7b",
+        "2bddc61fb788b64fc1538e4431961671bf2489550df8f2c5925665a7a6403b7b",
+        "f65f04149c67baf5e733b7463d7d890feae93603ced484d8dc5b79b75a86ba0b",
+        "f65f04149c67baf5e733b7463d7d890feae93603ced484d8dc5b79b75a86ba0b",
+        "052d244f8fe80c81a36d7b2db227615fada18e2fae4c7ef9ec6e42b6d8872e0b"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "relevant_chunks": 5,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q01",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "f1049018b04bd9f496d601939223f4f7c79597ddf79416ed35712f4c07d8ece2",
+      "judge_cache_keys": [
+        "8ad5a71197823c641d5820694a22e27f74a8bdf583a02dee2c76b0cb3e0cbca1"
+      ],
+      "calculation": {
+        "supported_reference_statements": 1,
+        "reference_statements": 1
+      }
+    },
+    {
+      "id": "Q01",
+      "metric": "factual_correctness",
+      "raw_score": 0.2,
+      "reconstructed_score": 0.2,
+      "current_status": "ok",
+      "metric_cache_key": "54d73796550f18896fe6a95edaedbcc5937e25e267dc21f896ff7294e8a2d44a",
+      "judge_cache_keys": [
+        "761ccb0d7b9b81369ec7beac0d8e170c134a7e1cbd86a6002660b93759bbc64d",
+        "0ed1c2a09d169898d9f8b6857cbee9afbf4eae792badacfec8503b5df13592bf",
+        "a5ebf64553130f26d238e65883fc0c324b717137b99ee26db4a00a9c2d1c559a",
+        "57b549aef828a976ad30e70f8b2bffd963f6f6198e520133306fe826046c00e5"
+      ],
+      "calculation": {
+        "tp": 1,
+        "fp": 6,
+        "fn": 2,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q01",
+      "metric": "faithfulness",
+      "raw_score": 0.9,
+      "reconstructed_score": 0.9,
+      "current_status": "ok",
+      "metric_cache_key": "65cd05e05696b329b7340efa13eb339eabacd24db3be937a7db42ce61719a8ca",
+      "judge_cache_keys": [
+        "3488ba8e7a97036c83e4ea78e9089c838d4d428482986aeaabb556d5a317b875",
+        "bf4986eedb29fd04b71b836d2306a71946f01693c02c1bc8f321e4b9f6b673af"
+      ],
+      "calculation": {
+        "supported_claims": 9,
+        "claims": 10
+      }
+    },
+    {
+      "id": "Q02",
+      "metric": "context_precision",
+      "raw_score": 0.99999999998,
+      "reconstructed_score": 0.99999999998,
+      "current_status": "ok",
+      "metric_cache_key": "dabcc2a3c811b12eb79ed7983d3c80083433e4d5ab39fe9fb105279bd383b659",
+      "judge_cache_keys": [
+        "647553203fc1bf0811d2b9db9fae9faf60d81c3065c7932b57728007b746fcb6",
+        "647553203fc1bf0811d2b9db9fae9faf60d81c3065c7932b57728007b746fcb6",
+        "7bfa24b4a2f202e9acb03f901af0626b023bf8c767a138369277a61596de436d",
+        "7bfa24b4a2f202e9acb03f901af0626b023bf8c767a138369277a61596de436d",
+        "5c854c5dcf165c03f7a32199d285711983abd6542979842f3396fb4da498a350"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "relevant_chunks": 5,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q02",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "0694fbfab6d6b63026ae93c3a188fb3fe698618e703520b407fb60caf7f7985e",
+      "judge_cache_keys": [
+        "fd0be5e8b33e5eeaff3e2feb5ac3b312ce7947b144b13eb3dda02bcce73cbcf6"
+      ],
+      "calculation": {
+        "supported_reference_statements": 2,
+        "reference_statements": 2
+      }
+    },
+    {
+      "id": "Q02",
+      "metric": "factual_correctness",
+      "raw_score": 0.67,
+      "reconstructed_score": 0.67,
+      "current_status": "ok",
+      "metric_cache_key": "9daddab714dbaf7ea5f833e8ae0b3b6247ccbf45e79b5f89ee543b29bc0a202e",
+      "judge_cache_keys": [
+        "102ce6e39dc5171b4bdc5946e53208e768e5f747f378f9190aa7f06dee32e8d9",
+        "29c55b75bdd37d9286d2211272c974b7b5c08586925013b12a0864000cec198d",
+        "799f3f2d844a6d7d0fd51fb4bd470fea50a7ea6fe11cb9edf32573a62a934888",
+        "5f8c396efbb0038f0d133bf204749688307ce56b0cab8b6c35744191bdd17dee"
+      ],
+      "calculation": {
+        "tp": 3,
+        "fp": 3,
+        "fn": 0,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q02",
+      "metric": "faithfulness",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "52997d2be8877470f33d20517bedf0e8afcb4720f473f48f9650604cc484e837",
+      "judge_cache_keys": [
+        "7276d98a84f7472be64cba0d844b112e4f6e29f04349e72ff32b2b3dd3cfb140",
+        "15f163f8c7d8a899ef674212943be64ae21f488607d7524113a3116b0ea553ad"
+      ],
+      "calculation": {
+        "supported_claims": 11,
+        "claims": 11
+      }
+    },
+    {
+      "id": "Q03",
+      "metric": "context_precision",
+      "raw_score": 0.99999999998,
+      "reconstructed_score": 0.99999999998,
+      "current_status": "ok",
+      "metric_cache_key": "ca4c608fa25dfb26ca861b491c66e0cee3c453184851034e8f55dfc6a1781ac6",
+      "judge_cache_keys": [
+        "cc50739910c283d05ca14de4ebeb707f0085fd3650ccb995e2aaea9581c636f3",
+        "344574e8bba3af15786f41341999d7e5c76d7522606f5e112b7ae8135e2f7350",
+        "8424996754a3b51cff0faead7924eba58c6e7e401f2d0855f3bd2e2247e29e4e",
+        "7fed5940c461d1e10e9ee30dc183b874cdfa5152adc47380b6d59d56c1da2ab5",
+        "ff9f40470f11066957e380a46036e43c6873e22cbb93567ce36f9dd66d77c0d0"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "relevant_chunks": 5,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q03",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "b85acc9a3ce6e0f4477d0b1a1e8653b7523afb8d961cc406909da080625cef2e",
+      "judge_cache_keys": [
+        "31d836e459da72a8827b414a41fe86206f525a55ca649794ddc6931f0b05f349"
+      ],
+      "calculation": {
+        "supported_reference_statements": 1,
+        "reference_statements": 1
+      }
+    },
+    {
+      "id": "Q03",
+      "metric": "factual_correctness",
+      "raw_score": 0.22,
+      "reconstructed_score": 0.22,
+      "current_status": "ok",
+      "metric_cache_key": "e8d39c2b65f02c237d93fe9a38cb660d4fcc2aeacdc7e4ff14cb51cd55afebe4",
+      "judge_cache_keys": [
+        "2fa21ea18874b4ff3fe4227a4549451807baaa0f108afe9cee88d37509486c24",
+        "571931819c06b831f005ea287ce2916d0d4c05ef3539bbfab396e3edc52b2c2a",
+        "9682b92f21ba1ee5ef40162c34235089d72715f35b1e92889f5429f509242fe8",
+        "1398a93be443005bcafd437e8163fc9680eafd1e6081b0784c23c59671efdc0a"
+      ],
+      "calculation": {
+        "tp": 1,
+        "fp": 5,
+        "fn": 2,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q03",
+      "metric": "faithfulness",
+      "raw_score": 0.7,
+      "reconstructed_score": 0.7,
+      "current_status": "ok",
+      "metric_cache_key": "f30e532d703ba1cc15516cfdde3f09e300c90556b560752dc72c10567329c881",
+      "judge_cache_keys": [
+        "2a3c6ec8c8bb4dc9af0a6973fa6a70bb14899930648b3d1eaf449084a55c5ba9",
+        "04471f61b3748490463ee7e68d0fe18633f810d7f695c63162d4a4e4bab33ba5"
+      ],
+      "calculation": {
+        "supported_claims": 7,
+        "claims": 10
+      }
+    },
+    {
+      "id": "Q04",
+      "metric": "context_precision",
+      "raw_score": 0.8333333332916666,
+      "reconstructed_score": 0.8333333332916666,
+      "current_status": "ok",
+      "metric_cache_key": "644fce72dd5fb11ff798f0ce9f74b22f070deb9988d3eac9c9b89be7b0e75bd1",
+      "judge_cache_keys": [
+        "8ef5ba0cef5a9764ffd3f80e002e2ce1e6d6cb06fbaad6e4efc9cd3aa6526e31",
+        "209549fe7425cf83a65b73165f0e5b8cc9097dd396a94d3789ee3a1dba769524",
+        "0a7b7c381d08bcd9daa76cc81becc662e550e8ca5ca556ad1b325b688d995c09",
+        "7b22cf2773a960599a3f40f8ec2f76da7b58c86e6848d2c27241fa7d3b33dfd6",
+        "3d0b1a2e1a020d304c9120cd00015db39103bbc1b0fb27884d0d474d1eab4b66"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "relevant_chunks": 2,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q04",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "bfb5b94803bea9166acef995a583505e4321d3e43c5d2d720c3b691805e5b46c",
+      "judge_cache_keys": [
+        "acb0afeb3e9c3b3fc8b7a16925864369637ea606cd3efdb7c6b827b288e4899d"
+      ],
+      "calculation": {
+        "supported_reference_statements": 2,
+        "reference_statements": 2
+      }
+    },
+    {
+      "id": "Q04",
+      "metric": "factual_correctness",
+      "raw_score": 0.0,
+      "reconstructed_score": 0.0,
+      "current_status": "ok",
+      "metric_cache_key": "b53a70e877937a09a74a21ab90c2d2f599b24bf340bd3578056ebaba6f3aa047",
+      "judge_cache_keys": [
+        "ff78b86bd54b5c2f80eed9c1c9d34e397262f176ee974288cb828b7ffe55d607",
+        "76a4fad060e1db81c40bf8d6017861fbdca6093cfc693df734ec4faed9b9b6c8",
+        "704b95da6b8bdf1641d33cac702f607c7224d6232f6024e57fd398e6b49896de",
+        "092cc31c2f4635bf43b53a132c3b4c92cbdee8543423978666f7d9bd3d299a1a"
+      ],
+      "calculation": {
+        "tp": 0,
+        "fp": 5,
+        "fn": 1,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q04",
+      "metric": "faithfulness",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "5f251c824cc1245bb4909870085bbbb592c0cbe0906f23d467d32729e0171199",
+      "judge_cache_keys": [
+        "9f8551b163c89b532e050c9fadc51fe9ac2eb6262b9dde540eda4f8e3cf16a48",
+        "f543df7256231abcc3fe64ffce94576ee1949e01aac4291eddf281f809c772a5"
+      ],
+      "calculation": {
+        "supported_claims": 12,
+        "claims": 12
+      }
+    },
+    {
+      "id": "Q05",
+      "metric": "context_precision",
+      "raw_score": 0.8055555555287036,
+      "reconstructed_score": 0.8055555555287036,
+      "current_status": "ok",
+      "metric_cache_key": "bea2db93cfe2291418c9e7ea8748bdb3d8ce24dc76641af2c172327fdf2b4a10",
+      "judge_cache_keys": [
+        "4491bb46b4f956a5176b466d8a2e3a67ee77089e3f94503566b9f29b9c1c7859",
+        "ca487db242b0fe38f548ac22346b9fcdab8a59af2a1978d7f548561e454d5d81",
+        "61189d9acb06b07b6b4e8555681eb53514e31152a64abdee31422f1401bd282d",
+        "5c9b36fbf5a345e29a95503b67138a05aa724b10a4faab150e7dbd2dd4c07519",
+        "8c85bce106f012c2bbf1fee9111748cffee5742d1c51b4870a7e820ee282f7cd"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "relevant_chunks": 3,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q05",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "433e99e87c90677237eb2bbac5e935a3ef7a23983d29b3dd835bb6e811e26c6a",
+      "judge_cache_keys": [
+        "fee6ebc0121b1b8141591380b5eade830ebe66f1abc78bba0243306fb9f2cb45"
+      ],
+      "calculation": {
+        "supported_reference_statements": 2,
+        "reference_statements": 2
+      }
+    },
+    {
+      "id": "Q05",
+      "metric": "factual_correctness",
+      "raw_score": 0.0,
+      "reconstructed_score": 0.0,
+      "current_status": "ok",
+      "metric_cache_key": "77a758caf037e0cff0f42402d6d77bd4a4deff66032206c7f50862501d58c05a",
+      "judge_cache_keys": [
+        "bdce91c4d50ca24f6379e7c7e6a065ff61666e31aa4a6bdafaef7f5695f3e27d",
+        "dd90c6ec2f41045066525b05665eb3d656bcd6afc8a85804087b8080e912def5",
+        "2678bad0eda9ffed86eebb1060d0172f44f2d38f0e45f9d1bc26525bb4dec19a",
+        "09a8fef2fe1eafac4b475ff6e51c39462d211a191ca5ee6aae94059846000e08"
+      ],
+      "calculation": {
+        "tp": 0,
+        "fp": 7,
+        "fn": 2,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q05",
+      "metric": "faithfulness",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "787610c92fc2501b28b6ae096bcb6272f61978f379e8903291b07f81d22b9bcf",
+      "judge_cache_keys": [
+        "c0bb20a18f169c1a401a6fb6cee46be4a107c96977748595f57b5f732d178ff3",
+        "b04c96d85fd3c4e18afaec083e1796488be7558aaa9cd84329c31f708aee71ac"
+      ],
+      "calculation": {
+        "supported_claims": 6,
+        "claims": 6
+      }
+    },
+    {
+      "id": "Q06",
+      "metric": "context_precision",
+      "raw_score": 0.99999999995,
+      "reconstructed_score": 0.99999999995,
+      "current_status": "ok",
+      "metric_cache_key": "d5ef17f64f552236e6e542ee1fed2116f14f79aed270b9190ddf66385ee38be7",
+      "judge_cache_keys": [
+        "ce76ad897315cab23af4779c12a7a3c9191a97ccdcf2de524c36cdb4732e60c3",
+        "84eba17a15e4cad19bca5a03b25654f96540e595af903e70506652bb54449d27",
+        "52868561ec9e1be5b8f4569469ecb88406df1ee1fc2210ccc5e9a7066623dfc2",
+        "88e4f1823412d9ea553f7af044fadfa219008cce9c72674691c61b0b14dfed79",
+        "dac3610e8c0d544b8aa3b5460a9dc2f2863c0fe2272ee8511c5fcfcd177b6268"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "relevant_chunks": 2,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q06",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "517b16d08d32a867db8155bd75c443a4e9be132d047d9d638a99af43a6c96d53",
+      "judge_cache_keys": [
+        "bde1c73f759e0474728bfa69d4c54f2ea8f58265528a8d699cc995f96e988fbb"
+      ],
+      "calculation": {
+        "supported_reference_statements": 1,
+        "reference_statements": 1
+      }
+    },
+    {
+      "id": "Q06",
+      "metric": "factual_correctness",
+      "raw_score": 0.4,
+      "reconstructed_score": 0.4,
+      "current_status": "ok",
+      "metric_cache_key": "71a297e89269ca2c85cf60819d5fdbd2e0f6ace6405e85fcca281c4cdb54f096",
+      "judge_cache_keys": [
+        "dce39cb1f8e4b7328cca9b983d8a5a7770290cd642593abfc32db67aa0358599",
+        "9d2edf18d5a28e94c5429e46c661b47923167fedcdbdd880e84100d5236dae7f",
+        "06028d43143b1c3dc3abbe2481abd055c26b65b7b05a897fcef73826119d310f",
+        "868eba39f92c87b7bb1782197ed7df4cce88858a899015c5583de5e614c1dfa3"
+      ],
+      "calculation": {
+        "tp": 1,
+        "fp": 3,
+        "fn": 0,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q06",
+      "metric": "faithfulness",
+      "raw_score": 0.8,
+      "reconstructed_score": 0.8,
+      "current_status": "ok",
+      "metric_cache_key": "4da884ddc730bdd7337a44f83a5bcf4d50b5945b79d2c991fce618685492fb74",
+      "judge_cache_keys": [
+        "8873873a0df8d272dddd135785bed0f0e4e4c1ad99fd79fcc3a101c6562d6ddc",
+        "93bd406901f0535e37f30211f0f58a19252fbd820538dedc53769f24bd77c6eb"
+      ],
+      "calculation": {
+        "supported_claims": 4,
+        "claims": 5
+      }
+    },
+    {
+      "id": "Q07",
+      "metric": "context_precision",
+      "raw_score": 0.499999999975,
+      "reconstructed_score": 0.499999999975,
+      "current_status": "ok",
+      "metric_cache_key": "576e6ed7a905877df0c623025cc487611d1834b2f070e190d842892c62a10f4a",
+      "judge_cache_keys": [
+        "029a70729ecf418b78f55d895783e8c160cc9f3b5db7e603770ee3431f62ca4b",
+        "307d84ad463657567a4b8095bd18d7527b2314b6d4f97ea01a62af6ec28cbcfd",
+        "6e2a748efb5fad7867bffe6513e6b28a62545d983a7d2c08e2935e2ba00780b3",
+        "8e1ee0f492ec65824b90c4cbc3b2cc9f0a2255943f7ba671a0008d0346fbd0eb",
+        "f4238eb600b7ac623e4d5a4893b6be23effab260a148236b195383e3e90cf267"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "relevant_chunks": 2,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q07",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "a1c69cf7bcc4b761396fdfba76147058a11722748e3a90731a720c2b41169a4e",
+      "judge_cache_keys": [
+        "16d1bf85765992e720b3cfbd0216497cbebf1cba10c36861e2f03768f796e0d7"
+      ],
+      "calculation": {
+        "supported_reference_statements": 2,
+        "reference_statements": 2
+      }
+    },
+    {
+      "id": "Q07",
+      "metric": "factual_correctness",
+      "raw_score": 0.4,
+      "reconstructed_score": 0.4,
+      "current_status": "ok",
+      "metric_cache_key": "13def19091fd1e161dcb9c8e301ce25425765d4c61569026704fd32b288bc41c",
+      "judge_cache_keys": [
+        "8617ce5c70bfd3ee1f2f2f5a204443395e723259ebb600b75db5412a983bf218",
+        "5c6f8f41b77bcdae865891dd05142dcf4b4ac8d2c303cd565e9d9f390059b09d",
+        "483b0a874be8bd54a95a0acf19e6ea2607b8bdff80deba65e8f01badde788874",
+        "d391ee5c036025bb8c777f4f86eadb676b8992b0b127c2ae70b90476290cb0b4"
+      ],
+      "calculation": {
+        "tp": 2,
+        "fp": 6,
+        "fn": 0,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q07",
+      "metric": "faithfulness",
+      "raw_score": 0.9166666666666666,
+      "reconstructed_score": 0.9166666666666666,
+      "current_status": "ok",
+      "metric_cache_key": "4ad91b1591bf632786027bfce2280f77cb1114e3b9572d1df14f9319200acc27",
+      "judge_cache_keys": [
+        "550e0eed113b34e25fb6123d17486ac7dbf47d6a191d1304ed5f2f7445b5e059",
+        "5ce968d37b950bfd70bccdd6f1a8327bb9a1b4d84a47277dd7d467d227509f67"
+      ],
+      "calculation": {
+        "supported_claims": 11,
+        "claims": 12
+      }
+    },
+    {
+      "id": "Q08",
+      "metric": "context_precision",
+      "raw_score": 0.99999999998,
+      "reconstructed_score": 0.99999999998,
+      "current_status": "ok",
+      "metric_cache_key": "5b68f7dbcd138943bcdf3818135860bb2854f426440c72aa0b972864f226ee51",
+      "judge_cache_keys": [
+        "f3cb9b765ae9bd4f73d189ca081c557b453dd77fe03491907c0f59e27c5835c0",
+        "26a5bc90d2d4a80c1af19a96503eee5c041bca193e46e39e40a4f5f869aa9655",
+        "bb5b171cbb92fda929af87f64166efc87b9fb3bd798c2be7e7534c00d135d202",
+        "b904d543fe1718b0bf8ad800c6e05224dd1ced903a051b906d3c0ef11d3e80d0",
+        "1ab44645414100c85aa40c909a02503c529af9c1d5880332880698355717ad3e"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "relevant_chunks": 5,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q08",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "be36a6c387946c8cd5cd5b03267e36d892543333eed6e864ea877db477724fca",
+      "judge_cache_keys": [
+        "f1045c08890fab1287dc1fdb4ceb50e550878864cc7328a7e65fdaf3c045b325"
+      ],
+      "calculation": {
+        "supported_reference_statements": 2,
+        "reference_statements": 2
+      }
+    },
+    {
+      "id": "Q08",
+      "metric": "factual_correctness",
+      "raw_score": 0.5,
+      "reconstructed_score": 0.5,
+      "current_status": "ok",
+      "metric_cache_key": "424c77b58d0de9603003689e21c5bfcde5554b041439658285e6b500ca6f4cc8",
+      "judge_cache_keys": [
+        "61e86579c92585380c698ad14140ace5f51c5a54abe7fa0cf31df6e66dd416c2",
+        "ee7d2ff11cec1ebc7613698e4406f626ada9447da39f9f6914afa5dcf2c248d9",
+        "fb4a48040c5fa32ed614efe3a889bee97c894ae2c5a014e2d93b8b91056785be",
+        "4e2c08451a10f12c2f489a2162ebfafcb8af15d72694aec87a2c492954942c8a"
+      ],
+      "calculation": {
+        "tp": 3,
+        "fp": 5,
+        "fn": 1,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q08",
+      "metric": "faithfulness",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "727f9e18dd11bd010b17c4433ce2c6bf0e6b66677f42284c442fce34775896f9",
+      "judge_cache_keys": [
+        "e2fb92d4c77d655c8fb173a222f2bd1aee8957f913d0fcd1840fd3f1a7c61de0",
+        "8d31e51a4cc8acd33f029198bb7483872521249c352cc19bf2012cae1d630162"
+      ],
+      "calculation": {
+        "supported_claims": 7,
+        "claims": 7
+      }
+    },
+    {
+      "id": "Q09",
+      "metric": "context_precision",
+      "raw_score": 0.49999999995,
+      "reconstructed_score": 0.49999999995,
+      "current_status": "ok",
+      "metric_cache_key": "06535d42af7d276e64b81bccdc37ac86babba1f17c66a5ec5b04f79e40c1b336",
+      "judge_cache_keys": [
+        "b012001c74d8da8ae30a2abe7efc3b4c367b06f3b67bdb252a3e7f63b11988ef",
+        "f3f141c72ee10152d6b396591bbf06971ddc648f1e3bd46fb88151bfd32e07a7",
+        "d8d2cc2558052ad8670cd685021239ce200f88e63402c5cd8a381febc65120e2",
+        "1e2e68347850e1b40bc45e1e77aec1103fa3570e1bd595fdd449c9f4f1bc8b4d",
+        "ac087df952dc56c2e338d9a88c501b17e9a36ca52cf7bd869ca6edf46162c493"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "relevant_chunks": 1,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q09",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "6342184c76c6661ec7372cee212cdf3efec65a9509136703c9a60fef9bcc1139",
+      "judge_cache_keys": [
+        "08141459c5661471041227e3687b960324281e7e6e7f7c27bdd971d906060e57"
+      ],
+      "calculation": {
+        "supported_reference_statements": 1,
+        "reference_statements": 1
+      }
+    },
+    {
+      "id": "Q09",
+      "metric": "factual_correctness",
+      "raw_score": 0.4,
+      "reconstructed_score": 0.4,
+      "current_status": "ok",
+      "metric_cache_key": "914d49977b7722e70ee528790c504a0198cf76afd41f88347e56c749629961b4",
+      "judge_cache_keys": [
+        "724fe9aeccf2c9c2b7e47e166cbf40335353be17230f700280b62ac3da462dac",
+        "895f7a8a62e85c7565dcf5b1dbb749c2c11307bebf36914496bf17124dba5010",
+        "d3d0ec58bf4c3469b416e283651a99f75f9571c4b1d2306e7821f43fa090bbaf",
+        "1bde869ff3f6be217996979d576fbe4910703f57e81bbe22bc8d12096ec9e802"
+      ],
+      "calculation": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 1,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q09",
+      "metric": "faithfulness",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "8394463a0bb6d36827b70073b1b89a1e4157d8fb05a68bd59ea19693ecdf05d8",
+      "judge_cache_keys": [
+        "1d591e69ad0dad2d124c5567097679f75203d2a031bd739bf0d1857a255827f9",
+        "f5d8ab95db61c3c546c68aa7f25c697048ec66d211ba360825d198eb8d6f097e"
+      ],
+      "calculation": {
+        "supported_claims": 5,
+        "claims": 5
+      }
+    },
+    {
+      "id": "Q10",
+      "metric": "context_precision",
+      "raw_score": 0.9999999999666667,
+      "reconstructed_score": 0.9999999999666667,
+      "current_status": "ok",
+      "metric_cache_key": "faf405cddf78529ff7e1e59424398b7d77b5f27619c50371df26fd81cce70eec",
+      "judge_cache_keys": [
+        "4d55983126c0eac68acbe50024566b88a4a31e377d3059b68f6554c810a68a52",
+        "4030110f0aca41c2aba7edd493ea1f53d5edc4424bbe1fdcf9b021f3bdd5d8f8",
+        "4fa30d606dafd5b66c5af2618f70c7475358062069070e393e54da06f6df0afa",
+        "ac64ea06f4b47549f37d9d99bd109bd41d2afd08478fae0131dc4d0c31d796e5",
+        "ac64ea06f4b47549f37d9d99bd109bd41d2afd08478fae0131dc4d0c31d796e5"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "relevant_chunks": 3,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q10",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "198aa009cb046b903aa90f4157705fa93f9cc1ae318ef0f86cbb6bb0a5668b39",
+      "judge_cache_keys": [
+        "bf65ee8fba035126e6f24eb1d298f5544194f8dcaead6e589f333ae754b0d238"
+      ],
+      "calculation": {
+        "supported_reference_statements": 1,
+        "reference_statements": 1
+      }
+    },
+    {
+      "id": "Q10",
+      "metric": "factual_correctness",
+      "raw_score": 0.22,
+      "reconstructed_score": 0.22,
+      "current_status": "ok",
+      "metric_cache_key": "5c52acab5bc63b6de32cc87fc17d19cf3773f2756ffe364314f447c2563b5c27",
+      "judge_cache_keys": [
+        "b9e5626ddffb8e736ec8cf2bc7419639dc7e03a98d7b3b32a9db618f44094e93",
+        "dc7be147ca6cdacc0a392e888520cae3d8dda853b05c9084d5c830c70d445427",
+        "c47023a4461ed6a21fb4a07e926b5a70fbfb2199221c7da6050f7670b7aa67cb",
+        "ff22aeea8088d815a39926b27e17ef445d27b835feef3af1442181d77da60b33"
+      ],
+      "calculation": {
+        "tp": 1,
+        "fp": 4,
+        "fn": 3,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q10",
+      "metric": "faithfulness",
+      "raw_score": 0.9230769230769231,
+      "reconstructed_score": 0.9230769230769231,
+      "current_status": "ok",
+      "metric_cache_key": "b96cef618b152ab7f3a9583fd352d116196113c159a0dc00ebf11764d22ba715",
+      "judge_cache_keys": [
+        "0da4382d15531cb0ff7947676c2e9b967fa2daf2327a6d7b3cdd88be3dc0d644",
+        "fcbb22886114c32449262e003bc5cc38a6160c067a4717898e406cb69ff79a98"
+      ],
+      "calculation": {
+        "supported_claims": 12,
+        "claims": 13
+      }
+    },
+    {
+      "id": "Q11",
+      "metric": "context_precision",
+      "raw_score": 0.9999999999666667,
+      "reconstructed_score": 0.9999999999666667,
+      "current_status": "ok",
+      "metric_cache_key": "308b088a840a71f286dc77a699d4c8ecbe008f2b292b70c9e651ce32a5d9b4c9",
+      "judge_cache_keys": [
+        "ecc5663c263ca8f8ae64a5b481f28a94925d405f70e73107dfd2c09df304c02f",
+        "43d6a1682e5eee723bb711447899e2e080674ba8926836b4fff47c16b3c3756d",
+        "136c307717c28d5195c428d822f747687fc6de832a2e5ded30c5d96b8dbbf978",
+        "cbb48d35b945b16d04e294b5b4154d83efda73b2d7aa3de06d8800f0a166467b",
+        "5396ef198e71835b1303ce44825432accfab4eb9d61e9cfb9a53e40ac6e82907"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "relevant_chunks": 3,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q11",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "0e671b425852e13d995b1eeff96571a70b4bd4fc5653d8a89de743d632a64461",
+      "judge_cache_keys": [
+        "c583e2b27b61e92e4a45ba1ce69728d66ed734777fa02140069befa13e21f4b8"
+      ],
+      "calculation": {
+        "supported_reference_statements": 1,
+        "reference_statements": 1
+      }
+    },
+    {
+      "id": "Q11",
+      "metric": "factual_correctness",
+      "raw_score": 0.4,
+      "reconstructed_score": 0.4,
+      "current_status": "ok",
+      "metric_cache_key": "7eb3f8503fba70e0eb0269f86f27b76af0444c16f51e3c32dc2b2ca138d8fea0",
+      "judge_cache_keys": [
+        "2c6dc00b665c401ea552363d63655ce7941c4a24b4672ec70827ae65d742d302",
+        "b9c46764c9736eb4f9c6f60ebb7f6eee107f5d48594e836cfa8142370ed53e7d",
+        "6ad367e934fefaddc92724af8afe56b935a0b5988afae24aefcef3c89eef199a",
+        "5871bacc0edde5711e7a3de08e99d7bc467fe41a2406bc8814ac3da3986b6b6d"
+      ],
+      "calculation": {
+        "tp": 1,
+        "fp": 3,
+        "fn": 0,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q11",
+      "metric": "faithfulness",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "4c717304908039dbdbc079fea856adf7c41a902afc30d51da438005dcf07a643",
+      "judge_cache_keys": [
+        "42aeac1500695c5415483c5eb9c2e5c3f1a6ef92cfd0baea3a56d029f0206525",
+        "e6992f8d7c6d4ab06bbaa07daa43207d0484b7bfd9ca4fbcaec86430456c5b1d"
+      ],
+      "calculation": {
+        "supported_claims": 4,
+        "claims": 4
+      }
+    },
+    {
+      "id": "Q12",
+      "metric": "context_precision",
+      "raw_score": 0.6791666666496875,
+      "reconstructed_score": 0.6791666666496875,
+      "current_status": "ok",
+      "metric_cache_key": "6d54a123ded46ae958afd6af3978aaa101344e7d72d636fed1e52df96e45ec55",
+      "judge_cache_keys": [
+        "2c76d1b0e81335130ed37b55e732f5fb633c0ccb7aed366fd5bc0fb0b1be1b20",
+        "97f9faf853a407b46c4173df3da848d07a88270e2379dc140517c32f25277c30",
+        "2335470e4d5ee96eb61dae494cb20e1fcc2d0677be2bf3e7d0209436e5fb1fe4",
+        "02bb6843b32f5908a8e527199b06ed808b8c92c4c1017c16b0dc49b56bd4492d",
+        "25f96e528e7bf2bea84b47ccd26e82a36177cd8ce6160e8177d505d27be02a65"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "relevant_chunks": 4,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q12",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "bb477f1c78257f670c2d6c95ab252c7e0083045b2eac83eb1c0fbcec554df36b",
+      "judge_cache_keys": [
+        "986d6ad51dd540a4dc56c78a860222183dfdbdcb2eee34bca4898e8440896d25"
+      ],
+      "calculation": {
+        "supported_reference_statements": 2,
+        "reference_statements": 2
+      }
+    },
+    {
+      "id": "Q12",
+      "metric": "factual_correctness",
+      "raw_score": 0.57,
+      "reconstructed_score": 0.57,
+      "current_status": "ok",
+      "metric_cache_key": "faf8421085f3d4e903dd28e64b067473b760aa89b8f629fda4d3608a8021b6ba",
+      "judge_cache_keys": [
+        "7db96aa63361e72b6d78e7f0fbebb094d56edfb2e6d223446166a5428a1cdf9a",
+        "fa982a3f1306b3f982f9aadcae9e0495465be74118064db5f9c38da01aff8049",
+        "c89d63fe4fe2d58f3197174051d23b298565c1a7db088eb7a0cba4a63c4072ee",
+        "dddf2a53def41de28bb570c105d81a9abd6895a342c0460fa1c4e9fb49f130d9"
+      ],
+      "calculation": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 1,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q12",
+      "metric": "faithfulness",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "61968b9901892af010131282b7337bb5c5c3042d02bd4914f03cfb31ccc1d8ed",
+      "judge_cache_keys": [
+        "efb7a05f6bb915eb308758b8c7145456e871c11ea2f21305e00bec7ea4bcce2f",
+        "f097a09de712a8d2ee7b5305a1e1576faa089e46bd55eac88bd77e3697c62dac"
+      ],
+      "calculation": {
+        "supported_claims": 5,
+        "claims": 5
+      }
+    },
+    {
+      "id": "Q13",
+      "metric": "context_precision",
+      "raw_score": 0.999999999975,
+      "reconstructed_score": 0.999999999975,
+      "current_status": "ok",
+      "metric_cache_key": "fc02a7a6df3cc4c5e23f4fcd25f2837c1ecc67541c5c55fc6d07ae41cf3b6ccf",
+      "judge_cache_keys": [
+        "d1f5e8fb804d9c1eefafcc1ca0d060c99f994ce78641fde6e0899209b7569881",
+        "1465dac5fe99a40999194f73c0d44081c5f79637fdf54be38998905dedfa0087",
+        "2960a25d278489a1520b9301c0457a8490143e15d2fa817d18cdbeaf763c46aa",
+        "5ad446c7e582cffb3e4dedf0052eaad3a7dbc229345c725a621f35a655682831",
+        "1afc9f7f702bed4262ac6420e74610c5a2c29da5f40bbbd7456f71d579fcd1e5"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "relevant_chunks": 4,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q13",
+      "metric": "context_recall",
+      "raw_score": 0.5,
+      "reconstructed_score": 0.5,
+      "current_status": "ok",
+      "metric_cache_key": "83eabcfdb65369ce1458966039c1b3e9b54250d65bd588408e8053602bd0e19f",
+      "judge_cache_keys": [
+        "751d6ae7095b1790554212c714db4d640b3295cc91ffc32bbb948d2e44fd3b61"
+      ],
+      "calculation": {
+        "supported_reference_statements": 1,
+        "reference_statements": 2
+      }
+    },
+    {
+      "id": "Q13",
+      "metric": "factual_correctness",
+      "raw_score": 0.5,
+      "reconstructed_score": 0.5,
+      "current_status": "ok",
+      "metric_cache_key": "5c0657ae3532718e5074363489a3be2a15c9ef593462e3e208ca50fad241d1f8",
+      "judge_cache_keys": [
+        "905e0f3b60e77dd79ede48c8f98e19e4ad4d140e820d9c782de7d04d05409a32",
+        "907ce805f68f692ceabedf6b4c12ba3b1a33a24da21c898872c8b6319ce5e86c",
+        "57424b10b4491f1c1c6c42cf4a3295618a04ee3ad193b8f4e4d6386846efdf76",
+        "07d7a90564c645e687f7eabb15729bcfe206cb3001125afd662c40c5b8983cff"
+      ],
+      "calculation": {
+        "tp": 3,
+        "fp": 4,
+        "fn": 2,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q13",
+      "metric": "faithfulness",
+      "raw_score": 0.8571428571428571,
+      "reconstructed_score": 0.8571428571428571,
+      "current_status": "ok",
+      "metric_cache_key": "3eaba185e5493ab1e8234b0a5677e54c647bc8df7c332ce425c7d0812cebe284",
+      "judge_cache_keys": [
+        "6a0bfd5c41db1ea265b465f5f3c16bfb61b74b221c6af653326921f09f35b2e1",
+        "648aa75b86d4c27f53ef9a7a929e429612513102449987552579585da1f29fcc"
+      ],
+      "calculation": {
+        "supported_claims": 6,
+        "claims": 7
+      }
+    },
+    {
+      "id": "Q14",
+      "metric": "context_precision",
+      "raw_score": 0.19999999998,
+      "reconstructed_score": 0.19999999998,
+      "current_status": "ok",
+      "metric_cache_key": "85f611988a4003035ceed44d0c222211101b4e18bc6720e5e75a1acf0a79505c",
+      "judge_cache_keys": [
+        "c7a8f576b674eec59a0e2668df6603a5d21317349e6071315e39d6d30eebcf18",
+        "756e5356862251e782098af49190febcf8bc7603ac0e4d8645caf42ac8b21370",
+        "cef7072269a84bd7082aff9c49ad42c274ae848e2b175a6630cc5af8654d41c0",
+        "0462c4912979bacdc6c4f4ff0c0e605315098a43c666871f2cf45dd076c27709",
+        "075c1e8741bf2b3203c25aa05915f49594a2abd3676cd1668eafbc0dd04a1056"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "relevant_chunks": 1,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q14",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "d73e56a7681e20aeed167343467c0b4b0d457721ed4f17d5f1ba8d10986a5fb0",
+      "judge_cache_keys": [
+        "e39470f0373f12781008ae9135c977ffcba9df9afeeb254845f7540000472e17"
+      ],
+      "calculation": {
+        "supported_reference_statements": 2,
+        "reference_statements": 2
+      }
+    },
+    {
+      "id": "Q14",
+      "metric": "factual_correctness",
+      "raw_score": 0.4,
+      "reconstructed_score": 0.4,
+      "current_status": "ok",
+      "metric_cache_key": "808719d4eee613168da7c134decd36646d76deafc97db9902161e314e5d403cf",
+      "judge_cache_keys": [
+        "652fbff7919fb05b2617c321bd330ab2628339d2caeea01653668bc63556296b",
+        "e207cea62b60d14a3bf8431caf006dab4710cb5d95486d3f0f67cd289963cf99",
+        "518b68d1eb0304a02b1243fe2be9f27e2a0f2882f021cb94dbb8f15dbea43eea",
+        "7536330f10780b84b8c41fbb889dbd0dcd25aa37ce7da92feef47100a2ae25fb"
+      ],
+      "calculation": {
+        "tp": 2,
+        "fp": 5,
+        "fn": 1,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q14",
+      "metric": "faithfulness",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "c68275c4719899cb47de5e2bae86a2c9e28bf680831aa63909308cbe641a9c05",
+      "judge_cache_keys": [
+        "c9bb011aa381876f42aaf43966e8b690f6fe2fd56eb2895ba8dbaec76df6bb5f",
+        "53981455d1faa64783fc525b497b03224a382d88df8ce1284191c58266b985c1"
+      ],
+      "calculation": {
+        "supported_claims": 7,
+        "claims": 7
+      }
+    },
+    {
+      "id": "Q15",
+      "metric": "context_precision",
+      "raw_score": 0.99999999998,
+      "reconstructed_score": 0.99999999998,
+      "current_status": "ok",
+      "metric_cache_key": "0a79bad458629183b5d4d3a48b5d79c606e55ea50975df86553b04e6a79d1d42",
+      "judge_cache_keys": [
+        "f8666f981a2ddbe3dc9b9ea1d15840ee79e5c2b47da6156b7415f36e9a95629c",
+        "8415baae89a575ea8e29164a6ff82a5cac65c119600d60fb76cadcbbcced7b09",
+        "643768ff3ff9eac4eafeb5b779f52362001ad08f9b6c023b9dd8053ab3d4dca2",
+        "6de804b79ff3391802c7e0914df96c1665155084d20b257f842a37928edd3a03",
+        "43f72af88958d1285e43e2bd72015eebb1c22be9152ee773dcf7d38c103f67ab"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "relevant_chunks": 5,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q15",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "c0cf4702f66c0ceb44199a7e12f1eda42df84f42291bbf489ec72aa7e4442d33",
+      "judge_cache_keys": [
+        "ee932b5230c41ba9ea462668457624a79fd94d8225ab39339151c00cbb07169c"
+      ],
+      "calculation": {
+        "supported_reference_statements": 1,
+        "reference_statements": 1
+      }
+    },
+    {
+      "id": "Q15",
+      "metric": "factual_correctness",
+      "raw_score": 0.0,
+      "reconstructed_score": 0.0,
+      "current_status": "ok",
+      "metric_cache_key": "380da2b04134aa1c8db40284452a16e7948cf76fdb1801732b8038c682770937",
+      "judge_cache_keys": [
+        "1d3dacc8e6cf492d2844367167a9360737f03cbce17d63535aba00ac18cba5a7",
+        "8b726b31449cfb88c7f33221c2e14bf15e3ee55ad139d1d63fe6ce93b785f2d9",
+        "1b9c77627d47d5dcdb66f4cb2730816b9bb9167e428029ead0add637b393a35c",
+        "7e59aeecf72974296aa4ddebb44dda487418689fa3d581058fb09644cb7cfa26"
+      ],
+      "calculation": {
+        "tp": 0,
+        "fp": 11,
+        "fn": 2,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q15",
+      "metric": "faithfulness",
+      "raw_score": 0.8333333333333334,
+      "reconstructed_score": 0.8333333333333334,
+      "current_status": "ok",
+      "metric_cache_key": "550d5f10904b32b4d8a76d1c67ecac247c7c51c130276302737f3b0c5f3975c3",
+      "judge_cache_keys": [
+        "0458beb55f30068d97e5b313023e3fbe0e6c0719c7719bf469cec2b549a8d5fa",
+        "ec764f22e5486c751598bc56ae42a02a2bac62ef8e683b1b2458359f117c2896"
+      ],
+      "calculation": {
+        "supported_claims": 10,
+        "claims": 12
+      }
+    },
+    {
+      "id": "Q16",
+      "metric": "context_precision",
+      "raw_score": 0.9999999999666667,
+      "reconstructed_score": 0.9999999999666667,
+      "current_status": "ok",
+      "metric_cache_key": "0048cb3b9e99b1991fe4951c28e29f6b02b31de6da0a1c357f8132cc264a77ad",
+      "judge_cache_keys": [
+        "f0b0255941e57dc89b14a6ab3d4bf7f2c6fa758f9b6c91076db35df8ea7e48c6",
+        "db9633d70f06775e1f9f17a2acc4fbf14403a2f6747463336675856eb19944ca",
+        "5aa44334c4dc451f2c23af87667de998405f0d67b39a3ad803a40267143372be",
+        "2e6eb96e9fd1cec45bc6b885efe66fb564cea2453401b50e22fcd6e19d592540",
+        "7b1ab0a5261e882bb74e5e0b8b047d3e06bc558577ffbe5929157cd29da70033"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "relevant_chunks": 3,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q16",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "7f5735b86c00a89de5fb5ca7e0d3da5be2e526e2f58ea787ef57718e20a524c2",
+      "judge_cache_keys": [
+        "ca1daeab0130be9a97154c236cf9a9466e9fcef55f69793fb6c3395ef7a3db70"
+      ],
+      "calculation": {
+        "supported_reference_statements": 1,
+        "reference_statements": 1
+      }
+    },
+    {
+      "id": "Q16",
+      "metric": "factual_correctness",
+      "raw_score": 0.36,
+      "reconstructed_score": 0.36,
+      "current_status": "ok",
+      "metric_cache_key": "f8c9df9ae70838bac0913a076ec339f0d29f75e97e45a21029b9b128fdc78ca7",
+      "judge_cache_keys": [
+        "a3d064ea749143801886374a46eeaff0a32aa4bb09196e6ea90e574c92afdc23",
+        "b421dc55714314a81cdcbf070721df20dae0cc7cdcb80ea3e7cabdcc0850c5e8",
+        "f17fd9f2dda3d518e976fee5fd1d94a96ee10a0018c3e0d64d0f7f400da79e14",
+        "c1f79b371f5e005e904d8dca543c279fae351bfe1ab0d1457989a4a9341da46c"
+      ],
+      "calculation": {
+        "tp": 2,
+        "fp": 6,
+        "fn": 1,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q16",
+      "metric": "faithfulness",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "4e2e56c8bfc8a3627a8d428de23f1c78f7be70cf0f59018040707ca9cd46653b",
+      "judge_cache_keys": [
+        "5398a10043d60418468e743a9367fa7d9e266c43f40284b6be5272f3bc67f1f0",
+        "eefa15e179f60e9d2f888f0fd2062ad2d121fbae0c1a04ed58bf9a543a4541f3"
+      ],
+      "calculation": {
+        "supported_claims": 4,
+        "claims": 4
+      }
+    },
+    {
+      "id": "Q17",
+      "metric": "context_precision",
+      "raw_score": 0.999999999975,
+      "reconstructed_score": 0.999999999975,
+      "current_status": "ok",
+      "metric_cache_key": "c22a633abad8a57faab8732efed79cff6220b400c8ee80f3cbd4a4b264d326d0",
+      "judge_cache_keys": [
+        "221a93b8385563bbd3ce7343b7775851dd285f92d44fb99ed5d78681d1e675e2",
+        "8744d4bcdf3c714ee646205299f135b2c98dc8777899fc229f743fdd7a300e32",
+        "44315e4b0d57bf0a9ddd2a1ea102e524e0ac209981ecb280d364e818abd0052b",
+        "d8fbf84bd183392ab188c701add42a0f2bf57de5c348fa266981a0bf6d36afca",
+        "041cb63df7d0ba2d024495e37cc1eb1aae340fb119c14c034be2222cc28e683d"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "relevant_chunks": 4,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q17",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "c889351ac0df13d375e8c757c775c6cc90dae625a1db3606351e3b86e65fe15d",
+      "judge_cache_keys": [
+        "339ddf51843b59e9268594faaf1a9b5c8dac9c88c924d09aca9141c9e36390a3"
+      ],
+      "calculation": {
+        "supported_reference_statements": 1,
+        "reference_statements": 1
+      }
+    },
+    {
+      "id": "Q17",
+      "metric": "factual_correctness",
+      "raw_score": 0.33,
+      "reconstructed_score": 0.33,
+      "current_status": "ok",
+      "metric_cache_key": "6de80d5380e84753ca11ae13aefab99048b75c3231b78e6e83a0cc33f14d063c",
+      "judge_cache_keys": [
+        "d9dbccb681f050aba27da0e14ece81df4d8efc4fd4a5ca121554d16eed510637",
+        "f1f56dbf80512661918b72ed8fae4ac9e3e449c26bbd3be7a059894276594cf1",
+        "c1f42e6c102badbc4ae5f92fcdaad9459d2cabd92d225bb63cea531278859f97",
+        "39dbfd8f665b333c77480829d9eff1e745c18a9c9b187d1636275e3156e2c61d"
+      ],
+      "calculation": {
+        "tp": 1,
+        "fp": 4,
+        "fn": 0,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q17",
+      "metric": "faithfulness",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "f6feb0cffffd963e8c5a888ce666a125ed433edfd62c0e8c0767e1cc61e6cc29",
+      "judge_cache_keys": [
+        "db0aa416dda4c2bfb66d98b243bc3e5b638a513fde43f4bb762cc5b0c9f772e3",
+        "8889175ca3bf7191cc6fbdf6b776f29740a7521f9340e17118cb3089a9478c03"
+      ],
+      "calculation": {
+        "supported_claims": 6,
+        "claims": 6
+      }
+    },
+    {
+      "id": "Q18",
+      "metric": "context_precision",
+      "raw_score": 0.499999999975,
+      "reconstructed_score": 0.499999999975,
+      "current_status": "ok",
+      "metric_cache_key": "8a88ab6a767ca13235acca4e6ae77c415c55c9af3fca51362c13ffb29de08a30",
+      "judge_cache_keys": [
+        "d9c306548733357e20c646dbec4bb3ef44a503099b7b4c119fe387d669eec98a",
+        "620c35da6313b2b6c51b4afb41ccf682865e8e87a0338d37b0f1f9ca47ecd9f1",
+        "16fc80bedc018418525b10e95b378e26d76f7937c3b06c0843f9fa4ad74aaf57",
+        "e707f5e4b5f6a14dd9ce86cdece6514beeff1f31c086add309f90b951b9f7c8d",
+        "644b31c07d7d3590529ea5a2e7b0300da9798b105ac6e6f779352520a074c408"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "relevant_chunks": 2,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q18",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "ca4d8bcf1c7c55ed97f191014f950c520a0bb5a4b94660ecb5fc0cee2479100e",
+      "judge_cache_keys": [
+        "a4b9a4b304c60f7f00c813363ead29660063a2471d2bad7a4151cda4e5c83d82"
+      ],
+      "calculation": {
+        "supported_reference_statements": 1,
+        "reference_statements": 1
+      }
+    },
+    {
+      "id": "Q18",
+      "metric": "factual_correctness",
+      "raw_score": 0.4,
+      "reconstructed_score": 0.4,
+      "current_status": "ok",
+      "metric_cache_key": "fbff9b08a43ebafeb6a94b49735bcf00276b0e191baf160ec1587d0a8e69ad75",
+      "judge_cache_keys": [
+        "409c5df7d76001bb0c91f25022542de3d899c97ba78394d5c275b6ed52ce4431",
+        "ae051f244979be4c9106e41ea97c86036f6a2f9147d63cb8a169f5d2035f4ec3",
+        "2cfa19d1fc008c7650ea14b95d129271258f97c332f565dba017729a0ceb681e",
+        "341e4cbc8ad192dc2c1170f743f7179f64813042a44ce5d555c0e862e93f71d0"
+      ],
+      "calculation": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 1,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q18",
+      "metric": "faithfulness",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "38f9878bf863346626cf630f655cb4d709e955339bbfc59543428adc1d50beee",
+      "judge_cache_keys": [
+        "65f1889692eebb73670ee3d57841f877ed4e0281693d39c1d8d9792e52ddf873",
+        "02c650696ddb873e956fec1fd84fa8b75d20fca746703b942ec7827e50e25f64"
+      ],
+      "calculation": {
+        "supported_claims": 5,
+        "claims": 5
+      }
+    },
+    {
+      "id": "Q19",
+      "metric": "context_precision",
+      "raw_score": 0.94999999997625,
+      "reconstructed_score": 0.94999999997625,
+      "current_status": "ok",
+      "metric_cache_key": "aed463dad7fa705cf3125ea9b2f364fca202c8c622cd345c4a23d9b073160910",
+      "judge_cache_keys": [
+        "e3139f90138203f73b7dafd4ce80e281c83c2dd4bd2e5f8fddb730a959250294",
+        "6405da9de96e54c79117ce349acf74717a16251b35bcb3750bb4054bebbfe95f",
+        "346bb02ebef14056332fdf834df1075adfd9e7c3bbe73abae67093dbece172c5",
+        "99dc416624146eeb79bd3d2964348fb6cb664bcf2839b66f510f245b83e3dcb8",
+        "8c98fe7e58b27897453d6a57dea323a2c9f8d1c7b19c5cabc3a20cd45368632a"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "relevant_chunks": 4,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q19",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "9011a5e36f50e873fc58e10ad5c1ed634a33d2a38936632a771a7e398e19f1d9",
+      "judge_cache_keys": [
+        "24bc51c66117a3ee0c9f18a2b78edd1b52c128f38057774dcae7f8c04e71ea36"
+      ],
+      "calculation": {
+        "supported_reference_statements": 1,
+        "reference_statements": 1
+      }
+    },
+    {
+      "id": "Q19",
+      "metric": "factual_correctness",
+      "raw_score": 0.71,
+      "reconstructed_score": 0.71,
+      "current_status": "ok",
+      "metric_cache_key": "2560df7c166c7f99a2b9d0749d1c4e27dc1766223f85e5956774b8c19a5df971",
+      "judge_cache_keys": [
+        "f3c6177b42b3043b8d5167e6a30099c6a862ed3bdd002fd828b5b5b02863f364",
+        "0ef962a711bfc374ede2f0b815b3ece1786412e346626652b2e4f8cb71a4157b",
+        "e691fafdd3805955b2ff5dd11323320eb1744056e01e7cccc8bd3d147fe628c9",
+        "dc68ac76464f100cba1d36f3ebd4a272362beb147a9d5444859feab3a0bbd1af"
+      ],
+      "calculation": {
+        "tp": 5,
+        "fp": 1,
+        "fn": 3,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q19",
+      "metric": "faithfulness",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "4167c8f90d57994d0663e48d297c18fe043bea9d0ab70166099d6b34d4d0806c",
+      "judge_cache_keys": [
+        "1a5b4232b7697cbae72fa1f3403cc513f468d209b0dc45bb3914ed6f6e6124a4",
+        "b56e8d5e73e942a497d7e8f26c184ff263433c5b11e2074339ab6ec8ed6c1aa1"
+      ],
+      "calculation": {
+        "supported_claims": 5,
+        "claims": 5
+      }
+    },
+    {
+      "id": "Q20",
+      "metric": "context_precision",
+      "raw_score": 0.999999999975,
+      "reconstructed_score": 0.999999999975,
+      "current_status": "ok",
+      "metric_cache_key": "b03752ac1f288b031eef276b385e27f8dcbd6f3240d1b8edbd658e448c3dcf77",
+      "judge_cache_keys": [
+        "3ba365d31e596789c81e51f016279312f44218f03249267a03056b43748d6b39",
+        "759223eac37b72265abe2f9baacf659f69918184bd0678fc077869bf57ec8483",
+        "598ec4cf7e6e6efc34c212f71616068cca3f3c77e1c1a06254d20eba0d78ffdf",
+        "d7c7c9a069edf41b94552b5e67c734effd965acac34eb7511a313fc567ab52ac",
+        "4789a98fc2e32a21eca7edee99109b928a23f2e80bc3ce47d71fb5bfebade17d"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "relevant_chunks": 4,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q20",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "ca1e71a2af37eb2bc3f91884e58b159cbd094149c562439c07b2029100febc69",
+      "judge_cache_keys": [
+        "e46e17c080557d1746942fd8cebe34acbb41b872232d75cbbe425d4768ab8cb6"
+      ],
+      "calculation": {
+        "supported_reference_statements": 1,
+        "reference_statements": 1
+      }
+    },
+    {
+      "id": "Q20",
+      "metric": "factual_correctness",
+      "raw_score": 0.29,
+      "reconstructed_score": 0.29,
+      "current_status": "ok",
+      "metric_cache_key": "6c511f18f1532d203bb9e7f09507b29ab18c51d3bac13548165c3d850c2626c8",
+      "judge_cache_keys": [
+        "aa9bccf020d9eac0dfa4291bf854576f4cb1969ffca0c5d056210805b4078434",
+        "425691fe7ad35108448d124b4acae441054020a96d3b9533d94d3ad926656b3d",
+        "9810b297c1914c7fb7f3f607b38ac0f51d0152d01edd12bef275bed9096987d7",
+        "c862c46c0ebecdaacad3342ea974992377142bd42f188179181a2adc9893f469"
+      ],
+      "calculation": {
+        "tp": 2,
+        "fp": 10,
+        "fn": 0,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q20",
+      "metric": "faithfulness",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "49cce53a02759764e5cafff2e713a6a23dc9beca9b6c1b763e1ae8de3bb2f0fa",
+      "judge_cache_keys": [
+        "5638c7d79cfd9a232a16fd2b344962404c4cbe7cd7bd7a9f6cd05bf0d0340340",
+        "73d2ca4f3468741f092f0f8e63a508c71f647e72eaf643c1bdcba4df9aeafb35"
+      ],
+      "calculation": {
+        "supported_claims": 16,
+        "claims": 16
+      }
+    },
+    {
+      "id": "Q21",
+      "metric": "context_precision",
+      "raw_score": 0.99999999995,
+      "reconstructed_score": 0.99999999995,
+      "current_status": "ok",
+      "metric_cache_key": "34ab6226d1d01d9769c64fc327086b4039342df59e06c15a9d28c248309b9fc7",
+      "judge_cache_keys": [
+        "8565dfb230bb7d974414c98fbb3b711da36a46939a837ca1e1e25fec5381ceea",
+        "259fc51e432570207e01e7d5071f80b9ef22f8ff52bf20a8a02cce2a239ed2a1",
+        "5e0a81e3d55dc93a198d273842fe7dfc39768b64be7ea1000b1ae56c23a277c6",
+        "5bba4e5d4383808a67b73f083f264df086cfa118ec289e2672510fe832e3889f",
+        "574f1034b82eaf6c8e33bba92caaa221d5a222f94fff172797562cb58978aa70"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "relevant_chunks": 2,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q21",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "f73c9cba69235235db5067da327abc0c3befd551affb1b8f82e1f6eb47f91f03",
+      "judge_cache_keys": [
+        "5f35f13eff9ec504ad936c255d31aa7d5d2f5b9a2ad2ba8a1a73ca76b5d1f710"
+      ],
+      "calculation": {
+        "supported_reference_statements": 1,
+        "reference_statements": 1
+      }
+    },
+    {
+      "id": "Q21",
+      "metric": "factual_correctness",
+      "raw_score": 0.0,
+      "reconstructed_score": 0.0,
+      "current_status": "ok",
+      "metric_cache_key": "adc0cfd2006cbb25c9d5d88017b110fb81c2e931a38d3dba71bd78132ae44aaa",
+      "judge_cache_keys": [
+        "eacf24af525897947c9d6786db1d2331d4cd680d30f6faf8335be348b9dc62de",
+        "b0828e36989fc7a9da09c7070d5f9494b9030c92bdc9bb45e5f898933d909f8a",
+        "9928bc37c80469e17866025b42913170471a39f9bfff0d0bc6e3dd2c885e1a89",
+        "652f878f01e35e195425c19b2f6a1c2bff7a67a215468ad31ccda2edc65b1759"
+      ],
+      "calculation": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 0,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q21",
+      "metric": "faithfulness",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "137c7bbaf69704a058ae6fefeda53ee56677b2f938897b40c9a2281b30306724",
+      "judge_cache_keys": [
+        "b3ce42649c57017f89d96d4ba4a0938cdf6a639bfabbf876c5aed6c983911e8a",
+        "45c42b6e744d1937eb16c501fdbd622fc6b5fb92b83db11e56cceafbb5a87d92"
+      ],
+      "calculation": {
+        "supported_claims": 8,
+        "claims": 8
+      }
+    },
+    {
+      "id": "Q22",
+      "metric": "context_precision",
+      "raw_score": 0.99999999998,
+      "reconstructed_score": 0.99999999998,
+      "current_status": "ok",
+      "metric_cache_key": "d2c4549fe8351f56a0a390b536ef3853860d09e29c55bc6ec5d5b932d9ef82fa",
+      "judge_cache_keys": [
+        "13adfdd55448bbbbb0587148e15f5cff3a44e99eba7ea512362b1e3d63db6de3",
+        "44f5afd3e8403f4ea0c8f9a61226ee8cdaf9c7e6af6de08d687ee9f7d235f69c",
+        "fc2c51b956273bbbd40296459c2216517d38b2f0f9a9df25955d50376c0e3edc",
+        "eded3eddce41ed7bd8c8aa797d6bdd3605357916c8d96dacc77b442ffc3288b4",
+        "81b739e57e23eaf21dfafbe81d5cc8b37475b4ff7febd69226b03f9a036b4675"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "relevant_chunks": 5,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q22",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "7dfbf807d21056819ef3aa7b389defd2fb7d69ceefa12ffa10b41f1a71769687",
+      "judge_cache_keys": [
+        "ef736212b8b27424f96918e011e12867a8a95ba4c079b06505017f36f070e0ba"
+      ],
+      "calculation": {
+        "supported_reference_statements": 1,
+        "reference_statements": 1
+      }
+    },
+    {
+      "id": "Q22",
+      "metric": "factual_correctness",
+      "raw_score": 0.4,
+      "reconstructed_score": 0.4,
+      "current_status": "ok",
+      "metric_cache_key": "fe8fe2ebf726c51e9c021f28cb5e2155fd7490ebf8796320e1b049664f6e5f43",
+      "judge_cache_keys": [
+        "5b3cfb03101cf44fd6fe097b95b7d107244d228cb5e53cfeaebd6aca400140c7",
+        "8b2821cca1e42bd392ec7fc59bf3b28a84a860a65e8d07b8f5214fdb8695f484",
+        "02ad33733ca64c9be4b0c242ebf3bbd3256ed2f75143af8f81148732936d03d8",
+        "d6a61a50ad96d1af46acbb158cb19090e9a5c21516b0fece4b6742f35b5728f2"
+      ],
+      "calculation": {
+        "tp": 3,
+        "fp": 7,
+        "fn": 2,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q22",
+      "metric": "faithfulness",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "1ba7be02df5b58974b6a8cc29aad6621fbe36718deea70bab7611e49be2a5ced",
+      "judge_cache_keys": [
+        "801a33b589837a5e14ae49f86948ddf9e930584134396a31108c24df48864adb",
+        "51ae1e6b453fe5b5cc6ee92daafb8171ce959f355ab36463a2783c88f01fca09"
+      ],
+      "calculation": {
+        "supported_claims": 12,
+        "claims": 12
+      }
+    },
+    {
+      "id": "Q23",
+      "metric": "context_precision",
+      "raw_score": 0.99999999998,
+      "reconstructed_score": 0.99999999998,
+      "current_status": "ok",
+      "metric_cache_key": "0200c44c1729403eec4221633866397a7668a6b318cda7c1e3bf73f7efd46f01",
+      "judge_cache_keys": [
+        "e02ddb2c423866f8501f69057c3d861741b8f6e25cd5ba842c6128b8f8effec8",
+        "446c2c04bcfc6f87509f925b72c8542bfe6d85c3ec3eabf5dcd07f0206be2d36",
+        "e76ada4402918e930ca09856b63b9374dccc2d56f012801c438e6823ca25ff31",
+        "a5542c91a4d5ab0bf83a66699251b7d6c947e0d9a5f0a7b0592e808b8c0b4314",
+        "0fef84bfaaeade05ac32c4ddecf8eea88c4e9fc8676870a8f3cde542454548e9"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "relevant_chunks": 5,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q23",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "6796c4b71e9bd5257f900cec1a69f0d4c6624fa09a565710c4fdb42b09a210bf",
+      "judge_cache_keys": [
+        "db5938b8c7454cf04f128cf20cc12837cb09544da956eb9b8cbb16f62cafe188"
+      ],
+      "calculation": {
+        "supported_reference_statements": 2,
+        "reference_statements": 2
+      }
+    },
+    {
+      "id": "Q23",
+      "metric": "factual_correctness",
+      "raw_score": 0.56,
+      "reconstructed_score": 0.56,
+      "current_status": "ok",
+      "metric_cache_key": "d0bb99c6818879919be2dbbe3dd14df326810f37389919cdd63da8c508965abe",
+      "judge_cache_keys": [
+        "f0f5a7d9c1c2c78e4564a0633e02906865fc1b0b73ddfb0a2bbb0e368b3e48f6",
+        "22c2a5f1e2da31259e015147d7910343e68fce295b5ca92869e9a0377c1d0627",
+        "614411803f2f5c6e04657cf1233b564d6e9d62d0279b7e084083454761d5fd6d",
+        "7bfeaea0dd80219eecbb2879ed469ba29427b7b12e5ed5eea4cacd2ccddb0cc0"
+      ],
+      "calculation": {
+        "tp": 5,
+        "fp": 8,
+        "fn": 0,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q23",
+      "metric": "faithfulness",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "1c69e70a1fb6bd2d99f93b0a93edeefc654808fb533b17de6b9def03f931d77e",
+      "judge_cache_keys": [
+        "fbde0fd57badf55c03288d1b3c73a9a09e02c403af9f5955440f275c723d4574",
+        "6f642b35e9644ce64f8994b88fe40857695782526157902c4788ad50aa11d1aa"
+      ],
+      "calculation": {
+        "supported_claims": 14,
+        "claims": 14
+      }
+    },
+    {
+      "id": "Q24",
+      "metric": "context_precision",
+      "raw_score": 0.99999999995,
+      "reconstructed_score": 0.99999999995,
+      "current_status": "ok",
+      "metric_cache_key": "da060d8426bbfb41ab92c5225c30013da99dca2986491a97562146fc8a3fb279",
+      "judge_cache_keys": [
+        "4e3f03c2b1d2e347924dc009fa2fd23634064cfd0ea387dbad6000132fb1413c",
+        "4e3f03c2b1d2e347924dc009fa2fd23634064cfd0ea387dbad6000132fb1413c",
+        "c37a13731ffe6fc8bba151b2af57287b4f2681dfc4837dc329669b7e1e083d4a",
+        "c37a13731ffe6fc8bba151b2af57287b4f2681dfc4837dc329669b7e1e083d4a",
+        "faeaee6f09ebf9a9fa2166f358f1493f43ebec7d2e5c68fb6d8965dd5426f34f"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "relevant_chunks": 2,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q24",
+      "metric": "context_recall",
+      "raw_score": 0.5,
+      "reconstructed_score": 0.5,
+      "current_status": "ok",
+      "metric_cache_key": "ce4b4ec0d1fa02e26667b6c2b7b8e7b7a979c64aec6de5ea5ebe654fc02e5947",
+      "judge_cache_keys": [
+        "a8b51dc0a08e2ab08f115a6a3d6f6c1ec0142a200283eb71683234aa0e3ed9b1"
+      ],
+      "calculation": {
+        "supported_reference_statements": 1,
+        "reference_statements": 2
+      }
+    },
+    {
+      "id": "Q24",
+      "metric": "factual_correctness",
+      "raw_score": 0.0,
+      "reconstructed_score": 0.0,
+      "current_status": "ok",
+      "metric_cache_key": "56e761095b9a2797036b4b74a0e6026640a50f054811904d9782735ca7b573c7",
+      "judge_cache_keys": [
+        "6f2d5d3cff15eaa0914c5173326e7f9ddebd8620644aadb2bcba6329f2f8650c",
+        "6f8833d9f282b4c2cf5024d29eaf882bec928aeebcdb124836cc02b06026b5cd",
+        "1c66b51f94a119565626cabb17bb6d49a3a4d66417d93b76f437cdca264bdd62",
+        "54c41f1839155bbeacd29a8207440ee4776447d12a6f238584e56be2d9bc8a8d"
+      ],
+      "calculation": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q24",
+      "metric": "faithfulness",
+      "raw_score": 0.0,
+      "reconstructed_score": 0.0,
+      "current_status": "skipped",
+      "metric_cache_key": "0fe860a0c100ecb93f87e8930c5d404c720177a3a8fcb1d3ba8f141804b1337e",
+      "judge_cache_keys": [
+        "eb800bb4d816babed003b41e9d7c7de63a5cd131ea65b2138d2f3abf1dd790a4",
+        "cfaf806adcc716423c5b0ca6171878dd541fcc42de7ca1f5a3a6b51b37bdf47a"
+      ],
+      "calculation": {
+        "supported_claims": 0,
+        "claims": 1
+      }
+    },
+    {
+      "id": "Q25",
+      "metric": "context_precision",
+      "raw_score": 0.0,
+      "reconstructed_score": 0.0,
+      "current_status": "ok",
+      "metric_cache_key": "c63d87ee16df81c68844ee8571c22b5920c96e767099b10f9ca46b9e95a67231",
+      "judge_cache_keys": [
+        "71b8c63c7e14d652143808c2e368be60467a868e53d4da5607bb3ba767311edc",
+        "49b82b3ecee2edac6d9ab7a984c251b15f1bc06a136238cd7e3ecb5ff6223119",
+        "49b82b3ecee2edac6d9ab7a984c251b15f1bc06a136238cd7e3ecb5ff6223119",
+        "d74b6219ca92770183ce8728637f257ff07c672b66e22d8ad44b054f0d23488b",
+        "c23d622bc391e6efd3b4c21cd0586a89044b310b294bd8c8de6efc6795ec391f"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "relevant_chunks": 0,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q25",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "b103d70f0aa7c46c4104fd6fb57c4a3abb368d3e9e665f21ca227067e4c7a324",
+      "judge_cache_keys": [
+        "224b4f26f8fe77e9ad1f18e5f821ac00944b1bc9d5d75686dfb7c289116f5ef8"
+      ],
+      "calculation": {
+        "supported_reference_statements": 2,
+        "reference_statements": 2
+      }
+    },
+    {
+      "id": "Q25",
+      "metric": "factual_correctness",
+      "raw_score": 0.0,
+      "reconstructed_score": 0.0,
+      "current_status": "ok",
+      "metric_cache_key": "205cdb1e500741c1fbe266ddc130d41e9aa857ef32c53c56fa8b641636157038",
+      "judge_cache_keys": [
+        "e3292dbf19e1ee030fda3ead9e523cedfbff8446e090e6ee5aa7cb5d46a17fd1",
+        "79a194a57d7aee7481296a06733cf6824e04916c7dd20df34d24a4476096e1ea",
+        "e8e024800efde5a8afda376e6705909fa643e7a899a454263d07e9778b123003",
+        "bdd153acf402e8eb68a2e465bc2bd0d3c598dabf0fa517d07c0b605511d86d50"
+      ],
+      "calculation": {
+        "tp": 0,
+        "fp": 11,
+        "fn": 2,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q25",
+      "metric": "faithfulness",
+      "raw_score": 0.9411764705882353,
+      "reconstructed_score": 0.9411764705882353,
+      "current_status": "ok",
+      "metric_cache_key": "888577eddba7ba8d83e5d951552ded9765335ad036f8cb8edab34f29a25e27d6",
+      "judge_cache_keys": [
+        "c6db266c98046e1ca1e574b0c6765745097f3ae69513ffef7a7cc31fe0bf42d5",
+        "4bced36df9487bc1625f3706c4353e3fa8004db6bdeefef13bfe36dfb76f3378"
+      ],
+      "calculation": {
+        "supported_claims": 16,
+        "claims": 17
+      }
+    },
+    {
+      "id": "Q26",
+      "metric": "context_precision",
+      "raw_score": 0.0,
+      "reconstructed_score": 0.0,
+      "current_status": "ok",
+      "metric_cache_key": "1b7a91f3895aa893657505ab6adbc645749b09b3313c20fc49b387680fc69d8c",
+      "judge_cache_keys": [
+        "f7ba980415ba35db45746cd87cc7322750b72f14a0c4409a2e0f92399d829879",
+        "84a93934418f280db7cffef6d06e17ce256e27232035a9d5cfd51008a65a94a7",
+        "02b0c391eb10633b657c3cd8235b95a2df0e27351b84f03f0f28b760fbf4a0cd",
+        "e5cf71f5cb716164c6e443be795abe5cc6467fe00a28d144c8c446c57b647955",
+        "da54bed37d384564a4ef6dff55273e9af635358c1cbd2ae6ba0006e0616640ce"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "relevant_chunks": 0,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q26",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "d609ff2b423daebd1d546f342879f9fd6b0d1e3740e87f0b451abfe70e2d38bc",
+      "judge_cache_keys": [
+        "fe235953e1b4429a6249de43431180a78cf16a6ce8fdf1af2b59a9349e33fb19"
+      ],
+      "calculation": {
+        "supported_reference_statements": 1,
+        "reference_statements": 1
+      }
+    },
+    {
+      "id": "Q26",
+      "metric": "factual_correctness",
+      "raw_score": 0.17,
+      "reconstructed_score": 0.17,
+      "current_status": "ok",
+      "metric_cache_key": "466a8aa0e6c27070a6ce3de7c8d0f92e24d8fdae2af0a29dc41acc15916d76bc",
+      "judge_cache_keys": [
+        "988719db6807e4822b4bdaafc93770c4cab4300a0b402c5e08797d709d8e31d7",
+        "0e8cb17ec98d0921aec695b281727ce63e6d391aa68ef4b389ed240610e0d741",
+        "0cfaad809f6b524a1250a36e7854b8416dff449e5405c033a7b12879dfd8d6c4",
+        "b897620c34864eb2b7b9eb28cce9607f4b556cbce0661dd1e12f78de01db16de"
+      ],
+      "calculation": {
+        "tp": 1,
+        "fp": 10,
+        "fn": 0,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q26",
+      "metric": "faithfulness",
+      "raw_score": 0.6666666666666666,
+      "reconstructed_score": 0.6666666666666666,
+      "current_status": "ok",
+      "metric_cache_key": "c129931656990e1dd86315d6b4e7b14553ba6c5bc7ee238576efa909d250e53f",
+      "judge_cache_keys": [
+        "6a1a6212c5fe7ab4fd641e96ad8ebd0152daccc01a2241265d47b46d9a8b6848",
+        "119862e00288cee0543d8ee40fb1b8c9fd0a790aba149bbdd8b850cc00dd98ee"
+      ],
+      "calculation": {
+        "supported_claims": 18,
+        "claims": 27
+      }
+    },
+    {
+      "id": "Q27",
+      "metric": "faithfulness",
+      "raw_score": 0.0,
+      "reconstructed_score": 0.0,
+      "current_status": "skipped",
+      "metric_cache_key": "9bf0e43def180478d4e0b2bf038e3d078f9da8a9079764bbb7285c055a999fd1",
+      "judge_cache_keys": [
+        "5d7e79e41cee1e21e89a5e99a9fc6a967133d6ff8f4884c9af9993a162fd51fb",
+        "08816a64182d63c54aeebe34f1369eadb85572a8eef9d8659cc4b11d7e693ced"
+      ],
+      "calculation": {
+        "supported_claims": 0,
+        "claims": 1
+      }
+    },
+    {
+      "id": "Q28",
+      "metric": "faithfulness",
+      "raw_score": 0.0,
+      "reconstructed_score": 0.0,
+      "current_status": "skipped",
+      "metric_cache_key": "5f44994ffc0487297bdcfaddd61adbd304f410f0bff2ad0e15646849fd0d62d5",
+      "judge_cache_keys": [
+        "4c7904e830c9f356941f624479622b1900b230b96305896eb634cd0de89f5c62",
+        "0894a24f605278e3db02a8e7d89d23bfa106235347e99589d743cbd096a4210b"
+      ],
+      "calculation": {
+        "supported_claims": 0,
+        "claims": 1
+      }
+    },
+    {
+      "id": "Q29",
+      "metric": "context_precision",
+      "raw_score": 0.8874999999778125,
+      "reconstructed_score": 0.8874999999778125,
+      "current_status": "ok",
+      "metric_cache_key": "b639f547e5460b5970ce0ea506da7b57eb7542679789643ee2d39f95d2eeaa7c",
+      "judge_cache_keys": [
+        "1f619579881bf23bd651c6175d40d9b1f92e39f5303b88fe6aea70ba2e25a4b4",
+        "3332aa73da17bf46ac1e136e8a4ab9d67b2d5c6ca2c8a106d5f4cbd783f302d8",
+        "ad0b8476504f91759f94ffc0b4262fccae2586787620d357c26aa1d6c6f4682a",
+        "acaaaced88e89997a0ace623977e67ce863632e6b2f5b49e1a4b179e2550722b",
+        "ed080a751666386d74911077bf39b76f7626108abbc2eaf9415a9cfeaf8e5583"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "relevant_chunks": 4,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q29",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "16027946a6216f66fd92e9e26b420defd69fd585c5298377041e8558a452db31",
+      "judge_cache_keys": [
+        "ce4dddb688ee3184c2a9053644f9111482b2895ed2535d26a85a2c889be1c433"
+      ],
+      "calculation": {
+        "supported_reference_statements": 2,
+        "reference_statements": 2
+      }
+    },
+    {
+      "id": "Q29",
+      "metric": "factual_correctness",
+      "raw_score": 0.89,
+      "reconstructed_score": 0.89,
+      "current_status": "ok",
+      "metric_cache_key": "7937cec625a39b05bc2af5efb40fc30840b54f9eb190011aad7c14e4ff03090b",
+      "judge_cache_keys": [
+        "b7cb27c388a2ad1b9d6fd6e0dde37dbc58ab5a0105b5df3ff98485ddb1476247",
+        "66747580f5fcba6af1079435adf6534b05a4cfcaedd40ee9ce6193fa7e51dacd",
+        "0cc691b0d8facea32d294316e83dd6b537cd6345821053c89aa0dac96085a6ac",
+        "52e4c8adf2ed8f491bd79c844ba3632968611a867d256def25bb6864e248c6a5"
+      ],
+      "calculation": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q29",
+      "metric": "faithfulness",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "3749c86c97e10fea13c80f955963e26339d88ea2965553dfa76410421b681609",
+      "judge_cache_keys": [
+        "2b5665ad1c3e9cfdafb1cb160899eaa24b6545f802df461259f8fb8c2bd07bf0",
+        "b0c5fc30c6d9dd35542c5f8b36da0e4b6e8115d2f0c6ca43521f95f3561dbc0a"
+      ],
+      "calculation": {
+        "supported_claims": 3,
+        "claims": 3
+      }
+    },
+    {
+      "id": "Q30",
+      "metric": "context_precision",
+      "raw_score": 0.99999999998,
+      "reconstructed_score": 0.99999999998,
+      "current_status": "ok",
+      "metric_cache_key": "c37abd481aceea0cefccf009a67ff91ef346fcd5fb8dc3c9734b8ae31376095f",
+      "judge_cache_keys": [
+        "3b96b88b628af7854b51d24d028e1d3d36d91c6138187332ce82b9a576648116",
+        "3b96b88b628af7854b51d24d028e1d3d36d91c6138187332ce82b9a576648116",
+        "10da2b23019ec3817f1c0001a9ad289bcf575580e17dcce3bed819eaf08a782c",
+        "10da2b23019ec3817f1c0001a9ad289bcf575580e17dcce3bed819eaf08a782c",
+        "de1852c5ce99d8cc4ec163704a8d166a671c48712e7697f7394434836f53737b"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "relevant_chunks": 5,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q30",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "4bc3f3adf092107c98007eaff4ce0783bcd51d10b953e46601a9e5f91f812cae",
+      "judge_cache_keys": [
+        "cd78529cd25b8337d352ce3a9bb18de2603dc9943aca7b7c4058a59178da521f"
+      ],
+      "calculation": {
+        "supported_reference_statements": 2,
+        "reference_statements": 2
+      }
+    },
+    {
+      "id": "Q30",
+      "metric": "factual_correctness",
+      "raw_score": 0.46,
+      "reconstructed_score": 0.46,
+      "current_status": "ok",
+      "metric_cache_key": "6cefb2f2c94d66f9b762863864be42c679a7ef3384dfea7c9b4cb881d0f677dc",
+      "judge_cache_keys": [
+        "f8e2a87b12929e62c7a8d99a823400bd0409878fc6ace56be102a15e7b461c37",
+        "bd92b02a46f5603748d72186119d53331e489404e56fd78416a4929dd174e16c",
+        "4473a8ecfd68c7473e53d76565f3801bdf2617fb4febb574222068a8be334c24",
+        "029bf869ac9a373114b00fecfc1f4e9e4102f7a0d3f4f793cdd965c6bf81e06c"
+      ],
+      "calculation": {
+        "tp": 3,
+        "fp": 7,
+        "fn": 0,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q30",
+      "metric": "faithfulness",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "6d157537f4f93e16a45df67073c82ca78fd5be2e899af3852b1a4fcb3e49a8c0",
+      "judge_cache_keys": [
+        "8616156a576aea40a291a65c21cd53f810c50bb95b12f8245ffab6909ac6581e",
+        "0b8dcf722b12a18690cdc9c3a5c350f686482630faf3b84c9db7704bd07e3ddb"
+      ],
+      "calculation": {
+        "supported_claims": 14,
+        "claims": 14
+      }
+    },
+    {
+      "id": "Q31",
+      "metric": "context_precision",
+      "raw_score": 0.99999999998,
+      "reconstructed_score": 0.99999999998,
+      "current_status": "ok",
+      "metric_cache_key": "47d01d0c1819fd6c5f2dad444f4e1316400bdf2df67c9e33c57bcfe0ded57ba7",
+      "judge_cache_keys": [
+        "603d0599e3bd283cd16f4bf3d7bbe2a26a38847631e7059d1aceca0d1624a47d",
+        "603d0599e3bd283cd16f4bf3d7bbe2a26a38847631e7059d1aceca0d1624a47d",
+        "df1593a85f42d0898abc4862f5ad0815b9f30a20dd3440b6dc870c6830227245",
+        "df1593a85f42d0898abc4862f5ad0815b9f30a20dd3440b6dc870c6830227245",
+        "6bec9f74684ca022b4cecd271b3fa9abaa3bae9640988dec9606e644d6f511c3"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "relevant_chunks": 5,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q31",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "78fc77eb0786fe1ea976852615a37ac70805acada9ae98fd206ca85a13ec1444",
+      "judge_cache_keys": [
+        "7a4ae62081fa1f24806e161083db71336886dc77c6e8554d2972a949a57a4739"
+      ],
+      "calculation": {
+        "supported_reference_statements": 2,
+        "reference_statements": 2
+      }
+    },
+    {
+      "id": "Q31",
+      "metric": "factual_correctness",
+      "raw_score": 0.0,
+      "reconstructed_score": 0.0,
+      "current_status": "ok",
+      "metric_cache_key": "716833b00418cc9177a63a11c15cca265730467cee0842871b8e9ed91ddd85eb",
+      "judge_cache_keys": [
+        "448b30a7a6b1b662bd05adcbf98241c30c00b69ff47361ee4c074970269c1118",
+        "2a0e98370e5477831f0bfca6162bb1bf5657a13fbd646dd7d450ae78960451f1",
+        "0419e3d99335389eba07b8e6fea40c618489dad617b8c7c2e626b37b24a2cf11",
+        "dfd333d18e2e114dcae3fda6c2ac6f9bbe45aaf4900f05be16d82edf997f948e"
+      ],
+      "calculation": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 3,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q31",
+      "metric": "faithfulness",
+      "raw_score": 0.0,
+      "reconstructed_score": 0.0,
+      "current_status": "skipped",
+      "metric_cache_key": "af24bedf54925846b156b4bfd1e6a33ea50f53ff2a31a7b3fb98f532eb8a42a2",
+      "judge_cache_keys": [
+        "890ffe5518fb7d7675841798800580f5e2d198b726cad0c0e913e465f6636bc9",
+        "8b9f79e80141342aca5bfb033e2550b73ad292fc1e8e5eb40ed8b850be867695"
+      ],
+      "calculation": {
+        "supported_claims": 0,
+        "claims": 1
+      }
+    },
+    {
+      "id": "Q32",
+      "metric": "context_precision",
+      "raw_score": 0.8041666666465626,
+      "reconstructed_score": 0.8041666666465626,
+      "current_status": "ok",
+      "metric_cache_key": "cc30929b9928a2b165f914d7092573877d159052272fa00b506287bd7ee25112",
+      "judge_cache_keys": [
+        "88698c5169080a8a87d31709c64e721b5fb5da4f85dfeb1a09f05a2e57c4ab4f",
+        "6892c46eae9bfa27ece518007ba3586173bfc48c3915b88558ac93771a7777a6",
+        "1a1b9890368a0817e8d56ee51e4b7367ba751fed0fbc1c73f0fe1241c8a048cc",
+        "dab4234becad47eedda8b36f0571d4d4faa88209012623f78455e4ecb290d214",
+        "a2981143f0f64e4682a4994dcf8d082088b9cf8268103a1bac31c096c7a54847"
+      ],
+      "calculation": {
+        "ranked_chunk_verdicts": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "relevant_chunks": 4,
+        "denominator_epsilon": 1e-10
+      }
+    },
+    {
+      "id": "Q32",
+      "metric": "context_recall",
+      "raw_score": 1.0,
+      "reconstructed_score": 1.0,
+      "current_status": "ok",
+      "metric_cache_key": "ec8ddb4fa93a9f1f8f2cbed7c8feaeba521feebe4a8cd76a196ea0aba3c1adc5",
+      "judge_cache_keys": [
+        "5f76e3c851116af7bfd25dd8c0d74a412627798b563f00816efbb55339f4fc06"
+      ],
+      "calculation": {
+        "supported_reference_statements": 1,
+        "reference_statements": 1
+      }
+    },
+    {
+      "id": "Q32",
+      "metric": "factual_correctness",
+      "raw_score": 0.5,
+      "reconstructed_score": 0.5,
+      "current_status": "ok",
+      "metric_cache_key": "21a8f407ac8389a785fcde0ddaacb22c80354bc7d2c7ab1bb0a30e529d3b93be",
+      "judge_cache_keys": [
+        "32ebacaedc51ab3bf41287399198448ef57ae74b59a821b3e0c45685d55decff",
+        "b09cf3eb4fc4304bc645ff82b64c0ea6d7eed1c32d00982b0f66f6bee2c8e3ef",
+        "08f1da3cbaf9c4a5e554fbc07c3c97f52288d876250da5c51b40acf80caea7cf",
+        "e2de05545a74eabdc52a6db39629e18814f077b86fb64af5585d9a23efac66c9"
+      ],
+      "calculation": {
+        "tp": 3,
+        "fp": 5,
+        "fn": 1,
+        "round_decimal_places": 2
+      }
+    },
+    {
+      "id": "Q32",
+      "metric": "faithfulness",
+      "raw_score": 0.5294117647058824,
+      "reconstructed_score": 0.5294117647058824,
+      "current_status": "ok",
+      "metric_cache_key": "484fbd0acbc5ce04cb328cf1d1f8b792d73b34c63f8555df1c45d306216b303c",
+      "judge_cache_keys": [
+        "ae71ec05ef5133df831ddf51560a47c1066e8b1cb0cce17b69236afe2531a3fc",
+        "e70a576b9124c87edf68e34395b8ac324b60b16f6885ea626495b379522a46e8"
+      ],
+      "calculation": {
+        "supported_claims": 9,
+        "claims": 17
+      }
+    }
+  ]
+}

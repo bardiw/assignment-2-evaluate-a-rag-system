@@ -1,0 +1,23 @@
+{
+  "checked_on": "2026-12-04",
+  "recorded_at": "2026-12-04T13:44:47.166289+00:00",
+  "status": "complete",
+  "evaluation_directory": "results/challenge/gpt-oss-120b",
+  "judge_model": "azsydsttjnlbfjbgqnwd",
+  "judge_model_name": "GPT OSS 120B",
+  "benchmark_fingerprint": "70e4d41495026ce54d4e06e1e4e4d1a61a9dc9d9a651c69e8963781f4e8e4db0",
+  "reported_ragas_scope": "Original and challenge cohorts, reported separately",
+  "judge_configuration_status": "requested_configuration_recorded",
+  "judge_temperature": 0,
+  "judge_max_completion_tokens": 4096,
+  "max_workers": 2,
+  "new_judge_calls": 326,
+  "measured_scores": 109,
+  "skipped_scores": 19,
+  "undefined_scores": 0,
+  "errors": 0,
+  "selection_basis": "Explicit run override chosen from the model list supplied by the user; private environment configuration unchanged.",
+  "reproduce_command": "literature-eval challenge evaluate --judge-model-name \"GPT OSS 120B\" --allow-legacy-judge --require-verified-config --output-dir results/challenge/gpt-oss-120b --max-workers 2 --retry-failed",
+  "retry_history": "results/challenge/gpt-oss-120b/retry_history.jsonl",
+  "comparison_limit": "Different questions, dates and unverified original judge settings; no pooled score or causal comparison."
+}

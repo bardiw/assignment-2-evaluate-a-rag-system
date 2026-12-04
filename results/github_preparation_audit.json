@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-04",
+  "checked_at": "2026-12-04T10:55:15.260853+00:00",
+  "status": "prepared_locally_no_publication",
+  "github_repository_created": false,
+  "files_staged": false,
+  "git_commit_created": false,
+  "push_performed": false,
+  "secret_loading": ".env or environment variables; environment overrides remain supported",
+  "private_files_excluded": [
+    ".env and variants except .env.example",
+    "assignment copies",
+    "private source downloads and caches",
+    "editor files, logs, backups and Office owner files"
+  ],
+  "working_file_scan": {
+    "scope": "Git-tracked and nonignored working files",
+    "checked_files": 138,
+    "configured_values_available": true,
+    "findings": []
+  },
+  "scan_scope": "Configured values from both .env and environment, private API hostnames, protected filenames and compressed Office/PDF content; not a universal detector for unknown secrets",
+  "runtime_protection": "Configured credentials and URL hostnames are redacted in nested JSON keys and values",
+  "staged_protection": "scripts/check_secrets.py --staged scans every index blob; an opt-in .githooks/pre-commit invokes it",
+  "validation": {
+    "pytest_passed": 149,
+    "subtests_passed": 4,
+    "force_added_env_regression": "passed",
+    "staged_vs_working_tree_regression": "passed",
+    "compressed_office_and_pdf_regressions": "passed"
+  },
+  "no_service_requests_made": true
+}

@@ -1,0 +1,99 @@
+{
+  "checked_on": "2026-12-03",
+  "status": "configuration_recorded",
+  "intended_primary_judge": "Gemma 4 31B",
+  "optional_alternative_judge": "Qwen3.8-27B",
+  "other_explicit_primary_option": "Qwen3.8-Flash-Next-NVFP4",
+  "replacement_ids": null,
+  "catalogue_observation": {
+    "http_status": 200,
+    "available_models": [
+      {
+        "id": "azsydsttjnlbfjbgqnwd",
+        "name": "GPT OSS 120B"
+      },
+      {
+        "id": "wnofibsjlomanbprgbdp",
+        "name": "Gemma4 26B MoE"
+      }
+    ],
+    "note": "Authenticated read-only GET /models; no private service URL or credential retained."
+  },
+  "behavior": {
+    "default_ids": "Unset; resolve the exact configured display name from the live catalogue",
+    "explicit_id": "Takes precedence and must be listed by the configured catalogue",
+    "new_model_run": "Separate score and judge-audit outputs",
+    "rag_api_models": "Titan Text Embeddings v2 and Amazon Nova Lite v1:0, unchanged",
+    "fallback_to_unconfigured_judge": false
+  },
+  "validation": {
+    "pytest_passed": 92,
+    "subtests_passed": 4,
+    "dependency_check": "No broken requirements"
+  },
+  "new_judge_calls": 326,
+  "historical_artifact_sha256_preserved": {
+    "results/evaluation.json": "b08fd5ad939d817fc1675a59a6ca393028b7ecfa503b046a92c7922a4c928fa3",
+    "results/metric_scores.jsonl": "1f4aec339b83f2690549198531ee5d12ff04b9f2721cfa027ca41406aef51ac8",
+    "results/judge_outputs.jsonl": "e01d41f158fa1b065a9747eb032bf66c47f4c23eb8c560702ad290f2579dfd04",
+    "results/dataset.jsonl": "71fdd659f9e116e04de550b8e672af2b03da97ab8a7ff108b14799c116bba989",
+    "data/raw/endpoint.jsonl": "cbe1da38a0db2719010fb1e4529ae14101ee3d790f436a364fa5d487429f74ee"
+  },
+  "remaining_step": "Challenge scoring is complete; saved evaluations remain separately attributable.",
+  "historical_hash_scope": "Hashes record preserved source and evaluation artifacts from their respective audit dates.",
+  "prospective_challenge_extension": {
+    "date": "2026-12-03",
+    "testset_sha256": "70e4d41495026ce54d4e06e1e4e4d1a61a9dc9d9a651c69e8963781f4e8e4db0",
+    "new_endpoint_attempts": 64,
+    "new_judge_calls": 0,
+    "original_raw_prefix_preserved": "cbe1da38a0db2719010fb1e4529ae14101ee3d790f436a364fa5d487429f74ee",
+    "audit": "results/challenge/assessment_audit.json"
+  },
+  "assignment_2_policy_update": {
+    "date": "2026-12-03",
+    "recorded_at": "2026-12-03T10:40:42.278037+00:00",
+    "source": "Updated assignment guidance supplied by the user",
+    "intended_primary_judge": "Gemma 4 31B",
+    "assignment_3_recommendations": [
+      "Gemma 4 31B",
+      "Qwen3.8-27B",
+      "Qwen3.8-Flash-Next-NVFP4"
+    ],
+    "historical_judge": "GPT OSS 120B",
+    "matching_saved_judge_calls": 352,
+    "replacement_model_id": null,
+    "new_judge_calls": 326,
+    "new_endpoint_attempts": 0,
+    "historical_top_level_scope": "prior_configuration_plans retains the earlier Qwen transition plan; current top-level planned models follow this Assignment 2 policy. Saved GPT OSS measurements are unchanged.",
+    "next_step": "Use saved evaluation evidence or run a separately named judge experiment.",
+    "audit": "results/model_policy_update.json"
+  },
+  "prior_configuration_plans": [
+    {
+      "checked_on": "2026-12-03",
+      "status": "configuration_recorded",
+      "intended_primary_judge": "Qwen3.8-27B",
+      "optional_alternative_judge": "Gemma 4 31B",
+      "other_explicit_primary_option": "Qwen3.8-Flash-Next-NVFP4",
+      "remaining_step": "Evaluate saved answers with the configured judge in a separate output directory.",
+      "scope": "Earlier judge configuration."
+    }
+  ],
+  "validation_scope": "The top-level validation records the earlier migration; current validation is in results/model_policy_update.json.",
+  "challenge_ragas_evaluation": {
+    "recorded_at": "2026-12-04T13:49:42.562936+00:00",
+    "status": "complete",
+    "actual_judge": {
+      "model_id": "azsydsttjnlbfjbgqnwd",
+      "model_name": "GPT OSS 120B",
+      "requested_temperature": 0,
+      "requested_max_completion_tokens": 4096,
+      "max_concurrent_metric_jobs": 2,
+      "ragas_version": "0.4.4",
+      "raw_judge_calls": 326
+    },
+    "evaluation_directory": "results/challenge/gpt-oss-120b",
+    "benchmark_fingerprint": "70e4d41495026ce54d4e06e1e4e4d1a61a9dc9d9a651c69e8963781f4e8e4db0",
+    "audit": "results/challenge/judging_completion_audit.json"
+  }
+}

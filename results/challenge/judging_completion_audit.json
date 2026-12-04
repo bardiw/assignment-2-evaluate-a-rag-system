@@ -1,0 +1,129 @@
+{
+  "recorded_at": "2026-12-04T13:49:42.562936+00:00",
+  "status": "complete",
+  "scope": "Separate Ragas scoring and automated source review of the frozen 32-case challenge, with original benchmark evidence preserved.",
+  "actual_judge": {
+    "model_id": "azsydsttjnlbfjbgqnwd",
+    "model_name": "GPT OSS 120B",
+    "requested_temperature": 0,
+    "requested_max_completion_tokens": 4096,
+    "max_concurrent_metric_jobs": 2,
+    "ragas_version": "0.4.4",
+    "raw_judge_calls": 326
+  },
+  "evaluation_directory": "results/challenge/gpt-oss-120b",
+  "judge_validation": {
+    "challenge_judge_cases": 32,
+    "challenge_judge_score_rows": 128,
+    "challenge_judge_measured_scores": 109,
+    "challenge_judge_skipped_scores": 19,
+    "challenge_judge_undefined_scores": 0,
+    "challenge_judge_calls": 326,
+    "challenge_judge_model": "azsydsttjnlbfjbgqnwd",
+    "challenge_judge_model_name": "GPT OSS 120B",
+    "challenge_judge_evaluation_directory": "results/challenge/gpt-oss-120b",
+    "challenge_judging_provenance_verified": true
+  },
+  "qualitative_review_validation": {
+    "review_cases": 32,
+    "verdict_counts": {
+      "unsupported_or_wrong": 3,
+      "partially_supported": 13,
+      "supported_complete": 6,
+      "answerable_refusal": 6,
+      "appropriate_abstention": 4
+    },
+    "frozen_bindings_verified": true,
+    "raw_response_provenance_verified": true,
+    "response_quotes_verified": true,
+    "review_type": "AUTOMATED source-based review"
+  },
+  "metrics": {
+    "faithfulness": {
+      "mean": 0.5566897546897547,
+      "valid_count": 25,
+      "skipped_count": 7,
+      "failed_count": 0,
+      "undefined_count": 0
+    },
+    "factual_correctness": {
+      "mean": 0.2985714285714286,
+      "valid_count": 28,
+      "skipped_count": 4,
+      "failed_count": 0,
+      "undefined_count": 0
+    },
+    "context_precision": {
+      "mean": 0.5827876983821995,
+      "valid_count": 28,
+      "skipped_count": 4,
+      "failed_count": 0,
+      "undefined_count": 0
+    },
+    "context_recall": {
+      "mean": 0.4642857142857143,
+      "valid_count": 28,
+      "skipped_count": 4,
+      "failed_count": 0,
+      "undefined_count": 0
+    }
+  },
+  "original_evidence_sha256_preserved": {
+    "data/testset.jsonl": "21fee1a56faf9862958fad077da40dd6df12a8ae8e586294f9cfde168d64976b",
+    "data/source_evidence.json": "4d91e09c58137c3a03a6bbcf69a52070bc4a03a5777c59d99da4cb8c4ebde9cc",
+    "results/evaluation.json": "b08fd5ad939d817fc1675a59a6ca393028b7ecfa503b046a92c7922a4c928fa3",
+    "results/metric_scores.jsonl": "1f4aec339b83f2690549198531ee5d12ff04b9f2721cfa027ca41406aef51ac8",
+    "results/judge_outputs.jsonl": "e01d41f158fa1b065a9747eb032bf66c47f4c23eb8c560702ad290f2579dfd04",
+    "results/dataset.jsonl": "71fdd659f9e116e04de550b8e672af2b03da97ab8a7ff108b14799c116bba989",
+    "data/challenge/testset.jsonl": "70e4d41495026ce54d4e06e1e4e4d1a61a9dc9d9a651c69e8963781f4e8e4db0",
+    "data/challenge/source_evidence.json": "a233f5a38901264b310209b23207502ff47900af498e12508d3e67534f138589",
+    "results/challenge/dataset.jsonl": "ba8525a96378ea14ce2613106c9f07ff0c7e3a4afdf9eb4907db0aad3cb982ce",
+    "results/challenge/endpoint.jsonl": "9bea6f7cb70c71e760278277780337b3c464dafd537a53c5b3e5894fe60ffd77"
+  },
+  "benchmark_fingerprint": "70e4d41495026ce54d4e06e1e4e4d1a61a9dc9d9a651c69e8963781f4e8e4db0",
+  "new_endpoint_attempts": 0,
+  "private_environment_file_edited": false,
+  "publication_performed": false,
+  "retry_evidence": {
+    "first_attempt": "results/challenge/gpt-oss-120b/attempt-1-evaluation.json",
+    "history": "results/challenge/gpt-oss-120b/retry_history.jsonl",
+    "raw_outputs": "results/challenge/gpt-oss-120b/judge_outputs.jsonl",
+    "resolution": "C12 faithfulness succeeded with the same judge settings; 108 previously valid values retained."
+  },
+  "validation": {
+    "pytest_passed": 230,
+    "subtests_passed": 4,
+    "dependency_check": "No broken requirements",
+    "known_secret_check": {
+      "status": "passed",
+      "checked_files": 244,
+      "findings": 0
+    },
+    "archive_offline_replay": {
+      "status": "passed",
+      "recorded_at": "2026-12-04T13:51:09.667620+00:00",
+      "commands": [
+        "scripts/build_challenge_testset.py --check",
+        "-m literature_eval summarize",
+        "-m literature_eval challenge summarize",
+        "scripts/check_challenge_review.py",
+        "-m literature_eval package",
+        "scripts/check_submission.py --zip dist/literature-explorer-submission.zip"
+      ],
+      "using": "Extracted archived source and installed pinned dependencies, with private configuration absent and service environment variables removed."
+    },
+    "strict_zip_validation": "passed"
+  },
+  "limitations": [
+    "Purposive follow-up cases do not represent user traffic.",
+    "Different questions, dates and unknown original judge settings prevent a controlled causal comparison; cohorts are not pooled.",
+    "Numerical and qualitative judgments are automated and uncalibrated; no human evaluation was performed.",
+    "Public source versions can differ from the uninspected uploaded PDFs."
+  ],
+  "preservation": {
+    "original_raw_prefix_bytes": 1963169,
+    "original_raw_prefix_sha256": "cbe1da38a0db2719010fb1e4529ae14101ee3d790f436a364fa5d487429f74ee",
+    "baseline_nonreport_hashes_verified": true,
+    "frozen_challenge_preserved": true
+  }
+}

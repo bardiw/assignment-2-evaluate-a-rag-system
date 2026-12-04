@@ -1,0 +1,33 @@
+{
+  "reviewed_at": "2026-12-02T18:56:43.184885+00:00",
+  "python": "3.13.5",
+  "fixes": [
+    "Future metric/generation cache identities bind requested judge configuration and metric/prompt identities.",
+    "Historical invocation settings remain unverified; original scores and cache identities retained.",
+    "NoiseSensitivity omission rationale corrected; controlled interventions are a different experiment.",
+    "Report and summaries derive case/protocol findings from available evidence; no fixed Q32 score.",
+    "Submission validation checks unique full score coverage, aggregates, raw provenance and ZIP/workspace equality."
+  ],
+  "preservation_checks": {
+    "data/testset.jsonl": true,
+    "data/raw/endpoint.jsonl": true,
+    "results/judge_outputs.jsonl": true,
+    "results/dataset.jsonl": true
+  },
+  "score_values_and_statuses_unchanged": true,
+  "metric_means_unchanged": true,
+  "legacy_measured_scores": 118,
+  "legacy_excluded_raw_scores": 4,
+  "validation": {
+    "pytest_passed": 55
+  },
+  "remaining_scientific_limits": [
+    "Purposive named-paper/abstract-heavy questions do not rule out easy-question bias.",
+    "Concise references can omit valid alternatives, as illustrated by Q14.",
+    "Historical judge settings were not logged; one judge is uncalibrated."
+  ],
+  "supporting_artifacts": [
+    "results/metric_reconstruction_audit.json",
+    "results/assessment_testset_audit.json"
+  ]
+}

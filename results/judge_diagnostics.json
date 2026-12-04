@@ -1,0 +1,54 @@
+{
+  "case_id": "Q01",
+  "diagnostic_type": "reference_incompleteness_and_literal_judge",
+  "data_source": "results/dataset.jsonl",
+  "judge_audit_source": "results/judge_outputs.jsonl",
+  "score_source": "results/metric_scores.jsonl",
+  "metric_checkpoint_keys": {
+    "faithfulness": "65cd05e05696b329b7340efa13eb339eabacd24db3be937a7db42ce61719a8ca",
+    "factual_correctness": "54d73796550f18896fe6a95edaedbcc5937e25e267dc21f896ff7294e8a2d44a",
+    "context_precision": "e2cc6185153b3e35a2c71af39bb916fc45027913d2879cc3689fb5f677fb253f",
+    "context_recall": "f1049018b04bd9f496d601939223f4f7c79597ddf79416ed35712f4c07d8ece2"
+  },
+  "observed_scores": {
+    "faithfulness": 0.9,
+    "factual_correctness": 0.2,
+    "context_precision": 0.99999999998,
+    "context_recall": 1.0
+  },
+  "reference": "Reasoning guides and revises plans; actions interact with external information sources or environments, providing observations that ground subsequent reasoning.",
+  "judge_calls": [
+    {
+      "purpose": "Factual correctness: generated answer claims checked against concise reference",
+      "cache_key": "a5ebf64553130f26d238e65883fc0c324b717137b99ee26db4a00a9c2d1c559a",
+      "prompt_identity": "NLIStatementPrompt: context is Q01 reference; statements are claims decomposed from Q01 response",
+      "observed_verdicts": {"supported": 1, "unsupported": 6},
+      "example_judge_reason": "While the context states that actions interact with external information sources or environments, it does not specify any particular environment like Wikipedia; the added example is not supported by the given text."
+    },
+    {
+      "purpose": "Factual correctness: reference claims checked against generated answer",
+      "cache_key": "57b549aef828a976ad30e70f8b2bffd963f6f6198e520133306fe826046c00e5",
+      "prompt_identity": "NLIStatementPrompt: context is Q01 response; statements are claims decomposed from Q01 reference",
+      "observed_verdicts": {"supported": 4, "unsupported": 2},
+      "example_judge_reason": "The context never refers to \"observations\" or that they ground later reasoning, therefore this statement cannot be directly inferred."
+    },
+    {
+      "purpose": "Faithfulness: generated answer claims checked against actual generation contexts",
+      "cache_key": "bf4986eedb29fd04b71b836d2306a71946f01693c02c1bc8f321e4b9f6b673af",
+      "prompt_identity": "NLIStatementPrompt: context is joined Q01 retrieved_contexts from generation_response",
+      "observed_verdicts": {"supported": 9, "unsupported": 1}
+    }
+  ],
+  "source_support": {
+    "source_document": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "source_url": "https://arxiv.org/abs/2210.03629",
+    "generation_context_index_zero_based": 2,
+    "short_context_excerpt": "interact with the external environments (e.g. Wikipedia) to incorporate additional information into reasoning (act to reason)",
+    "interpretation": "The actual generation context explicitly supports the Wikipedia elaboration that the concise reference omits. This is a concrete reason the reference-based metric can understate answer quality. The faithfulness judge nevertheless rejects the separate effectiveness claim, so high grounding is not perfect grounding."
+  },
+  "metric_interpretation": {
+    "ragas_factual_correctness": "The pinned metric uses claim-level F1. Here the primary precision-side check yields TP=1 and FP=6; the reverse check yields FN=2. Ragas computes 2*TP/(2*TP+FP+FN)=2/10=0.2. The reverse check's four supported reference claims are not substituted for the precision-side TP.",
+    "not_a_factual_error_rate": "A 0.2 reference-based F1 does not establish that 80% of the answer is false. Correct details can be absent from the reference, claim decomposition differs by direction, and the judge can apply an overly literal entailment standard.",
+    "evaluation_limit": "This is an offline qualitative audit of one primary-judge trace, not human validation or an independent second-judge estimate. No score or reference was changed after inspecting this case."
+  }
+}

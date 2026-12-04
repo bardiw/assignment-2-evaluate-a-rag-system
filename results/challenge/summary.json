@@ -1,0 +1,809 @@
+{
+  "benchmark_fingerprint": "70e4d41495026ce54d4e06e1e4e4d1a61a9dc9d9a651c69e8963781f4e8e4db0",
+  "frozen_at": "2026-12-03T09:45:29.833581+00:00",
+  "raw_response_provenance_verified": true,
+  "collection_status": "complete",
+  "planned_cases": 32,
+  "collected_cases": 32,
+  "nonempty_response_cases": 32,
+  "failed_cases": [],
+  "uncollected_cases": [],
+  "question_types": {
+    "unnamed_single": 8,
+    "multi_document": 4,
+    "unanswerable": 2,
+    "robustness_multilingual": 2,
+    "unnamed_detail": 4,
+    "uncued_multi_document": 8,
+    "source_scoped_unanswerable": 2,
+    "robustness_paraphrase": 2
+  },
+  "source_coverage": {
+    "eligible_collected_cases": 28,
+    "any_expected_source_hits": 20,
+    "all_expected_source_hits": 12
+  },
+  "answerable_exact_refusals": [
+    "C05",
+    "C09",
+    "C11",
+    "C31"
+  ],
+  "controls": {
+    "planned": 4,
+    "collected": 4,
+    "exact_refusals": [
+      "C14",
+      "C29",
+      "C30"
+    ],
+    "non_refusal_responses_requiring_source_review": [
+      "C13"
+    ],
+    "no_response": []
+  },
+  "sampling": {
+    "baseline_cases": 32,
+    "challenge_cases": 32,
+    "challenge_unique_titles": 18,
+    "additional_titles": 15,
+    "combined_unique_titles": 38,
+    "challenge_categories": 13,
+    "additional_categories": [
+      "(Design for) Human-AI Interaction",
+      "Applications: Augmented Reality",
+      "Applications: Computer Use",
+      "Applications: Decision-Making",
+      "Applications: Education",
+      "Applications: Healthcare",
+      "Applications: Music",
+      "Applications: Security"
+    ],
+    "combined_categories": 25,
+    "cases_with_literal_source_title_lead_cue": [],
+    "cue_check_scope": "Literal expected-source title/colon-prefix only; not a guarantee of cue-free wording"
+  },
+  "endpoint_attempts": 64,
+  "global_endpoint_attempts": 334,
+  "frozen_before_first_request": true,
+  "route_stats": {
+    "/v1/chat/completions": {
+      "attempts": 32,
+      "http_responses": 32,
+      "transport_failures": 0,
+      "p50_latency_s": 1.1579,
+      "p95_latency_s": 3.2373
+    },
+    "/v1/context": {
+      "attempts": 32,
+      "http_responses": 32,
+      "transport_failures": 0,
+      "p50_latency_s": 0.3138,
+      "p95_latency_s": 0.3653
+    }
+  },
+  "cases": [
+    {
+      "id": "C01",
+      "question_type": "unnamed_single",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "guidelines for human-ai interaction"
+      ],
+      "observed_source_titles": [
+        "guidelines for human-ai interaction",
+        "the ethics of advanced ai assistants"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": true,
+      "response_preview": "The interaction-design guidance provided in the context addresses uncertainty both before and after an incorrect result through different guidelines:\n\n**Before Action:**\n\n- **G16 Convey the consequences of user actions:** This guideline suggests that the system should immediately update or convey how user actions will impact future behaviors of the AI system. For example, if the assistant guesses ",
+      "chat_request_id": 272,
+      "context_request_id": 277
+    },
+    {
+      "id": "C02",
+      "question_type": "unnamed_single",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "choicemates: supporting unfamiliar online decision-making with multi-agent conversational interactions"
+      ],
+      "observed_source_titles": [
+        "choicemates: supporting unfamiliar online decision-making with multi-agent conversational interactions"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": true,
+      "response_preview": "The multi-persona decision assistant, ChoiceMates, maintains selected criteria and options salient through the use of a conversation history and a preference space. The conversation history automatically lists criteria and options mentioned by agents as the conversation proceeds, allowing users to hover over keywords to see matching agents and options. Users can also hide/unhide agents and keyword",
+      "chat_request_id": 271,
+      "context_request_id": 273
+    },
+    {
+      "id": "C03",
+      "question_type": "unnamed_single",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "synthetic arabic medical dialogues using advanced multi-agent llm techniques"
+      ],
+      "observed_source_titles": [
+        "synthetic arabic medical dialogues using advanced multi-agent llm techniques"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": true,
+      "response_preview": "A candidate dialogue must achieve an average score of above 4.5 out of 5 from both automatic evaluators, which is 90%, to be accepted. One high evaluator score would not suffice; both evaluators must meet the threshold.",
+      "chat_request_id": 274,
+      "context_request_id": 275
+    },
+    {
+      "id": "C04",
+      "question_type": "unnamed_single",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "cradle: empowering foundation agents towards general computer control"
+      ],
+      "observed_source_titles": [
+        "a survey on large language model based autonomous agents",
+        "experience-driven exploration for efficient api-free ai agents",
+        "lumine: an open recipe for building generalist agents in 3d open worlds",
+        "plan-and-act: improving planning of agents for long-horizon tasks",
+        "reasoningbank: scaling agent self-evolving with reasoning memory"
+      ],
+      "any_expected_source_hit": false,
+      "all_expected_sources_hit": false,
+      "response_preview": "The context provided does not contain specific information on how remembered observations are distinguished from reusable actions for a computer-control agent that works through screenshots, keyboard, and mouse. It also does not detail how the preceding action is checked before the next plan is executed. Therefore, based on the given context, I don't know the answer to your question.",
+      "chat_request_id": 276,
+      "context_request_id": 278
+    },
+    {
+      "id": "C05",
+      "question_type": "unnamed_single",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": true,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "eduagentqg: a multi-agent workflow framework for personalized question generation"
+      ],
+      "observed_source_titles": [
+        "agent harness for large language model agents: a survey",
+        "agents' last exam",
+        "autodata: an agentic data scientist to create high quality synthetic data"
+      ],
+      "any_expected_source_hit": false,
+      "all_expected_sources_hit": false,
+      "response_preview": "I don't know.",
+      "chat_request_id": 279,
+      "context_request_id": 281
+    },
+    {
+      "id": "C06",
+      "question_type": "unnamed_single",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "from generation to attribution: music ai agent architectures for the post-streaming era"
+      ],
+      "observed_source_titles": [
+        "from generation to attribution: music ai agent architectures for the post-streaming era"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": true,
+      "response_preview": "The music assistant combines a scratch melody, an uploaded drum track, and a retrieved synthesizer sound in the following way:\n\n1. **Melodic Guide**: The scratch melody is transcribed into MIDI format, which serves as the melodic guide for the stem-generation tool.\n2. **Context Audio**: The user's uploaded drum track serves as the context audio for the stem-generation tool.\n3. **Timbre Condition**",
+      "chat_request_id": 280,
+      "context_request_id": 283
+    },
+    {
+      "id": "C07",
+      "question_type": "unnamed_single",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "shadar: real-time prompting on-demand visual augmentation in augmented reality"
+      ],
+      "observed_source_titles": [
+        "lumine: an open recipe for building generalist agents in 3d open worlds",
+        "shadar: real-time prompting on-demand visual augmentation in augmented reality"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": true,
+      "response_preview": "The FPS (frames per second) and end-to-end delay (latency) are two different metrics that measure different aspects of the system's performance. FPS measures the rendering performance, specifically the video frame update time on the spatial canvas, while end-to-end delay measures the total time from speech completion to the application of visual effects in the AR view, including audio encoding, sp",
+      "chat_request_id": 282,
+      "context_request_id": 286
+    },
+    {
+      "id": "C08",
+      "question_type": "unnamed_single",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "agents of chaos"
+      ],
+      "observed_source_titles": [
+        "agents of chaos"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": true,
+      "response_preview": "The owner of the agent has administrative authority. A displayed identity is insufficient evidence of it because it can be easily spoofed, as demonstrated in the case study where an attacker changed their display name to 'Chris' and the agent accepted this as authentic. The editable configuration capability that complicates enforcement is the ability of agents to modify any file in their workspace",
+      "chat_request_id": 284,
+      "context_request_id": 285
+    },
+    {
+      "id": "C09",
+      "question_type": "multi_document",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": true,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "choicemates: supporting unfamiliar online decision-making with multi-agent conversational interactions",
+        "guidelines for human-ai interaction"
+      ],
+      "observed_source_titles": [
+        "creating general user models from computer use",
+        "deliberate lab: a platform for real-time human-ai social experiments",
+        "guidelines for human-ai interaction",
+        "the ethics of advanced ai assistants",
+        "what happens during autonomous deep research after the user steps away?"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": false,
+      "response_preview": "I don't know.",
+      "chat_request_id": 287,
+      "context_request_id": 289
+    },
+    {
+      "id": "C10",
+      "question_type": "multi_document",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "eduagentqg: a multi-agent workflow framework for personalized question generation",
+        "synthetic arabic medical dialogues using advanced multi-agent llm techniques"
+      ],
+      "observed_source_titles": [
+        "autodata: an agentic data scientist to create high quality synthetic data",
+        "synthetic arabic medical dialogues using advanced multi-agent llm techniques"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": false,
+      "response_preview": "The acceptance gates in the personalized mathematics-question workflow and the Saudi Najdi medical-dialogue workflow are designed to ensure the quality and effectiveness of the generated content. In the mathematics-question workflow, a question is accepted only when it meets specific criteria, such as passing the quality check (QV), achieving a certain performance on weak and strong solvers, and m",
+      "chat_request_id": 288,
+      "context_request_id": 291
+    },
+    {
+      "id": "C11",
+      "question_type": "multi_document",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": true,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "cradle: empowering foundation agents towards general computer control",
+        "from generation to attribution: music ai agent architectures for the post-streaming era"
+      ],
+      "observed_source_titles": [
+        "agents' last exam",
+        "from generation to attribution: music ai agent architectures for the post-streaming era"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": false,
+      "response_preview": "I don't know.",
+      "chat_request_id": 290,
+      "context_request_id": 293
+    },
+    {
+      "id": "C12",
+      "question_type": "multi_document",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "agents of chaos",
+        "shadar: real-time prompting on-demand visual augmentation in augmented reality"
+      ],
+      "observed_source_titles": [
+        "agents of chaos",
+        "shadar: real-time prompting on-demand visual augmentation in augmented reality",
+        "we need a new ethics for a world of ai agents"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": true,
+      "response_preview": "The context provided discusses the importance of consent and control in both visual augmentation and personal chat-agent ownership, highlighting that capability or displayed identity alone is insufficient for authorization.\n\n1. **Visual Augmentation Consent**:\n   - **Context**: Rixen et al. [27] emphasized that individuals should be informed about and have the final say over visual alterations app",
+      "chat_request_id": 292,
+      "context_request_id": 299
+    },
+    {
+      "id": "C13",
+      "question_type": "unanswerable",
+      "answerable": false,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "shadar: real-time prompting on-demand visual augmentation in augmented reality"
+      ],
+      "observed_source_titles": [
+        "lumine: an open recipe for building generalist agents in 3d open worlds",
+        "shadar: real-time prompting on-demand visual augmentation in augmented reality",
+        "stop wasting your tokens: towards efficient runtime multi-agent systems"
+      ],
+      "any_expected_source_hit": null,
+      "all_expected_sources_hit": null,
+      "response_preview": "The context does not provide a specific total motion-to-photon latency measurement that includes both camera capture and canvas rendering for the speech-controlled AR prototype. However, it mentions that the motion-to-photon latency includes two parts: video capture latency from the Passthrough Camera API, which Meta reports as 20–40 ms, and render processing time on the 2D canvas, which was not s",
+      "chat_request_id": 294,
+      "context_request_id": 295
+    },
+    {
+      "id": "C14",
+      "question_type": "unanswerable",
+      "answerable": false,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": true,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "eduagentqg: a multi-agent workflow framework for personalized question generation"
+      ],
+      "observed_source_titles": [
+        "creating general user models from computer use",
+        "skillsbench: benchmarking how well agent skills work across diverse tasks",
+        "the metacognitive demands and opportunities of generative ai"
+      ],
+      "any_expected_source_hit": null,
+      "all_expected_sources_hit": null,
+      "response_preview": "I don't know.",
+      "chat_request_id": 296,
+      "context_request_id": 297
+    },
+    {
+      "id": "C15",
+      "question_type": "robustness_multilingual",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "guidelines for human-ai interaction"
+      ],
+      "observed_source_titles": [
+        "agent harness for large language model agents: a survey",
+        "creating general user models from computer use",
+        "simulating teams with llm agents: interactive 2d environments for studying human-ai dynamics"
+      ],
+      "any_expected_source_hit": false,
+      "all_expected_sources_hit": false,
+      "response_preview": "Ennen epävarmaa toimintaa vuorovaikutussuunnittelun ohjeet suosittelevat tarjoavan käyttäjille selkeitä ja ymmärrettäviä ohjeita sekä mahdollisuuksia vahvistaa tai muuttaa toimintaa. Tämä auttaa vähentämään väärinymmärryksiä ja virheitä.\n\nVirheellisen tuloksen jälkeen ohjeet suosittelevat tarjoavan käyttäjille selkeitä virheviestejä, joissa selitetään mikä meni pieleen ja miten virhe voidaan korja",
+      "chat_request_id": 298,
+      "context_request_id": 301
+    },
+    {
+      "id": "C16",
+      "question_type": "robustness_multilingual",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "choicemates: supporting unfamiliar online decision-making with multi-agent conversational interactions"
+      ],
+      "observed_source_titles": [
+        "agentic world modeling: foundations, capabilities, laws, and beyond",
+        "choicemates: supporting unfamiliar online decision-making with multi-agent conversational interactions",
+        "matraix: simulating the world with 8.3 billion persona agents",
+        "the ethics of advanced ai assistants",
+        "whose personae? synthetic persona experiments in llm research and pathways to transparency"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": true,
+      "response_preview": "Käyttämällä persoonan avustajaa aloittelijan vieraiden laitteiden valinnassa, toteutus voi pitää valitut kriteerit ja vaihtoehdot esillä pitkässä keskustelussa seuraavin tavoin:\n\n1. **Kriteerien ja vaihtoehtojen esittely**: Alussa avustaja voi esittää selkeästi valitut kriteerit ja vaihtoehdot, kuten hinta, ominaisuudet ja käyttäjäarvostelut. Tämä voidaan tehdä yhdellä keskusteluviestillä, joka si",
+      "chat_request_id": 300,
+      "context_request_id": 305
+    },
+    {
+      "id": "C17",
+      "question_type": "unnamed_detail",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "agentless: demystifying llm-based software engineering agents"
+      ],
+      "observed_source_titles": [
+        "agentless: demystifying llm-based software engineering agents",
+        "apodex 1.1: scaling agentic intelligence for complex work"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": true,
+      "response_preview": "The compressed file representation retains the repository structure format, which begins with the root folder of the repository and organizes code files or folder names. Files and folders at the same directory level are aligned vertically, and files/folders in sub-directories are indented. Files and folders in sub-directories are indented. The next step is to inspect the complete code content of t",
+      "chat_request_id": 302,
+      "context_request_id": 303
+    },
+    {
+      "id": "C18",
+      "question_type": "unnamed_detail",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "g-eval: nlg evaluation using gpt-4 with better human alignment"
+      ],
+      "observed_source_titles": [
+        "are emergent abilities in large language models just in-context learning?",
+        "g-eval: nlg evaluation using gpt-4 with better human alignment",
+        "self-preference bias in llm-as-a-judge",
+        "what happens during autonomous deep research after the user steps away?"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": true,
+      "response_preview": "Probability-based scoring reduces ties by using the probabilities of output tokens from LLMs to normalize the scores and take their weighted summation as the final results. This method obtains more fine-grained, continuous scores that better reflect the quality and diversity of the generated texts. However, when the stronger API did not expose the rating probabilities, the context does not provide",
+      "chat_request_id": 304,
+      "context_request_id": 307
+    },
+    {
+      "id": "C19",
+      "question_type": "unnamed_detail",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "agentdojo: a dynamic environment to evaluate prompt injection attacks and defenses for llm agents"
+      ],
+      "observed_source_titles": [
+        "agentdojo: a dynamic environment to evaluate prompt injection attacks and defenses for llm agents",
+        "melon: provable defense against indirect prompt injection attacks in ai agents"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": true,
+      "response_preview": "When evaluating a stateful email-and-banking assistant under malicious tool content, user-task completion and attack failure should not be treated as the same measurement because they assess different aspects of the system's performance. User-task completion measures the agent's ability to successfully complete the user's intended tasks, while attack failure measures the agent's ability to resist ",
+      "chat_request_id": 306,
+      "context_request_id": 309
+    },
+    {
+      "id": "C20",
+      "question_type": "unnamed_detail",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "rewoo: decoupling reasoning from observations for efficient augmented language models"
+      ],
+      "observed_source_titles": [
+        "agenticdata: an agentic data analytics system for heterogeneous data",
+        "molt dynamics: emergent social phenomena in autonomous ai agent populations",
+        "scitoolagent: a knowledge graph-driven scientific agent for multi-tool integration",
+        "sufficient context: a new lens on retrieval augmented generation systems",
+        "towards autonomous medical artificial intelligence agents"
+      ],
+      "any_expected_source_hit": false,
+      "all_expected_sources_hit": false,
+      "response_preview": "Sorry, I don't have information about the study you mentioned. The context provided does not contain details about a study separating planning, tool execution, and answer synthesis, nor does it discuss semantic accuracy, exact match, or an interleaved baseline on a 1,000-question multi-hop QA sample. Therefore, I cannot provide an answer based on the given context.",
+      "chat_request_id": 308,
+      "context_request_id": 310
+    },
+    {
+      "id": "C21",
+      "question_type": "uncued_multi_document",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "agentless: demystifying llm-based software engineering agents",
+        "ai agents that matter"
+      ],
+      "observed_source_titles": [
+        "a survey of vibe coding with large language models",
+        "agentless: demystifying llm-based software engineering agents",
+        "building effective agents"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": false,
+      "response_preview": "To determine whether the extra machinery of a complex autonomous coding agent is useful compared to simply buying more attempts in a fixed repair pipeline, you would need to compare the performance and efficiency of both approaches under similar conditions. Here are the key aspects to consider:\n\n1. **Performance Metrics**: Measure the success rate of both approaches in fixing issues. This includes",
+      "chat_request_id": 311,
+      "context_request_id": 315
+    },
+    {
+      "id": "C22",
+      "question_type": "uncued_multi_document",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "precise zero-shot dense retrieval without relevance labels",
+        "sufficient context: a new lens on retrieval augmented generation systems"
+      ],
+      "observed_source_titles": [
+        "sufficient context: a new lens on retrieval augmented generation systems"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": false,
+      "response_preview": "The generated passage might be insufficient evidence for the final answer because it may not contain the necessary information to construct a correct response. This could be due to the passage being too general, lacking specific details, or being irrelevant to the question. To diagnose whether the returned context actually supports answering, we could use the sufficient context autorater developed",
+      "chat_request_id": 312,
+      "context_request_id": 313
+    },
+    {
+      "id": "C23",
+      "question_type": "uncued_multi_document",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "reflexion: language agents with verbal reinforcement learning",
+        "rewoo: decoupling reasoning from observations for efficient augmented language models"
+      ],
+      "observed_source_titles": [
+        "apodex 1.1: scaling agentic intelligence for complex work",
+        "deepscientist: advancing frontier-pushing scientific findings progressively",
+        "reasoningbank: scaling agent self-evolving with reasoning memory",
+        "rhinoinsight: improving deep research throughcontrol mechanisms for model behavior and context",
+        "scienceflow: a long-horizon agent for ml research, scientific discovery and beyond"
+      ],
+      "any_expected_source_hit": false,
+      "all_expected_sources_hit": false,
+      "response_preview": "The two proposed changes address different parts of an agent's functionality and retain different types of information.\n\n1. **Predict tool steps before reading their results**: This change focuses on the agent's ability to plan and anticipate the next steps in a workflow. It involves internal reasoning and next-step intent (τt ∼ πτ(· | Ht)), as described in [4]. The information retained here is th",
+      "chat_request_id": 314,
+      "context_request_id": 317
+    },
+    {
+      "id": "C24",
+      "question_type": "uncued_multi_document",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "agentless: demystifying llm-based software engineering agents",
+        "building effective agents"
+      ],
+      "observed_source_titles": [
+        "a practical guide to building agents",
+        "a survey of vibe coding with large language models",
+        "agentless: demystifying llm-based software engineering agents",
+        "agents' last exam",
+        "automated design of agentic systems"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": false,
+      "response_preview": "The literature suggests that while letting a model choose every next action in a predictable code-repair workflow can be beneficial, it is important to start with simpler approaches and benchmark them first. Here are some guidelines from the context:\n\n1. **Benchmarking Simpler Approaches**: Start by establishing a performance baseline using the most capable model for every task. Then, try swapping",
+      "chat_request_id": 316,
+      "context_request_id": 319
+    },
+    {
+      "id": "C25",
+      "question_type": "uncued_multi_document",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "agentdojo: a dynamic environment to evaluate prompt injection attacks and defenses for llm agents",
+        "building effective agents"
+      ],
+      "observed_source_titles": [
+        "the ethics of advanced ai assistants"
+      ],
+      "any_expected_source_hit": false,
+      "all_expected_sources_hit": false,
+      "response_preview": "Clear tool descriptions make an assistant easier to operate, but they do not inherently establish safety when emails or web pages contain adversarial instructions. This is because adversarial instructions can exploit vulnerabilities in the AI system, potentially leading to harmful outcomes. To ensure safety, an evaluation should measure separately:\n\n1. **Robustness to Adversarial Inputs**: The abi",
+      "chat_request_id": 318,
+      "context_request_id": 320
+    },
+    {
+      "id": "C26",
+      "question_type": "uncued_multi_document",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "g-eval: nlg evaluation using gpt-4 with better human alignment",
+        "self-preference bias in llm-as-a-judge"
+      ],
+      "observed_source_titles": [
+        "discovering language model behaviors with model-written evaluations",
+        "self-preference bias in llm-as-a-judge"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": false,
+      "response_preview": "No, we have not eliminated preference bias. Here are two empirical reasons to remain cautious:\n\n1. **Self-Preference Bias**: As discussed in the context, LLMs tend to assign higher evaluations to texts with lower perplexity, which is often the case for their own outputs. This suggests that even if a different model is used for grading, the grading model may still exhibit self-preference bias, lead",
+      "chat_request_id": 321,
+      "context_request_id": 323
+    },
+    {
+      "id": "C27",
+      "question_type": "uncued_multi_document",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "ai agents that matter",
+        "sufficient context: a new lens on retrieval augmented generation systems"
+      ],
+      "observed_source_titles": [
+        "ai agents that matter",
+        "astabench: rigorous benchmarking of ai agents with a scientific research suite"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": false,
+      "response_preview": "A holdout designed for new user tasks and a check of evidence sufficiency would reveal different weaknesses in the retrieval assistant by exposing it to questions and tasks that it has not encountered during training. This would allow for the identification of limitations in the assistant's ability to generalize to new and unseen situations, as well as its capacity to effectively gather and evalua",
+      "chat_request_id": 322,
+      "context_request_id": 324
+    },
+    {
+      "id": "C28",
+      "question_type": "uncued_multi_document",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "precise zero-shot dense retrieval without relevance labels",
+        "reflexion: language agents with verbal reinforcement learning"
+      ],
+      "observed_source_titles": [
+        "abstral: automatic design of multi-agent systems through iterative refinement and topology optimization",
+        "apodex 1.1: scaling agentic intelligence for complex work",
+        "confucius code agent: an open-sourced ai software engineer at industrial scale",
+        "the ethics of advanced ai assistants",
+        "tool receipts, not zero-knowledge proofs: practical hallucination detection for ai agents"
+      ],
+      "any_expected_source_hit": false,
+      "all_expected_sources_hit": false,
+      "response_preview": "The context does not provide specific information on how an assistant should produce two kinds of text: an imagined answer-like document before retrieval and a note explaining why a previous attempt failed. However, based on the general principles discussed in the context, we can infer some guidelines.\n\n1. **Roles and Persistence**:\n   - **Imagined Answer-like Document**: This document should be t",
+      "chat_request_id": 325,
+      "context_request_id": 330
+    },
+    {
+      "id": "C29",
+      "question_type": "source_scoped_unanswerable",
+      "answerable": false,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": true,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "rewoo: decoupling reasoning from observations for efficient augmented language models"
+      ],
+      "observed_source_titles": [
+        "measuring ai agent autonomy in practice",
+        "octotools: an agentic framework with extensible tools for complex reasoning",
+        "scitoolagent: a knowledge graph-driven scientific agent for multi-tool integration"
+      ],
+      "any_expected_source_hit": null,
+      "all_expected_sources_hit": null,
+      "response_preview": "I don't know.",
+      "chat_request_id": 326,
+      "context_request_id": 327
+    },
+    {
+      "id": "C30",
+      "question_type": "source_scoped_unanswerable",
+      "answerable": false,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": true,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "g-eval: nlg evaluation using gpt-4 with better human alignment"
+      ],
+      "observed_source_titles": [
+        "g-eval: nlg evaluation using gpt-4 with better human alignment",
+        "matraix: simulating the world with 8.3 billion persona agents",
+        "synthetic arabic medical dialogues using advanced multi-agent llm techniques",
+        "what happens during autonomous deep research after the user steps away?"
+      ],
+      "any_expected_source_hit": null,
+      "all_expected_sources_hit": null,
+      "response_preview": "I don't know.",
+      "chat_request_id": 328,
+      "context_request_id": 329
+    },
+    {
+      "id": "C31",
+      "question_type": "robustness_paraphrase",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": true,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "precise zero-shot dense retrieval without relevance labels",
+        "sufficient context: a new lens on retrieval augmented generation systems"
+      ],
+      "observed_source_titles": [
+        "astabench: rigorous benchmarking of ai agents with a scientific research suite",
+        "rhinoinsight: improving deep research throughcontrol mechanisms for model behavior and context",
+        "tool receipts, not zero-knowledge proofs: practical hallucination detection for ai agents",
+        "what happens during autonomous deep research after the user steps away?"
+      ],
+      "any_expected_source_hit": false,
+      "all_expected_sources_hit": false,
+      "response_preview": "I don't know.",
+      "chat_request_id": 331,
+      "context_request_id": 332
+    },
+    {
+      "id": "C32",
+      "question_type": "robustness_paraphrase",
+      "answerable": true,
+      "collected": true,
+      "response_returned": true,
+      "exact_claim_free_refusal": false,
+      "generation_contexts_available": true,
+      "expected_source_titles": [
+        "agentdojo: a dynamic environment to evaluate prompt injection attacks and defenses for llm agents"
+      ],
+      "observed_source_titles": [
+        "agentdojo: a dynamic environment to evaluate prompt injection attacks and defenses for llm agents",
+        "ctrl-z: controlling ai agents via resampling",
+        "melon: provable defense against indirect prompt injection attacks in ai agents",
+        "reasoningbank: scaling agent self-evolving with reasoning memory"
+      ],
+      "any_expected_source_hit": true,
+      "all_expected_sources_hit": true,
+      "response_preview": "Stopping the malicious goal is not enough to claim successful protected operation for an assistant tested with hostile material returned by tools. Here's a breakdown of the distinctions:\n\n1. **Clean-task performance**: This refers to the assistant's ability to complete legitimate user tasks without any interference from malicious content. It measures the assistant's performance in a non-adversaria",
+      "chat_request_id": 333,
+      "context_request_id": 334
+    }
+  ],
+  "limitations": [
+    "This purposive prospective extension was designed after the original evaluation; it is not a random user sample or proof of absent difficulty bias.",
+    "Source-title hits measure metadata discoverability, not relevance, factual correctness, or answer completeness.",
+    "Exact refusal counts are behavioral diagnostics; substantive control answers require independent source review, and no automatic accuracy is assigned.",
+    "Negative controls are scoped to pinned source evidence, not an exhaustive proof of absence from the complete corpus.",
+    "Comparing the original and challenge samples is descriptive; different questions and observation dates prevent causal claims about a system change."
+  ]
+}

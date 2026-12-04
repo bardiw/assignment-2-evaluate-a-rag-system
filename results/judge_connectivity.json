@@ -1,0 +1,39 @@
+{
+  "status_code": 200,
+  "body": {
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "READY",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": [],
+          "reasoning": "The user says: \"Reply with the single word READY.\" So answer should be just \"READY\". No extra punctuation? Likely just the word."
+        },
+        "logprobs": null,
+        "finish_reason": "length",
+        "stop_reason": null,
+        "token_ids": null
+      }
+    ],
+    "created": 1795690268,
+    "id": "chatcmpl-e51b9e11-3dfe-9ed7-9d0d-dc341b9ca505",
+    "kv_transfer_params": null,
+    "model": "azsydsttjnlbfjbgqnwd",
+    "object": "chat.completion",
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "prompt_tokens": 74,
+      "total_tokens": 114,
+      "completion_tokens": 40,
+      "prompt_tokens_details": null
+    }
+  }
+}

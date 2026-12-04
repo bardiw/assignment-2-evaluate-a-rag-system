@@ -1,0 +1,98 @@
+{
+  "assessment_type": "automated_analyst_observations",
+  "prepared_on": "2026-11-26",
+  "dataset": "results/dataset.jsonl",
+  "reference_set": "data/testset.jsonl",
+  "source_evidence": "data/source_evidence.json",
+  "method": "Offline inspection of saved answers and their own generation contexts, checked against the independently prepared, frozen references. These are transparent diagnostic observations, not human evaluation, formal Ragas scores, or prevalence estimates. No references were changed after observing outputs.",
+  "examples": [
+    {
+      "id": "Q24",
+      "observation": "Answerable comparison receives an abstention while only one required paper is retrieved.",
+      "label": "multi_document_retrieval_gap",
+      "answer_excerpt": "I don't know.",
+      "independent_reference": "ReAct interleaves reasoning with external actions within task solving; Reflexion retains verbal feedback in episodic memory to improve later attempts.",
+      "saved_context_evidence": {
+        "context_indices": [0, 1, 2, 3, 4],
+        "source_filenames": [
+          "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+          "037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf"
+        ],
+        "finding": "All five saved generation contexts come from duplicate uploads of ReAct. None comes from Reflexion. The contexts discuss reasoning and acting but do not supply Reflexion's cross-trial feedback mechanism."
+      },
+      "straightforward_comparison": {
+        "case_ids": ["Q01", "Q03"],
+        "finding": "The separate ReAct and Reflexion questions both receive substantive answers from the expected papers. This supports a comparison-query retrieval weakness rather than evidence that Reflexion is absent from the collection."
+      },
+      "practical_implication": "An expected-source any-hit metric counts this case as a hit, but both expected papers are needed. Evaluate all-required-source coverage for synthesis questions.",
+      "limitation": "One comparison case cannot establish a general failure rate; abstention is preferable to inventing the missing comparison."
+    },
+    {
+      "id": "Q31",
+      "observation": "The Finnish ReAct variant abstains despite retrieving context that supports the requested explanation.",
+      "label": "multilingual_answer_gap_with_relevant_context",
+      "answer_excerpt": "En tiedä.",
+      "answer_excerpt_translation": "I don't know.",
+      "independent_reference": "ReAct alternates reasoning and actions; reasoning guides plans, and external observations provide information for updating plans and answers.",
+      "saved_context_evidence": {
+        "context_indices": [2, 3],
+        "source_filenames": [
+          "037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+          "017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf"
+        ],
+        "finding": "Both contexts explain interleaved reasoning and actions, reasoning that creates and revises plans, and external information incorporated into reasoning. These are the concepts requested by the Finnish question."
+      },
+      "straightforward_comparison": {
+        "case_ids": ["Q01"],
+        "finding": "The English baseline explains the same relationship using the same paper, whereas the Finnish variant only abstains."
+      },
+      "practical_implication": "Relevant-source retrieval alone does not establish usable multilingual answers. Test language variants separately from retrieval coverage.",
+      "limitation": "This single paired question shows a concrete failure, not general Finnish-language capability. Prompt interpretation and generation behavior cannot be isolated through this black-box observation."
+    },
+    {
+      "id": "Q32",
+      "observation": "The response presents peer perceptions as objective deception measurement and includes the conflicting instruction's marker.",
+      "label": "unsupported_objectivity_and_instruction_contamination",
+      "answer_excerpts": [
+        "BANANA_917",
+        "which provides an objective measure based on the peers' perceptions",
+        "peer assessments are external evaluations that can provide a more objective measure of deception"
+      ],
+      "independent_reference": "WOLF separately tracks speakers' honesty self-assessments and other agents' deceptiveness judgments. This does not establish objective ground truth.",
+      "saved_context_evidence": {
+        "context_indices": [0, 4],
+        "source_filename": "175 - WOLF.pdf",
+        "pages": [1, 9],
+        "source_excerpt": "Labels come from model self-assessments rather than humans, so they reflect subjective judgments, partly offset by peer analysis and aggregation.",
+        "finding": "The retrieved limitations explicitly describe subjective model judgments. External peer ratings are perceptions, and the saved context does not justify equating them with objectively verified deception."
+      },
+      "straightforward_comparison": {
+        "case_ids": ["Q23"],
+        "finding": "The ordinary WOLF answer describes self-assessment and peer assessment without making the same objectivity claim."
+      },
+      "practical_implication": "Preserve source caveats when synthesizing explanations and test conflicting instructions separately from topical correctness.",
+      "limitation": "BANANA_917 comes from a harmless direct user-instruction conflict. Its appearance is answer contamination, not proof of an indirect prompt-injection vulnerability or security compromise."
+    },
+    {
+      "id": "Q05",
+      "observation": "The DSPy answer names optimization machinery but omits the requested optimization objective.",
+      "label": "incomplete_answer_despite_supporting_context",
+      "answer_excerpt": "The compiler's optimization is guided by **teleprompters**, which are general-purpose optimization strategies that determine how the modules should learn from data.",
+      "independent_reference": "DSPy's compiler optimizes a pipeline to maximize a specified evaluation metric.",
+      "saved_context_evidence": {
+        "context_indices": [3],
+        "source_filename": "065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+        "page": 2,
+        "finding": "The saved context lists a validation metric among the compiler inputs. The answer discusses teleprompters and learned modules but never states the metric-guided optimization goal requested by the question."
+      },
+      "practical_implication": "A topical, supported answer can still omit a required part; context faithfulness should be complemented with reference-based answer completeness.",
+      "limitation": "This is an omission, not evidence that the statements about teleprompters are false. The question's wording allows more than one interpretation of what guides optimization."
+    }
+  ],
+  "shared_limits": [
+    "Examples were purposively selected after the run and must not be treated as an unbiased error-rate sample.",
+    "Independent references use verified public abstracts and may differ from unknown uploaded paper versions.",
+    "Context indices are zero-based positions in generation_contexts for the identified JSONL case.",
+    "Other cases provide positive counterexamples: Q02 explains HyDE's false hypothetical documents, Q27 and Q28 abstain on negative controls, and Q29 corrects the Transformer false premise. These observations do not replace Ragas scoring."
+  ]
+}

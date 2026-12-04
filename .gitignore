@@ -1,0 +1,53 @@
+# Private service configuration; the example contains placeholders only.
+.env*
+!.env.example
+
+# Original assignment and renamed copies can contain both service credentials.
+*[Aa][Ss][Ss][Ii][Gg][Nn][Mm][Ee][Nn][Tt][-_ ]2*
+
+# Private downloads and caches, at any directory depth.
+private/
+.cache/
+cache/
+private-cache/
+private_cache/
+private-sources/
+private_sources/
+source-files/
+source_files/
+sourcefiles/
+sources/
+papers/
+
+# Local Python environments and generated build files.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+dist/
+
+# Machine-specific editor state, logs, temporary files and backups.
+.vscode/
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
+~$*
+
+# Keep evaluation data, raw responses and scores shareable.
+
+# Reports are maintained separately.
+Evaluation-report*.docx
+Evaluation-report*.pdf
+report_author.json
+results/**/figures/
+results/**/report*/
+results/report_*_audit.json
+results/challenge/Challenge-report.md
