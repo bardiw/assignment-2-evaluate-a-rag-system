@@ -158,9 +158,6 @@ def validate_challenge_review(root: Path) -> dict:
         reader = csv.DictReader(handle)
         _require(reader.fieldnames == list(CSV_FIELDS), "Review CSV schema mismatch")
         _require(list(reader) == [csv_row(case) for case in cases], "Review CSV differs from JSON")
-    markdown = (root / "results/challenge/Answer-review.md").read_text(encoding="utf-8")
-    _require(REVIEW_TYPE in markdown and all(f"### {case_id}:" in markdown for case_id in expected_ids),
-             "Review Markdown is incomplete or unlabeled")
     return {"review_cases": len(cases), "verdict_counts": expected_counts,
             "frozen_bindings_verified": True, "raw_response_provenance_verified": True,
             "response_quotes_verified": True, "review_type": REVIEW_TYPE}

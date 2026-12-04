@@ -3,10 +3,9 @@
 This project evaluates the supplied RAG API through black-box system tests and
 Ragas scoring. This repository contains the main evaluation code and the
 reproducibility evidence: frozen questions, independent reference evidence, API
-responses, per-case scores, diagnostics and automated answer reviews. The written
-report is handled separately. No service credentials are included. The
-application code collects responses, scores them, summarizes saved data,
-validates evidence and packages the submission.
+responses, per-case scores, diagnostics and automated answer reviews. No service
+credentials are included. The application code collects responses, scores them,
+summarizes saved data, validates evidence and packages the submission.
 
 ## Setup
 
@@ -217,7 +216,7 @@ refusals; C13 gave a longer, supported explanation that canvas rendering was not
 measured and declined to invent a total. All 32 cases remain included.
 
 The complete **AUTOMATED source-based review** is saved as
-`results/challenge/answer_review.json`, `answer_review.csv` and `Answer-review.md`.
+`results/challenge/answer_review.json` and `answer_review.csv`.
 It records six supported-complete answers, 13 partially supported answers, three
 unsupported/wrong answers, six answerable non-answers and four appropriate
 abstentions. The six answerable non-answers include the two longer replies C04
@@ -311,7 +310,6 @@ artifacts are already included; `summarize` does not call a judge.
 | `results/challenge/summary.json` | Challenge completeness, source/refusal diagnostics and limits; no automatic accuracy claim |
 | `results/challenge/answer_review.json` | Automated source-based review of all 32 answers, with frozen/raw evidence bindings and exact quotations |
 | `results/challenge/answer_review.csv` | Per-case qualitative verdict and required-claim coverage overview |
-| `results/challenge/Answer-review.md` | Readable source-based findings and verification limits; no human accuracy claim |
 | `scripts/check_challenge_review.py` | Read-only checks of 32-case coverage, frozen hashes, raw response provenance, quotations and context indices |
 | `results/challenge/gpt-oss-120b/evaluation.json` | Completed challenge Ragas aggregates, valid denominators, skips and recorded judge configuration |
 | `results/challenge/gpt-oss-120b/metric_scores.jsonl` | Challenge per-case/per-metric scores and statuses |

@@ -13,7 +13,6 @@ from scripts.check_submission import _validate_optional_challenge_review
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 PUBLIC_PATHS = (
     "results/challenge/answer_review.json", "results/challenge/answer_review.csv",
-    "results/challenge/Answer-review.md",
 )
 
 
